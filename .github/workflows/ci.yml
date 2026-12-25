@@ -24,9 +24,10 @@ env:
   RUSTUP_TOOLCHAIN: 1.100.1
 
 jobs:
-  check:
+  # Список платформ — в build-all.sh. Сборки идут рядом с тестами, не дожидаясь их.
+  platforms:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 5
     outputs:
       platforms: ${{ steps.platforms.outputs.names }}
     steps:
@@ -34,13 +35,21 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
           persist-credentials: false
-      # Список платформ — в build-all.sh.
       - id: platforms
         name: List the platforms
         run: |
           set -euo pipefail
           names=$(./build-all.sh --list | jq -Rnc '[inputs | split(" ")[0]]')
           echo "names=$names" >> "$GITHUB_OUTPUT"
+
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
       - name: Install Rust
         run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component rustfmt,clippy
       - run: cargo fmt --all --check
@@ -48,14 +57,14 @@ jobs:
       - run: cargo test --workspace --locked
 
   build:
-    needs: check
+    needs: platforms
     name: ${{ matrix.name }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        name: ${{ fromJSON(needs.check.outputs.platforms) }}
+        name: ${{ fromJSON(needs.platforms.outputs.platforms) }}
     env:
       NAME: ${{ matrix.name }}
     steps:
