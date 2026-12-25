@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Бинарники для всех платформ — в dist/. Собираются на Linux x86_64; для Linux —
-# статические, работают в любом дистрибутиве.
+# Бинарники для всех платформ — в dist/. Собираются на Linux x86_64, для macOS — на
+# macOS; для Linux — статические, работают в любом дистрибутиве.
 #
 #   ./build-all.sh [ПЛАТФОРМА...]     например ./build-all.sh linux-arm64 windows-amd64
 #   ./build-all.sh --list             платформы и их цели Rust
@@ -10,6 +10,9 @@
 # (rustup target add ...), для Windows x86 — ещё nasm. Платформа, цель которой не
 # установлена, пропускается. PARALLEL — сколько собирать сразу (3), JOBS — сколько
 # потоков у каждой сборки (4).
+#
+# Для macOS нужны библиотеки из SDK Apple: на Linux эти платформы пропускаются, если
+# путь к нему не задан в SDKROOT. На самой macOS хватает cargo, cmake и Xcode.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -28,6 +31,7 @@ PLATFORMS=(
 )
 OUT=dist
 WORK=target/platforms
+HOST=$(uname -s)
 export ZIG="${ZIG:-$(command -v zig || echo "$HOME/.local/opt/zig-0.17.1/zig")}"
 export CARGO_ZIGBUILD_ZIG_PATH="$ZIG"
 export MACOSX_DEPLOYMENT_TARGET=11.0
@@ -38,8 +42,10 @@ build() {
     # С 80-битным long double привязки BoringSSL под 32-битную Windows не собираются.
     [[ $name != windows-386 ]] || export BINDGEN_EXTRA_CLANG_ARGS=-mlong-double-64
     # У каждой цели свой каталог, поэтому они собираются одновременно.
+    local command=zigbuild
+    [[ $HOST != Darwin ]] || command=build
     CARGO_TARGET_DIR="$WORK/$target" CARGO_BUILD_JOBS="${JOBS:-4}" \
-        cargo zigbuild --release --locked -p ulov-server --bin ulov --target "$target"
+        cargo "$command" --release --locked -p ulov-server --bin ulov --target "$target"
     install -m 755 "$WORK/$target/$target/release/ulov$suffix" "$OUT/ulov-$name$suffix"
 }
 
@@ -73,7 +79,9 @@ for platform in "${PLATFORMS[@]}"; do
     read -r name target <<< "$platform"
     [[ $# == 0 || " $* " == *" $name "* ]] || continue
     known=1
-    if grep -qx "$target" <<< "$installed"; then
+    if [[ $name == darwin-* && $HOST != Darwin && -z ${SDKROOT:-} ]]; then
+        echo "пропуск $name: собирается на macOS или с SDK Apple (SDKROOT)"
+    elif grep -qx "$target" <<< "$installed"; then
         selected+=("$platform")
         rm -f "$OUT/ulov-$name" "$OUT/ulov-$name.exe"
     else
@@ -85,5 +93,7 @@ done
 cargo fetch --locked
 status=0
 printf '%s\n' "${selected[@]}" | xargs -P "${PARALLEL:-3}" -L 1 "$PWD/build-all.sh" --one || status=1
-(cd "$OUT" && sha256sum ulov-* > SHA256SUMS)
+sum=(sha256sum)
+command -v sha256sum > /dev/null || sum=(shasum -a 256)
+(cd "$OUT" && "${sum[@]}" ulov-* > SHA256SUMS)
 exit "$status"

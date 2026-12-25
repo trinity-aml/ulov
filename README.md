@@ -188,6 +188,7 @@ cargo test
 docker build -t ulov .
 ```
 
-Для `build-all.sh` нужны ещё cargo-zigbuild, zig, nasm и цели Rust (`./build-all.sh --list`).
+Для `build-all.sh` нужны ещё cargo-zigbuild, zig, nasm и цели Rust (`./build-all.sh --list`). Версии для macOS
+собираются на самой macOS, там хватает cargo, cmake и Xcode.
 
 Лицензия — [GPL-3.0](LICENSE).
