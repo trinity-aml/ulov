@@ -1,0 +1,683 @@
+{
+ "cleanup": [
+  {
+   "name": "по возрасту",
+   "files": [
+    {
+     "name": "fdb.a.log",
+     "ageDays": 8
+    },
+    {
+     "name": "fdb.b.log",
+     "ageDays": 6
+    },
+    {
+     "name": "fdb.c.log",
+     "ageDays": 30
+    },
+    {
+     "name": "fdb.c.log.gz",
+     "ageDays": 30
+    },
+    {
+     "name": "FDB.x.log",
+     "ageDays": 30
+    },
+    {
+     "name": "fdb.dir.log",
+     "ageDays": 30,
+     "dir": true
+    },
+    {
+     "name": "fdb.log",
+     "ageDays": 30
+    },
+    {
+     "name": "other.log",
+     "ageDays": 30
+    },
+    {
+     "name": "fdbx.log",
+     "ageDays": 30
+    },
+    {
+     "name": "fdb.link.log",
+     "ageDays": 30,
+     "symlink": true
+    }
+   ],
+   "retentionDays": 7,
+   "maxSizeMb": 0,
+   "maxFiles": 0,
+   "current": true,
+   "remaining": [
+    "FDB.x.log",
+    "TODAY",
+    "fdb.b.log",
+    "fdb.c.log.gz",
+    "fdb.dir.log",
+    "fdb.link.log",
+    "fdbx.log",
+    "other.log"
+   ],
+   "todayLines": 2
+  },
+  {
+   "name": "по числу",
+   "files": [
+    {
+     "name": "fdb.2026-01-01.log"
+    },
+    {
+     "name": "fdb.2026-01-03.log"
+    },
+    {
+     "name": "fdb.2026-01-02.log"
+    },
+    {
+     "name": "fdb.zz.log",
+     "dir": true
+    },
+    {
+     "name": "fdb.link.log",
+     "symlink": true
+    },
+    {
+     "name": "fdb.9999-01-01.log"
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 0,
+   "maxFiles": 2,
+   "current": false,
+   "remaining": [
+    "fdb.9999-01-01.log",
+    "fdb.link.log",
+    "fdb.zz.log"
+   ],
+   "todayLines": 1
+  },
+  {
+   "name": "по размеру",
+   "files": [
+    {
+     "name": "fdb.a.log",
+     "size": 614400
+    },
+    {
+     "name": "fdb.b.log",
+     "size": 614400
+    },
+    {
+     "name": "fdb.c.log",
+     "size": 307200
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 1,
+   "maxFiles": 0,
+   "current": false,
+   "remaining": [
+    "fdb.b.log",
+    "fdb.c.log"
+   ],
+   "todayLines": 1
+  },
+  {
+   "name": "ровно предел",
+   "files": [
+    {
+     "name": "fdb.a.log",
+     "size": 524288
+    },
+    {
+     "name": "fdb.b.log",
+     "size": 524288
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 1,
+   "maxFiles": 0,
+   "current": false,
+   "remaining": [
+    "fdb.a.log",
+    "fdb.b.log"
+   ],
+   "todayLines": 1
+  },
+  {
+   "name": "всё вместе",
+   "files": [
+    {
+     "name": "fdb.1.log",
+     "size": 1048576,
+     "ageDays": 5
+    },
+    {
+     "name": "fdb.2.log",
+     "size": 1048576,
+     "ageDays": 2
+    },
+    {
+     "name": "fdb.3.log",
+     "size": 1048576
+    },
+    {
+     "name": "fdb.4.log",
+     "size": 524288
+    },
+    {
+     "name": "fdb.5.log",
+     "size": 524288
+    }
+   ],
+   "retentionDays": 3,
+   "maxSizeMb": 2,
+   "maxFiles": 3,
+   "current": false,
+   "remaining": [
+    "fdb.3.log",
+    "fdb.4.log",
+    "fdb.5.log"
+   ],
+   "todayLines": 1
+  },
+  {
+   "name": "открытый файл по числу",
+   "files": [
+    {
+     "name": "fdb.9999-12-31.log",
+     "size": 10
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 0,
+   "maxFiles": 1,
+   "current": true,
+   "remaining": [
+    "fdb.9999-12-31.log"
+   ],
+   "todayLines": 1
+  },
+  {
+   "name": "открытый файл по размеру",
+   "files": [
+    {
+     "name": "fdb.9999-12-31.log",
+     "size": 2097152
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 1,
+   "maxFiles": 0,
+   "current": true,
+   "remaining": [],
+   "todayLines": 1
+  },
+  {
+   "name": "открытый файл остаётся",
+   "files": [
+    {
+     "name": "fdb.0000-01-01.log",
+     "size": 10
+    }
+   ],
+   "retentionDays": 0,
+   "maxSizeMb": 0,
+   "maxFiles": 1,
+   "current": true,
+   "remaining": [
+    "TODAY"
+   ],
+   "todayLines": 2
+  },
+  {
+   "name": "без пределов",
+   "files": [
+    {
+     "name": "fdb.a.log",
+     "size": 3145728,
+     "ageDays": 400
+    }
+   ],
+   "retentionDays": -1,
+   "maxSizeMb": -1,
+   "maxFiles": -1,
+   "current": true,
+   "remaining": [
+    "TODAY",
+    "fdb.a.log"
+   ],
+   "todayLines": 2
+  }
+ ],
+ "steps": [
+  {
+   "op": "save",
+   "key": "фильм:film",
+   "input": {
+    "http://t/1": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/1",
+     "title": "Фильм / Film (2020) WEB-DL 1080p",
+     "sizeName": "1.5 GB",
+     "sid": 5,
+     "pir": 1
+    },
+    "http://t/2": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/2",
+     "title": "Фильм / Film (2020) 720p",
+     "sizeName": "500 KB",
+     "sid": 2
+    },
+    "http://t/null": null,
+    "http://t/\u003c\u0026\u003e\u2028": {
+     "title": "a \u003cb\u003e \u0026 c",
+     "sid": 1e21,
+     "pir": 1.25e-7,
+     "x": -0,
+     "y": 12345678901234567890,
+     "z": [
+      1,
+      "a",
+      null,
+      {
+       "k": true
+      }
+     ],
+     "e": {}
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"фильм:film\",\"incoming\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":5,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/1\"}",
+    "{\"bucket\":\"фильм:film\",\"incoming\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":720,\"relased\":2020,\"sid\":2,\"sizeName\":\"500 KB\",\"title\":\"Фильм / Film (2020) 720p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/2\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/2\"}",
+    "{\"bucket\":\"фильм:film\",\"incoming\":{\"e\":{},\"pir\":1.25e-7,\"quality\":480,\"sid\":1e+21,\"title\":\"a \\u003cb\\u003e \\u0026 c\",\"videotype\":\"sdr\",\"x\":-0,\"y\":12345678901234567000,\"z\":[1,\"a\",null,{\"k\":true}]},\"ts\":\"NOW\",\"url\":\"http://t/\\u003c\\u0026\\u003e\\u2028\"}",
+    "{\"bucket\":\"фильм:film\",\"ts\":\"NOW\",\"url\":\"http://t/null\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "фильм:film",
+   "input": {
+    "http://t/1": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/1",
+     "title": "Фильм / Film (2020) WEB-DL 1080p",
+     "sizeName": "1.5 GB",
+     "sid": 5,
+     "pir": 1
+    },
+    "http://t/2": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/2",
+     "title": "Фильм / Film (2020) 720p",
+     "sizeName": "500 KB",
+     "sid": 2
+    },
+    "http://t/null": null,
+    "http://t/\u003c\u0026\u003e\u2028": {
+     "title": "a \u003cb\u003e \u0026 c",
+     "sid": 1e21,
+     "pir": 1.25e-7,
+     "x": -0,
+     "y": 12345678901234567890,
+     "z": [
+      1,
+      "a",
+      null,
+      {
+       "k": true
+      }
+     ],
+     "e": {}
+    }
+   },
+   "lines": []
+  },
+  {
+   "op": "flush",
+   "lines": []
+  },
+  {
+   "op": "save",
+   "key": "фильм:film",
+   "input": {
+    "http://t/1": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/1",
+     "title": "Фильм / Film (2020) WEB-DL 1080p",
+     "sizeName": "1.5 GB",
+     "sid": 5,
+     "pir": 1
+    },
+    "http://t/2": {
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "createTime": "2020-01-02T03:04:05Z",
+     "updateTime": "2020-01-02T03:04:05Z",
+     "url": "http://t/2",
+     "title": "Фильм / Film (2020) 720p",
+     "sizeName": "500 KB",
+     "sid": 2
+    },
+    "http://t/null": null,
+    "http://t/\u003c\u0026\u003e\u2028": {
+     "title": "a \u003cb\u003e \u0026 c",
+     "sid": 1e21,
+     "pir": 1.25e-7,
+     "x": -0,
+     "y": 12345678901234567890,
+     "z": [
+      1,
+      "a",
+      null,
+      {
+       "k": true
+      }
+     ],
+     "e": {}
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":5,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"incoming\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":5,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/1\"}"
+   ]
+  },
+  {
+   "op": "merge",
+   "key": "фильм:film",
+   "input": [
+    {
+     "createTime": "2020-01-02T03:04:05Z",
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "name": "Фильм",
+     "originalname": "Film",
+     "pir": 1,
+     "relased": 2020,
+     "sid": 7,
+     "sizeName": "1.5 GB",
+     "title": "Фильм / Film (2020) WEB-DL 1080p",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "url": "http://t/1"
+    },
+    {
+     "createTime": "2020-01-02T03:04:05Z",
+     "magnet": "magnet:?xt=urn:btih:1123456789abcdef0123456789abcdef01234567",
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "sid": 3,
+     "sizeName": "40 GB",
+     "title": "Фильм / Film (2020) 2160p",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "url": "http://t/3"
+    }
+   ],
+   "lines": [
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":5,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"incoming\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":7,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/1\"}",
+    "{\"bucket\":\"фильм:film\",\"incoming\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:1123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":2160,\"relased\":2020,\"sid\":3,\"size\":42949672960,\"sizeName\":\"40 GB\",\"title\":\"Фильм / Film (2020) 2160p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"url\":\"http://t/3\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/3\"}"
+   ]
+  },
+  {
+   "op": "flush",
+   "lines": []
+  },
+  {
+   "op": "merge",
+   "key": "фильм:film",
+   "input": [
+    {
+     "createTime": "2020-01-02T03:04:05Z",
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "name": "Фильм",
+     "originalname": "Film",
+     "relased": 2020,
+     "sid": 2,
+     "sizeName": "500 KB",
+     "title": "Фильм / Film (2020) 720p HDR",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "url": "http://t/2"
+    },
+    {
+     "createTime": "2020-01-02T03:04:05Z",
+     "magnet": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+     "name": "Фильм",
+     "originalname": "Film",
+     "pir": 1,
+     "relased": 2020,
+     "sid": 7,
+     "sizeName": "1.5 GB",
+     "title": "Фильм / Film (2020) WEB-DL 1080p",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "url": "http://t/1"
+    }
+   ],
+   "lines": [
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":7,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"incoming\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":7,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/1\"}",
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:1123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":2160,\"relased\":2020,\"sid\":3,\"size\":42949672960,\"sizeName\":\"40 GB\",\"title\":\"Фильм / Film (2020) 2160p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"url\":\"http://t/3\",\"videotype\":\"sdr\"},\"incoming\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:1123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":2160,\"relased\":2020,\"sid\":3,\"size\":42949672960,\"sizeName\":\"40 GB\",\"title\":\"Фильм / Film (2020) 2160p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"url\":\"http://t/3\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/3\"}",
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":720,\"relased\":2020,\"sid\":2,\"sizeName\":\"500 KB\",\"title\":\"Фильм / Film (2020) 720p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-02T03:04:05Z\",\"url\":\"http://t/2\",\"videotype\":\"sdr\"},\"incoming\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":720,\"relased\":2020,\"sid\":2,\"sizeName\":\"500 KB\",\"title\":\"Фильм / Film (2020) 720p HDR\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/2\",\"videotype\":\"hdr\"},\"ts\":\"NOW\",\"url\":\"http://t/2\"}"
+   ]
+  },
+  {
+   "op": "flush",
+   "lines": []
+  },
+  {
+   "op": "save",
+   "key": "типы:types",
+   "input": {
+    "u": {
+     "title": "T",
+     "sid": 5,
+     "b": true,
+     "a": [
+      1,
+      "x"
+     ],
+     "n": null,
+     "m": {
+      "b": 1,
+      "a": 2
+     },
+     "f": 1.5
+    },
+    "v": null,
+    "w": {},
+    "z": {
+     "title": "Z"
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"типы:types\",\"incoming\":{\"a\":[1,\"x\"],\"b\":true,\"f\":1.5,\"m\":{\"a\":2,\"b\":1},\"n\":null,\"quality\":480,\"sid\":5,\"title\":\"T\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"u\"}",
+    "{\"bucket\":\"типы:types\",\"incoming\":{\"quality\":480,\"title\":\"Z\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"z\"}",
+    "{\"bucket\":\"типы:types\",\"incoming\":{},\"ts\":\"NOW\",\"url\":\"w\"}",
+    "{\"bucket\":\"типы:types\",\"ts\":\"NOW\",\"url\":\"v\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "типы:types",
+   "input": {
+    "u": {
+     "title": "T",
+     "sid": "5",
+     "b": "true",
+     "a": "[1 x]",
+     "n": "\u003cnil\u003e",
+     "m": "map[a:2 b:1]",
+     "f": "1.5"
+    },
+    "v": {},
+    "w": null,
+    "z": {
+     "title": "Z",
+     "sid": 5
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"типы:types\",\"existing\":{\"quality\":480,\"title\":\"Z\",\"videotype\":\"sdr\"},\"incoming\":{\"quality\":480,\"sid\":5,\"title\":\"Z\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"z\"}"
+   ]
+  },
+  {
+   "op": "flush",
+   "lines": []
+  },
+  {
+   "op": "save",
+   "key": "типы:types",
+   "input": {
+    "u": {
+     "sid": 5,
+     "b": true,
+     "a": [
+      1,
+      "x"
+     ],
+     "n": null,
+     "m": {
+      "b": 1,
+      "a": 2
+     },
+     "f": 1.5,
+     "title": "T"
+    },
+    "v": null,
+    "z": {
+     "title": "Z",
+     "sid": 5
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"типы:types\",\"ts\":\"NOW\",\"url\":\"w\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "пусто:empty",
+   "input": {
+    "e": {},
+    "f": {
+     "title": "F"
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"пусто:empty\",\"incoming\":{\"quality\":480,\"title\":\"F\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"f\"}",
+    "{\"bucket\":\"пусто:empty\",\"incoming\":{},\"ts\":\"NOW\",\"url\":\"e\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "пусто:empty",
+   "input": {
+    "f": {
+     "title": "F"
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"пусто:empty\",\"existing\":{},\"ts\":\"NOW\",\"url\":\"e\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "фильм:film",
+   "input": {},
+   "lines": [
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"pir\":1,\"quality\":1080,\"relased\":2020,\"sid\":7,\"size\":1610612736,\"sizeName\":\"1.5 GB\",\"title\":\"Фильм / Film (2020) WEB-DL 1080p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/1\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/1\"}",
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"ffprobe_tryingdata\":0,\"magnet\":\"magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":720,\"relased\":2020,\"sid\":2,\"sizeName\":\"500 KB\",\"title\":\"Фильм / Film (2020) 720p HDR\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"NOW\",\"url\":\"http://t/2\",\"videotype\":\"hdr\"},\"ts\":\"NOW\",\"url\":\"http://t/2\"}",
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"_sn\":\"фильм\",\"_so\":\"film\",\"createTime\":\"2020-01-02T03:04:05Z\",\"magnet\":\"magnet:?xt=urn:btih:1123456789abcdef0123456789abcdef01234567\",\"name\":\"Фильм\",\"originalname\":\"Film\",\"quality\":2160,\"relased\":2020,\"sid\":3,\"size\":42949672960,\"sizeName\":\"40 GB\",\"title\":\"Фильм / Film (2020) 2160p\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"url\":\"http://t/3\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"http://t/3\"}",
+    "{\"bucket\":\"фильм:film\",\"existing\":{\"e\":{},\"pir\":1.25e-7,\"quality\":480,\"sid\":1e+21,\"title\":\"a \\u003cb\\u003e \\u0026 c\",\"videotype\":\"sdr\",\"x\":-0,\"y\":12345678901234567000,\"z\":[1,\"a\",null,{\"k\":true}]},\"ts\":\"NOW\",\"url\":\"http://t/\\u003c\\u0026\\u003e\\u2028\"}",
+    "{\"bucket\":\"фильм:film\",\"ts\":\"NOW\",\"url\":\"http://t/null\"}"
+   ]
+  },
+  {
+   "op": "corrupt",
+   "key": "порча:broken",
+   "lines": []
+  },
+  {
+   "op": "save",
+   "key": "порча:broken",
+   "input": {
+    "k": {
+     "title": "K"
+    }
+   },
+   "lines": [
+    "{\"bucket\":\"порча:broken\",\"incoming\":{\"quality\":480,\"title\":\"K\",\"videotype\":\"sdr\"},\"ts\":\"NOW\",\"url\":\"k\"}"
+   ]
+  },
+  {
+   "op": "save",
+   "key": "  ",
+   "input": {
+    "k": {
+     "title": "K"
+    }
+   },
+   "lines": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[package]
+name = "ulov-cron"
+description = "Парсеры трекеров ulov и их общая обвязка — порт пакетов cron/* из jacred-go"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+htmlize = { version = "1", features = ["unescape"] }
+ulov-config = { path = "../config" }
+ulov-fetch = { path = "../fetch" }
+ulov-filedb = { path = "../filedb" }
+jiff = "1.1.1"
+regex = "1.13.2"
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+sha1 = "0.10"
+sha2 = "0.10"
+tokio = { version = "1.54.2", features = ["rt", "sync", "time", "macros"] }
+tracing = "0.1.45"
+
+[dev-dependencies]
+btls = "0.5.6"
+hyper = { version = "1.13.1", features = ["http1", "server"] }
+hyper-util = { version = "0.1.22", features = ["http1", "server", "service", "tokio"] }
+tokio-btls = "0.5.6"
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio", "query"] }
+futures-util = { version = "0.3.34", default-features = false }
+tempfile = "3.27.0"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "net"] }

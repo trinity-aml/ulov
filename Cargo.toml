@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+# Прототипы — отдельные крейты со своими зависимостями, в workspace не входят.
+exclude = ["prototypes"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+# wreq-util (TLS-имитация Chrome) требует 1.98.
+rust-version = "1.98"
+
+[workspace.dependencies]
+# rc: ключи бакетов (Arc<str>) пишутся в JSON.
+serde = { version = "1", features = ["derive", "rc"] }
+# float_roundtrip: числа из JSON округляются так же, как в Go (иначе 123456789012345678901 расходится в последней цифре).
+serde_json = { version = "1", features = ["float_roundtrip"] }

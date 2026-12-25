@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><title>Новинки — LostFilm.TV</title></head><body>
+<nav><a href="/new/page_2">2</a><a href="/new/page_4">4</a><a href="/new/page_2">›</a></nav>
+
+<section class="hor-breaker dashed"><a href="/series/alpha_show/"></a>
+ <div class="name-ru">Альфа &amp; Омега</div><div class="name-en">Alpha Show</div>
+</section>
+<a class="episode" href="/series/alpha_show/season_1/episode_1/">
+ <span>1 сезон 1 серия</span><time>10.01.2020</time>
+</a>
+
+<section class="hor-breaker dashed"><a href="/series/beta_show/"></a>
+ <div class="name-ru">Бета &amp;amp; Больше</div><div class="name-en">Beta Show</div>
+</section>
+<a data-kind="episode" href="/series/beta_show/season_2/episode_3/">
+ <span>2 сезон 3 серия</span><time>11.02.2020</time>
+</a>
+
+<section class="hor-breaker dashed"><a href="/series/gamma_show/"></a>
+ <div class="name-ru">Гамма&nbsp;Шоу</div><div class="name-en">Gamma Show</div>
+</section>
+<a class="episode" href="/series/gamma_show/season_3/episode_4/">
+ <span>3 сезон 4 серия</span><time>12.03.2020</time>
+</a>
+
+<section class="hor-breaker dashed"><a href="/series/delta_show/"></a>
+ <div class="name-ru">Дельта</div><div class="name-en">Delta Show</div>
+</section>
+<a class="episode" href="/series/delta_show/season_4/episode_5/">
+ <span>4 сезон 5 серия</span><time>13.04.2020</time>
+</a>
+
+<section class="hor-breaker dashed"><a href="/series/epsilon_show/"></a>
+ <div class="name-ru">Эпсилон</div><div class="name-en">Epsilon Show</div>
+</section>
+<a class="episode" href="/series/epsilon_show/season_5/episode_6/">
+ <span>5 сезон 6 серия</span><time>14.05.2020</time>
+</a>
+
+<section class="hor-breaker dashed"><a href="/series/no_magnet/"></a>
+ <div class="name-ru">Без магнита</div><div class="name-en">No Magnet</div>
+</section>
+<a class="episode" href="/series/no_magnet/season_6/episode_7/">
+ <span>6 сезон 7 серия</span><time>15.06.2020</time>
+</a>
+
+<!-- Повтор URL отбрасывается внутри collectFromEpisodeLinks. -->
+<a class="episode duplicate" href="/series/alpha_show/season_1/episode_1/">
+ <span>1 сезон 1 серия</span><time>09.01.2020</time>
+</a>
+<!-- NBSP не входит в Go/ASCII \s и эта строка не парсится. -->
+<a class="episode" href="/series/nbsp_season/season_7/episode_8/"><span>7 сезон 8 серия</span><time>16.07.2020</time></a>
+<!-- Пустые и неполные поля не попадают в список. -->
+<a class="episode" href="/series/no_date/season_8/episode_9/"><span>8 сезон 9 серия</span></a>
+<a class="episode" href="/series//season_1/episode_1/"><span>1 сезон 1 серия</span><time>17.08.2020</time></a>
+<!-- Невозможная дата совпадает с шаблоном, но parseDate вернёт zero. -->
+<a class="episode" href="/series/bad_clock/season_9/episode_10/"><span>9 сезон 10 серия</span><time>31.02.2020</time></a>
+<!-- Второй блок того же сериала: в карте имён остаётся первый. -->
+<section class="hor-breaker dashed"><a href="/series/alpha_show/"></a>
+ <div class="name-ru">Альфа Позже</div><div class="name-en">Alpha Later</div>
+</section>
+</body></html>

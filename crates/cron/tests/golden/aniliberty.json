@@ -1,0 +1,1622 @@
+{
+ "badjson": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "bigint": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "bom": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "buckets": {
+  "bleach:bleach": {
+   "http://HOST/anime/releases/release/h06?hash=h06": {
+    "_sn": "bleach",
+    "_so": "bleach",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:h06",
+    "name": "Bleach",
+    "originalname": "BLEACH",
+    "quality": 360,
+    "relased": -5,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Bleach / [b]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "special"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/releases/release/h06?hash=h06",
+    "videotype": "tv"
+   }
+  },
+  "onlyenglish:onlyenglish": {
+   "http://HOST/anime/releases/release/h05?hash=h05": {
+    "_sn": "onlyenglish",
+    "_so": "onlyenglish",
+    "createTime": "2024-05-01T10:00:00.5Z",
+    "magnet": "magnet:?xt=urn:btih:h05",
+    "name": "Only English",
+    "originalname": "Only English",
+    "quality": 480,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Only English",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "ona"
+    ],
+    "updateTime": "2024-05-01T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h05?hash=h05"
+   }
+  },
+  "байты:bytes": {
+   "http://HOST/anime/releases/release/h19?hash=h19": {
+    "_sn": "байты",
+    "_so": "bytes",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h19",
+    "name": "Байты ���",
+    "originalname": "Bytes",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Байты ��� / Bytes / 2020 / [1080p ���]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h19?hash=h19",
+    "videotype": "tv"
+   }
+  },
+  "безметы:nometa": {
+   "http://HOST/anime/releases/release/h41?hash=h41": {
+    "_sn": "безметы",
+    "_so": "nometa",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h41",
+    "name": "Без меты",
+    "originalname": "No Meta",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Без меты / No Meta / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h41?hash=h41",
+    "videotype": "tv"
+   }
+  },
+  "безымянный:nameless": {
+   "http://HOST/api/v1/anime/torrents/": {
+    "_sn": "безымянный",
+    "_so": "nameless",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:nohash",
+    "name": "Безымянный",
+    "originalname": "Nameless",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Безымянный / Nameless / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "dorama"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/api/v1/anime/torrents/",
+    "videotype": "tv"
+   }
+  },
+  "доошибки:beforeerror": {
+   "http://HOST/anime/releases/release/h47?hash=h47": {
+    "_sn": "доошибки",
+    "_so": "beforeerror",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h47",
+    "name": "До ошибки",
+    "originalname": "Before Error",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "До ошибки / Before Error / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h47?hash=h47",
+    "videotype": "tv"
+   }
+  },
+  "дорама:drama": {
+   "http://HOST/anime/releases/release/h31?hash=h31": {
+    "_sn": "дорама",
+    "_so": "drama",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h31",
+    "name": "Дорама",
+    "originalname": "Drama",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Дорама / Drama / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "dorama"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h31?hash=h31",
+    "videotype": "movie"
+   }
+  },
+  "дыра:gapone": {
+   "http://HOST/anime/releases/release/h45?hash=h45": {
+    "_sn": "дыра",
+    "_so": "gapone",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h45",
+    "name": "Дыра",
+    "originalname": "Gap One",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Дыра / Gap One / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h45?hash=h45",
+    "videotype": "tv"
+   }
+  },
+  "дыра:gapthree": {
+   "http://HOST/anime/releases/release/h46?hash=h46": {
+    "_sn": "дыра",
+    "_so": "gapthree",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h46",
+    "name": "Дыра",
+    "originalname": "Gap Three",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Дыра / Gap Three / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h46?hash=h46",
+    "videotype": "tv"
+   }
+  },
+  "ежиквшелке:hedgehog": {
+   "http://HOST/anime/releases/release/h28?hash=h28": {
+    "_sn": "ежиквшелке",
+    "_so": "hedgehog",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h28",
+    "name": "Ёжик в щелке",
+    "originalname": "Hedgehog",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Ёжик в щелке / Hedgehog / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h28?hash=h28",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualitya": {
+   "http://HOST/anime/releases/release/h22?hash=h22": {
+    "_sn": "качество",
+    "_so": "qualitya",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h22",
+    "name": "Качество",
+    "originalname": "Quality A",
+    "quality": 2160,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality A / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h22?hash=h22",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualityb": {
+   "http://HOST/anime/releases/release/h23?hash=h23": {
+    "_sn": "качество",
+    "_so": "qualityb",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h23",
+    "name": "Качество",
+    "originalname": "Quality B",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality B / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h23?hash=h23",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualityc": {
+   "http://HOST/anime/releases/release/h24?hash=h24": {
+    "_sn": "качество",
+    "_so": "qualityc",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h24",
+    "name": "Качество",
+    "originalname": "Quality C",
+    "quality": 480,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality C / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h24?hash=h24",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualityd": {
+   "http://HOST/anime/releases/release/h25?hash=h25": {
+    "_sn": "качество",
+    "_so": "qualityd",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h25",
+    "name": "Качество",
+    "originalname": "Quality D",
+    "quality": 2160,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality D / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h25?hash=h25",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualitye": {
+   "http://HOST/anime/releases/release/h26?hash=h26": {
+    "_sn": "качество",
+    "_so": "qualitye",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h26",
+    "name": "Качество",
+    "originalname": "Quality E",
+    "quality": 480,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality E / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h26?hash=h26",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualityf": {
+   "http://HOST/anime/releases/release/h27?hash=h27": {
+    "_sn": "качество",
+    "_so": "qualityf",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h27",
+    "name": "Качество",
+    "originalname": "Quality F",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality F / 2020 / [a]\n[b]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h27?hash=h27",
+    "videotype": "tv"
+   }
+  },
+  "качество:qualityg": {
+   "http://HOST/anime/releases/release/h29?hash=h29": {
+    "_sn": "качество",
+    "_so": "qualityg",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h29",
+    "name": "Качество",
+    "originalname": "Quality G",
+    "quality": 480,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Качество / Quality G / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h29?hash=h29",
+    "videotype": "tv"
+   }
+  },
+  "массив:arrayone": {
+   "http://HOST/anime/releases/release/h51?hash=h51": {
+    "_sn": "массив",
+    "_so": "arrayone",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h51",
+    "name": "Массив",
+    "originalname": "Array One",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 7,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Массив / Array One / 2020 / [дописано]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h51?hash=h51",
+    "videotype": "tv"
+   }
+  },
+  "метаnull:nullmeta": {
+   "http://HOST/anime/releases/release/h42?hash=h42": {
+    "_sn": "метаnull",
+    "_so": "nullmeta",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h42",
+    "name": "Мета null",
+    "originalname": "Null Meta",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Мета null / Null Meta / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h42?hash=h42",
+    "videotype": "tv"
+   }
+  },
+  "минусноль:minuszero": {
+   "http://HOST/anime/releases/release/h20?hash=h20": {
+    "_sn": "минусноль",
+    "_so": "minuszero",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h20",
+    "name": "Минус ноль",
+    "originalname": "Minus Zero",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 3,
+    "sizeName": "-0.00 Mb",
+    "title": "Минус ноль / Minus Zero / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2023-06-01 12:00:00",
+    "url": "http://HOST/anime/releases/release/h20?hash=h20",
+    "videotype": "tv"
+   }
+  },
+  "наруто:naruto": {
+   "http://HOST/anime/releases/release/naruto?hash=h01": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "2024-05-01T07:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:h01",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2002,
+    "sid": 10,
+    "size": 1073741824,
+    "sizeName": "1.00 GB",
+    "title": "Наруто / Naruto / 2002 / [1080p] [HEVC] [Ru]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/releases/release/naruto?hash=h01",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/releases/release/naruto?hash=h02": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h02",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "quality": 720,
+    "relased": 2002,
+    "sid": 1,
+    "size": 125829,
+    "sizeName": "0.12 Mb",
+    "title": "Наруто / Naruto / 2002 / [720p]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/releases/release/naruto?hash=h02",
+    "videotype": "tv"
+   }
+  },
+  "ниже:lower": {
+   "http://HOST/anime/releases/release/h44?hash=h44": {
+    "_sn": "ниже",
+    "_so": "lower",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h44",
+    "name": "Ниже",
+    "originalname": "Lower",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Ниже / Lower / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h44?hash=h44",
+    "videotype": "tv"
+   }
+  },
+  "однастраница:onepage": {
+   "http://HOST/anime/releases/release/h43?hash=h43": {
+    "_sn": "однастраница",
+    "_so": "onepage",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h43",
+    "name": "Одна страница",
+    "originalname": "One Page",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Одна страница / One Page / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h43?hash=h43",
+    "videotype": "tv"
+   }
+  },
+  "отрицательный:negative": {
+   "http://HOST/anime/releases/release/h13?hash=h13": {
+    "_sn": "отрицательный",
+    "_so": "negative",
+    "createTime": "-0001-12-31T23:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h13",
+    "name": "Отрицательный",
+    "originalname": "Negative",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Отрицательный / Negative / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "ova"
+    ],
+    "updateTime": "-0001-12-31T23:00:00Z",
+    "url": "http://HOST/anime/releases/release/h13?hash=h13",
+    "videotype": "tv"
+   }
+  },
+  "повтор:duplicate": {
+   "http://HOST/anime/releases/release/dup?hash=h16": {
+    "_sn": "повтор",
+    "_so": "duplicate",
+    "createTime": "2024-05-05T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h16",
+    "name": "Повтор",
+    "originalname": "Duplicate",
+    "quality": 1080,
+    "relased": 2015,
+    "sid": 5,
+    "sizeName": "0.00 Mb",
+    "title": "Повтор / Duplicate / 2015 / [1080p]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/releases/release/dup?hash=h16"
+   }
+  },
+  "последняя:last": {
+   "http://HOST/anime/releases/release/h32?hash=h32": {
+    "_sn": "последняя",
+    "_so": "last",
+    "createTime": "2024-05-06T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h32",
+    "name": "Последняя",
+    "originalname": "Last",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Последняя / Last / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h32?hash=h32",
+    "videotype": "tv"
+   }
+  },
+  "пробел:nbsp": {
+   "http://HOST/anime/releases/release/h33?hash=h33": {
+    "_sn": "пробел",
+    "_so": "nbsp",
+    "createTime": "2024-05-01T01:00:00.012345Z",
+    "magnet": "magnet:?xt=urn:btih:h33",
+    "name": "Пробел",
+    "originalname": "Nbsp",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Пробел / Nbsp / 2020 / [720p]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-08T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h33?hash=h33",
+    "videotype": "tv"
+   }
+  },
+  "пробелы:spaces": {
+   "http://HOST/api/v1/anime/torrents/h12?hash=h12": {
+    "_sn": "пробелы",
+    "_so": "spaces",
+    "createTime": "2023-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h12",
+    "name": "Пробелы",
+    "originalname": "Spaces",
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1.00 Mb",
+    "title": "Пробелы / Spaces / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "ona"
+    ],
+    "updateTime": "-0001-12-31T23:00:00Z",
+    "url": "http://HOST/api/v1/anime/torrents/h12?hash=h12",
+    "videotype": "tv"
+   }
+  },
+  "размер:size": {
+   "http://HOST/anime/releases/release/h21?hash=h21": {
+    "_sn": "размер",
+    "_so": "size",
+    "createTime": "2024-05-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h21",
+    "name": "Размер",
+    "originalname": "Size",
+    "quality": 2160,
+    "relased": 2020,
+    "sid": 1,
+    "size": 1073741824,
+    "sizeName": "1024.00 Mb",
+    "title": "Размер / Size / 2020",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2024-05-02T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/h21?hash=h21",
+    "videotype": "tv"
+   }
+  },
+  "регистр:case": {
+   "http://HOST/anime/releases/release/case?hash=h15": {
+    "_sn": "регистр",
+    "_so": "case",
+    "createTime": "2024-05-03T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h15",
+    "name": "Регистр",
+    "originalname": "Case",
+    "quality": 720,
+    "relased": 2010,
+    "sid": 4,
+    "size": 2097152,
+    "sizeName": "2.00 Mb",
+    "title": "Регистр / Case / 2010 / [720]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "movie"
+    ],
+    "updateTime": "2024-05-04T10:00:00Z",
+    "url": "http://HOST/anime/releases/release/case?hash=h15",
+    "videotype": "web"
+   }
+  },
+  "толькорусское:толькорусское": {
+   "http://HOST/anime/releases/release/h04?hash=h04": {
+    "_sn": "толькорусское",
+    "_so": "толькорусское",
+    "createTime": "2024-05-01T10:00:00.012345Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:h04",
+    "name": "Только русское",
+    "originalname": "Только русское",
+    "quality": 480,
+    "sid": 1,
+    "size": 398458,
+    "sizeName": "0.38 Mb",
+    "title": "Только русское",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "ova"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/releases/release/h04?hash=h04",
+    "videotype": "tv"
+   }
+  },
+  "ходячийзамок:howlsmovingcastle": {
+   "http://HOST/anime/releases/release/howl/?hash=h03": {
+    "_sn": "ходячийзамок",
+    "_so": "howlsmovingcastle",
+    "createTime": "2024-05-01T09:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:h03",
+    "name": "Ходячий замок",
+    "originalname": "Howl's Moving Castle",
+    "quality": 2160,
+    "relased": 2004,
+    "sid": 1,
+    "size": 1099511627776,
+    "sizeName": "1.00 TB",
+    "title": "Ходячий замок / Howl's Moving Castle / 2004 / [BDRip 2160p HDR]",
+    "trackerName": "aniliberty",
+    "types": [
+     "anime",
+     "movie"
+    ],
+    "updateTime": "2024-05-01T09:00:00Z",
+    "url": "http://HOST/anime/releases/release/howl/?hash=h03",
+    "videotype": "tv"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "changed": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 1,
+  "parsed": 4,
+  "skipped": 1,
+  "status": "ok",
+  "text": "parsed=4 +0 ~3 =1 failed=0",
+  "updated": 3
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "conf",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "disabled": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "disabled",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "dupdata": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 1,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=1 +1 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "dupnull": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "empty": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "emptydata": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "expint": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "fail2": {
+  "code": 500,
+  "error": "http status 503",
+  "status": "error"
+ },
+ "first": {
+  "added": 13,
+  "code": 200,
+  "failed": 5,
+  "lastPage": 3,
+  "parsed": 15,
+  "skipped": 1,
+  "status": "ok",
+  "text": "parsed=15 +13 ~1 =1 failed=5",
+  "updated": 1
+ },
+ "floatint": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "from_only": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 3,
+  "parsed": 9,
+  "skipped": 9,
+  "status": "ok",
+  "text": "parsed=9 +0 ~0 =9 failed=0",
+  "updated": 0
+ },
+ "gap": {
+  "added": 2,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 3,
+  "parsed": 2,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=2 +2 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "index": {
+  "bleach:bleach": "\u003cnow\u003e",
+  "onlyenglish:onlyenglish": "2024-05-01T10:00:00Z",
+  "байты:bytes": "2024-05-02T10:00:00Z",
+  "безметы:nometa": "2024-05-02T10:00:00Z",
+  "безымянный:nameless": "\u003cnow\u003e",
+  "доошибки:beforeerror": "2024-05-02T10:00:00Z",
+  "дорама:drama": "2024-05-02T10:00:00Z",
+  "дыра:gapone": "2024-05-02T10:00:00Z",
+  "дыра:gapthree": "2024-05-02T10:00:00Z",
+  "ежиквшелке:hedgehog": "2024-05-02T10:00:00Z",
+  "качество:qualitya": "2024-05-02T10:00:00Z",
+  "качество:qualityb": "2024-05-02T10:00:00Z",
+  "качество:qualityc": "2024-05-02T10:00:00Z",
+  "качество:qualityd": "2024-05-02T10:00:00Z",
+  "качество:qualitye": "2024-05-02T10:00:00Z",
+  "качество:qualityf": "2024-05-02T10:00:00Z",
+  "качество:qualityg": "2024-05-02T10:00:00Z",
+  "массив:arrayone": "2024-05-02T10:00:00Z",
+  "метаnull:nullmeta": "2024-05-02T10:00:00Z",
+  "минусноль:minuszero": "2023-06-01T12:00:00Z",
+  "наруто:naruto": "\u003cnow\u003e",
+  "ниже:lower": "2024-05-02T10:00:00Z",
+  "однастраница:onepage": "2024-05-02T10:00:00Z",
+  "отрицательный:negative": "\u003cnow\u003e",
+  "повтор:duplicate": "\u003cnow\u003e",
+  "последняя:last": "2024-05-02T10:00:00Z",
+  "пробел:nbsp": "2024-05-08T10:00:00Z",
+  "пробелы:spaces": "2023-01-01T00:00:00Z",
+  "размер:size": "2024-05-02T10:00:00Z",
+  "регистр:case": "2024-05-04T10:00:00Z",
+  "толькорусское:толькорусское": "\u003cnow\u003e",
+  "ходячийзамок:howlsmovingcastle": "2024-05-01T09:00:00Z"
+ },
+ "log": [
+  "[b]",
+  "added   | http://HOST/anime/releases/release/case?hash=h15 | Регистр / Case / 2010 / [720]",
+  "added   | http://HOST/anime/releases/release/dup?hash=h16 | Повтор / Duplicate / 2015 / [1080p]",
+  "added   | http://HOST/anime/releases/release/h04?hash=h04 | Только русское",
+  "added   | http://HOST/anime/releases/release/h05?hash=h05 | Only English",
+  "added   | http://HOST/anime/releases/release/h06?hash=h06 | Bleach / [b]",
+  "added   | http://HOST/anime/releases/release/h13?hash=h13 | Отрицательный / Negative / 2020",
+  "added   | http://HOST/anime/releases/release/h19?hash=h19 | Байты ��� / Bytes / 2020 / [1080p ���]",
+  "added   | http://HOST/anime/releases/release/h20?hash=h20 | Минус ноль / Minus Zero / 2020",
+  "added   | http://HOST/anime/releases/release/h21?hash=h21 | Размер / Size / 2020",
+  "added   | http://HOST/anime/releases/release/h22?hash=h22 | Качество / Quality A / 2020",
+  "added   | http://HOST/anime/releases/release/h23?hash=h23 | Качество / Quality B / 2020",
+  "added   | http://HOST/anime/releases/release/h24?hash=h24 | Качество / Quality C / 2020",
+  "added   | http://HOST/anime/releases/release/h25?hash=h25 | Качество / Quality D / 2020",
+  "added   | http://HOST/anime/releases/release/h26?hash=h26 | Качество / Quality E / 2020",
+  "added   | http://HOST/anime/releases/release/h27?hash=h27 | Качество / Quality F / 2020 / [a]",
+  "added   | http://HOST/anime/releases/release/h28?hash=h28 | Ёжик в щелке / Hedgehog / 2020",
+  "added   | http://HOST/anime/releases/release/h29?hash=h29 | Качество / Quality G / 2020",
+  "added   | http://HOST/anime/releases/release/h31?hash=h31 | Дорама / Drama / 2020",
+  "added   | http://HOST/anime/releases/release/h32?hash=h32 | Последняя / Last / 2020",
+  "added   | http://HOST/anime/releases/release/h33?hash=h33 | Пробел / Nbsp / 2020 / [720p]",
+  "added   | http://HOST/anime/releases/release/h41?hash=h41 | Без меты / No Meta / 2020",
+  "added   | http://HOST/anime/releases/release/h42?hash=h42 | Мета null / Null Meta / 2020",
+  "added   | http://HOST/anime/releases/release/h43?hash=h43 | Одна страница / One Page / 2020",
+  "added   | http://HOST/anime/releases/release/h44?hash=h44 | Ниже / Lower / 2020",
+  "added   | http://HOST/anime/releases/release/h45?hash=h45 | Дыра / Gap One / 2020",
+  "added   | http://HOST/anime/releases/release/h46?hash=h46 | Дыра / Gap Three / 2020",
+  "added   | http://HOST/anime/releases/release/h47?hash=h47 | До ошибки / Before Error / 2020",
+  "added   | http://HOST/anime/releases/release/h51?hash=h51 | Массив / Array One / 2020 / [дописано]",
+  "added   | http://HOST/anime/releases/release/howl/?hash=h03 | Ходячий замок / Howl's Moving Castle / 2004 / [BDRip 2160p HDR]",
+  "added   | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "added   | http://HOST/anime/releases/release/naruto?hash=h02 | Наруто / Naruto / 2002 / [720p]",
+  "added   | http://HOST/api/v1/anime/torrents/ | Безымянный / Nameless / 2020",
+  "added   | http://HOST/api/v1/anime/torrents/h12?hash=h12 | Пробелы / Spaces / 2020",
+  "updated | http://HOST/anime/releases/release/h04?hash=h04 | Только русское",
+  "updated | http://HOST/anime/releases/release/h06?hash=h06 | Bleach / [b]",
+  "updated | http://HOST/anime/releases/release/h06?hash=h06 | Bleach / [b]",
+  "updated | http://HOST/anime/releases/release/h06?hash=h06 | Bleach / [b]",
+  "updated | http://HOST/anime/releases/release/h06?hash=h06 | Bleach / [b]",
+  "updated | http://HOST/anime/releases/release/h20?hash=h20 | Минус ноль / Minus Zero / 2020",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC]",
+  "updated | http://HOST/anime/releases/release/naruto?hash=h01 | Наруто / Naruto / 2002 / [1080p] [HEVC] [Ru]",
+  "updated | http://HOST/api/v1/anime/torrents/ | Безымянный / Nameless / 2020",
+  "updated | http://HOST/api/v1/anime/torrents/ | Безымянный / Nameless / 2020",
+  "updated | http://HOST/api/v1/anime/torrents/ | Безымянный / Nameless / 2020",
+  "updated | http://HOST/api/v1/anime/torrents/ | Безымянный / Nameless / 2020"
+ ],
+ "lowlast": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 2,
+  "parsed": 1,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=1 +1 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "maxpage": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "maxrange": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "negative": {
+  "added": 0,
+  "code": 200,
+  "failed": 5,
+  "lastPage": 3,
+  "parsed": 15,
+  "skipped": 11,
+  "status": "ok",
+  "text": "parsed=15 +0 ~4 =11 failed=5",
+  "updated": 4
+ },
+ "nometa": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 3,
+  "skipped": 2,
+  "status": "ok",
+  "text": "parsed=3 +1 ~0 =2 failed=0",
+  "updated": 0
+ },
+ "nulldata": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nulljson": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nullmeta": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 2,
+  "skipped": 1,
+  "status": "ok",
+  "text": "parsed=2 +1 ~0 =1 failed=0",
+  "updated": 0
+ },
+ "range": {
+  "added": 12,
+  "code": 200,
+  "failed": 5,
+  "lastPage": 3,
+  "parsed": 27,
+  "skipped": 11,
+  "status": "ok",
+  "text": "parsed=27 +12 ~4 =11 failed=5",
+  "updated": 4
+ },
+ "refused": {
+  "code": 500,
+  "error": "Get \"http://127.0.0.1:1/api/v1/anime/torrents?page=1\u0026limit=50\": dial tcp 127.0.0.1:1: connect: connection refused",
+  "status": "error"
+ },
+ "repeat": {
+  "added": 0,
+  "code": 200,
+  "failed": 5,
+  "lastPage": 3,
+  "parsed": 15,
+  "skipped": 11,
+  "status": "ok",
+  "text": "parsed=15 +0 ~4 =11 failed=5",
+  "updated": 4
+ },
+ "requests": {
+  "badjson": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "bigint": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "bom": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "changed": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "dupdata": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "dupnull": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "empty": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "emptydata": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "expint": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "fail2": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   }
+  ],
+  "first": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "floatint": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "from_only": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   }
+  ],
+  "gap": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "held": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "lowlast": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "maxpage": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=9223372036854775807\u0026limit=50"
+   }
+  ],
+  "maxrange": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=9223372036854775806\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=9223372036854775807\u0026limit=50"
+   }
+  ],
+  "negative": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "nometa": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "nulldata": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "nulljson": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "nullmeta": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   }
+  ],
+  "range": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "repeat": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "reverse": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "shrink": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "slash": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=3\u0026limit=50"
+   }
+  ],
+  "status404": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "status503": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "strmeta": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "strval": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "to_only": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=2\u0026limit=50"
+   }
+  ],
+  "trailing": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "typeerr": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "typeerr_deep": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ],
+  "ws": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "uri": "/api/v1/anime/torrents?page=1\u0026limit=50"
+   }
+  ]
+ },
+ "reverse": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 3,
+  "parsed": 12,
+  "skipped": 12,
+  "status": "ok",
+  "text": "parsed=12 +0 ~0 =12 failed=0",
+  "updated": 0
+ },
+ "shrink": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 1,
+  "parsed": 1,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=1 +1 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "slash": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 3,
+  "parsed": 3,
+  "skipped": 3,
+  "status": "ok",
+  "text": "parsed=3 +0 ~0 =3 failed=0",
+  "updated": 0
+ },
+ "status404": {
+  "code": 500,
+  "error": "http status 404",
+  "status": "error"
+ },
+ "status503": {
+  "code": 500,
+  "error": "http status 503",
+  "status": "error"
+ },
+ "strmeta": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "strval": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "to_only": {
+  "added": 0,
+  "code": 200,
+  "failed": 5,
+  "lastPage": 3,
+  "parsed": 24,
+  "skipped": 20,
+  "status": "ok",
+  "text": "parsed=24 +0 ~4 =20 failed=5",
+  "updated": 4
+ },
+ "trailing": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "typeerr": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "typeerr_deep": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "ws": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "lastPage": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ }
+}

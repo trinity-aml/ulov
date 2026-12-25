@@ -1,0 +1,5649 @@
+{
+ "bigpage": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 0,
+   "286": 0,
+   "287": 0,
+   "288": 0,
+   "300": 0,
+   "31": 0,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 0,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 dup=0 failed=0",
+  "updated": 0
+ },
+ "broken": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 2
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 29,
+  "skipped": 23,
+  "status": "ok",
+  "text": "fetched=29 +0 ~2 =23 dup=2 failed=0",
+  "updated": 2
+ },
+ "broken_all": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "broken_tasks": {
+  "121": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "125": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "144": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "146": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "267": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "270": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "271": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "272": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "273": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "277": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "282": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "286": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "287": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "288": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "300": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "303": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 3,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "31": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "33": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "39": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "40": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "41": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "43": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "44": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "46": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ]
+ },
+ "buckets": {
+  "безсидов:noseeds": {
+   "http://HOST/kr/viewtopic.php?t=1019": {
+    "_sn": "безсидов",
+    "_so": "noseeds",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001019\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Без сидов",
+    "originalname": "No Seeds",
+    "quality": 480,
+    "relased": 2010,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Без сидов / No Seeds (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1019",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1019": {
+    "_sn": "безсидов",
+    "_so": "noseeds",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001019\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Без сидов",
+    "originalname": "No Seeds",
+    "quality": 480,
+    "relased": 2010,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Без сидов / No Seeds (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1019",
+    "videotype": "sdr"
+   }
+  },
+  "восьмой:восьмой": {
+   "http://HOST/kr/viewtopic.php?t=1008": {
+    "_sn": "восьмой",
+    "_so": "восьмой",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001008\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Восьмой",
+    "originalname": "Восьмой",
+    "pir": 2,
+    "quality": 480,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Восьмой / Eighth",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1008",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1008": {
+    "_sn": "восьмой",
+    "_so": "восьмой",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001008\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Восьмой",
+    "originalname": "Восьмой",
+    "pir": 2,
+    "quality": 480,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Восьмой / Eighth",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1008",
+    "videotype": "sdr"
+   }
+  },
+  "годы:years": {
+   "http://HOST/kr/viewtopic.php?t=1024": {
+    "_sn": "годы",
+    "_so": "years",
+    "createTime": "1999-12-31T20:59:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001024\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Годы",
+    "originalname": "Years",
+    "pir": 2,
+    "quality": 480,
+    "relased": 1999,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Годы / Years (1999-2000)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1024",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1024": {
+    "_sn": "годы",
+    "_so": "years",
+    "createTime": "1999-12-31T20:59:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001024\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Годы",
+    "originalname": "Years",
+    "pir": 2,
+    "quality": 480,
+    "relased": 1999,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Годы / Years (1999-2000)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1024",
+    "videotype": "sdr"
+   }
+  },
+  "мульт:cartoon": {
+   "http://HOST/kr/viewtopic.php?t=4301": {
+    "_sn": "мульт",
+    "_so": "cartoon",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004301\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Мульт",
+    "originalname": "Cartoon",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Мульт / Cartoon (2020)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=4301",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=4301": {
+    "_sn": "мульт",
+    "_so": "cartoon",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004301\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Мульт",
+    "originalname": "Cartoon",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Мульт / Cartoon (2020)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=4301",
+    "videotype": "sdr"
+   }
+  },
+  "новый:new": {
+   "http://HOST/viewtopic.php?t=1040": {
+    "_sn": "новый",
+    "_so": "new",
+    "createTime": "2026-12-15T09:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001040\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Новый",
+    "originalname": "New",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2026,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Новый / New (2026)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1040",
+    "videotype": "sdr"
+   }
+  },
+  "нулевойгод:yearzero": {
+   "http://HOST/kr/viewtopic.php?t=1015": {
+    "_sn": "нулевойгод",
+    "_so": "yearzero",
+    "createTime": "-0001-12-31T21:29:43Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001015\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Нулевой год",
+    "originalname": "Year Zero",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Нулевой год / Year Zero (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1015",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1015": {
+    "_sn": "нулевойгод",
+    "_so": "yearzero",
+    "createTime": "-0001-12-31T21:29:43Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001015\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Нулевой год",
+    "originalname": "Year Zero",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Нулевой год / Year Zero (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1015",
+    "videotype": "sdr"
+   }
+  },
+  "ответ503:status503": {
+   "http://HOST/kr/viewtopic.php?t=2881": {
+    "_sn": "ответ503",
+    "_so": "status503",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002881\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Ответ 503",
+    "originalname": "Status 503",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2012,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Ответ 503 / Status 503 (2012)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2881",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2881": {
+    "_sn": "ответ503",
+    "_so": "status503",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002881\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Ответ 503",
+    "originalname": "Status 503",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2012,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Ответ 503 / Status 503 (2012)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2881",
+    "videotype": "sdr"
+   }
+  },
+  "первыйгод:yearone": {
+   "http://HOST/kr/viewtopic.php?t=1014": {
+    "_sn": "первыйгод",
+    "_so": "yearone",
+    "createTime": "0000-12-31T21:29:43Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001014\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Первый год",
+    "originalname": "Year One",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Первый год / Year One (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1014",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1014": {
+    "_sn": "первыйгод",
+    "_so": "yearone",
+    "createTime": "0000-12-31T21:29:43Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001014\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Первый год",
+    "originalname": "Year One",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Первый год / Year One (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1014",
+    "videotype": "sdr"
+   }
+  },
+  "пятый:fifth": {
+   "http://HOST/kr/viewtopic.php?t=1005": {
+    "_sn": "пятый",
+    "_so": "fifth",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001005\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Пятый",
+    "originalname": "Fifth",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2016,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Пятый / Fifth (2016)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1005",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1005": {
+    "_sn": "пятый",
+    "_so": "fifth",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001005\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Пятый",
+    "originalname": "Fifth",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2016,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Пятый / Fifth (2016)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1005",
+    "videotype": "sdr"
+   }
+  },
+  "седьмой:seventh": {
+   "http://HOST/kr/viewtopic.php?t=1007": {
+    "_sn": "седьмой",
+    "_so": "seventh",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001007\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Седьмой",
+    "originalname": "Seventh",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2014,
+    "sid": 5,
+    "size": 1610612736,
+    "sizeName": "1.5 GB",
+    "title": "Седьмой / Seventh (2014)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1007",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1007": {
+    "_sn": "седьмой",
+    "_so": "seventh",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001007\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Седьмой",
+    "originalname": "Seventh",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2014,
+    "sid": 5,
+    "size": 1610612736,
+    "sizeName": "1.5 GB",
+    "title": "Седьмой / Seventh (2014)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1007",
+    "videotype": "sdr"
+   }
+  },
+  "сериал:serial": {
+   "http://HOST/kr/viewtopic.php?t=2001": {
+    "_sn": "сериал",
+    "_so": "serial",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002001\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал",
+    "originalname": "Serial",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2020,
+    "seasons": [
+     1,
+     2
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал / Alt / Serial [S01-02] (2020-2021)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2001",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2001": {
+    "_sn": "сериал",
+    "_so": "serial",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002001\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал",
+    "originalname": "Serial",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2020,
+    "seasons": [
+     1,
+     2
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал / Alt / Serial [S01-02] (2020-2021)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2001",
+    "videotype": "sdr"
+   }
+  },
+  "сериалдва:serialtwo": {
+   "http://HOST/kr/viewtopic.php?t=2002": {
+    "_sn": "сериалдва",
+    "_so": "serialtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002002\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал два",
+    "originalname": "Serial Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2021,
+    "seasons": [
+     1
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал два / Serial Two [S01] (2021)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2002",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2002": {
+    "_sn": "сериалдва",
+    "_so": "serialtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002002\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал два",
+    "originalname": "Serial Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2021,
+    "seasons": [
+     1
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал два / Serial Two [S01] (2021)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2002",
+    "videotype": "sdr"
+   }
+  },
+  "сериалпять:serialfiveсезон1": {
+   "http://HOST/kr/viewtopic.php?t=2005": {
+    "_sn": "сериалпять",
+    "_so": "serialfiveсезон1",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002005\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал пять",
+    "originalname": "Serial Five [Сезон 1]",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2018,
+    "seasons": [
+     1
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал пять / Serial Five [Сезон 1] (2018)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2005",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2005": {
+    "_sn": "сериалпять",
+    "_so": "serialfiveсезон1",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002005\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал пять",
+    "originalname": "Serial Five [Сезон 1]",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2018,
+    "seasons": [
+     1
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал пять / Serial Five [Сезон 1] (2018)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2005",
+    "videotype": "sdr"
+   }
+  },
+  "сериалтри:сериалтри": {
+   "http://HOST/kr/viewtopic.php?t=2003": {
+    "_sn": "сериалтри",
+    "_so": "сериалтри",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002003\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал три",
+    "originalname": "Сериал три",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2022,
+    "seasons": [
+     3
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал три [S03] (2022)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2003",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2003": {
+    "_sn": "сериалтри",
+    "_so": "сериалтри",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002003\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал три",
+    "originalname": "Сериал три",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2022,
+    "seasons": [
+     3
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал три [S03] (2022)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2003",
+    "videotype": "sdr"
+   }
+  },
+  "сериалчетыре:serialfour": {
+   "http://HOST/kr/viewtopic.php?t=2004": {
+    "_sn": "сериалчетыре",
+    "_so": "serialfour",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002004\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал четыре",
+    "originalname": "Serial Four",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал четыре / Serial Four (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=2004",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=2004": {
+    "_sn": "сериалчетыре",
+    "_so": "serialfour",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002004\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал четыре",
+    "originalname": "Serial Four",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал четыре / Serial Four (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2004",
+    "videotype": "sdr"
+   }
+  },
+  "сериалшесть:serialsix": {
+   "http://HOST/viewtopic.php?t=2006": {
+    "_sn": "сериалшесть",
+    "_so": "serialsix",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000002006\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Сериал шесть",
+    "originalname": "Serial Six",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2023,
+    "seasons": [
+     1
+    ],
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Сериал шесть / Serial Six [S01] (2023)",
+    "trackerName": "korsars",
+    "types": [
+     "serial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=2006",
+    "videotype": "sdr"
+   }
+  },
+  "страницадва:pagetwo": {
+   "http://HOST/viewtopic.php?t=1030": {
+    "_sn": "страницадва",
+    "_so": "pagetwo",
+    "createTime": "2026-11-02T05:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001030\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Страница два",
+    "originalname": "Page Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2011,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Страница два / Page Two (2011)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1030",
+    "videotype": "sdr"
+   }
+  },
+  "третий:третий": {
+   "http://HOST/kr/viewtopic.php?t=1003": {
+    "_sn": "третий",
+    "_so": "третий",
+    "createTime": "2026-11-29T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001003\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Третий",
+    "originalname": "Третий",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2018,
+    "sid": 5,
+    "size": 734003200,
+    "sizeName": "700 MB",
+    "title": "Третий (2018)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1003",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1003": {
+    "_sn": "третий",
+    "_so": "третий",
+    "createTime": "2026-11-29T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001003\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Третий",
+    "originalname": "Третий",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2018,
+    "sid": 5,
+    "size": 734003200,
+    "sizeName": "700 MB",
+    "title": "Третий (2018)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1003",
+    "videotype": "sdr"
+   }
+  },
+  "тридцатьодин:thirtyone": {
+   "http://HOST/kr/viewtopic.php?t=3101": {
+    "_sn": "тридцатьодин",
+    "_so": "thirtyone",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000003101\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Тридцать один",
+    "originalname": "Thirty One",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2013,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Тридцать один / Thirty One (2013)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=3101",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=3101": {
+    "_sn": "тридцатьодин",
+    "_so": "thirtyone",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000003101\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Тридцать один",
+    "originalname": "Thirty One",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2013,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Тридцать один / Thirty One (2013)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=3101",
+    "videotype": "sdr"
+   }
+  },
+  "тысяча:1917": {
+   "http://HOST/kr/viewtopic.php?t=1026": {
+    "_sn": "тысяча",
+    "_so": "1917",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001026\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Тысяча",
+    "originalname": "1917",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Тысяча / 1917 (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1026",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1026": {
+    "_sn": "тысяча",
+    "_so": "1917",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001026\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Тысяча",
+    "originalname": "1917",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Тысяча / 1917 (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1026",
+    "videotype": "sdr"
+   }
+  },
+  "фильм:film": {
+   "http://HOST/kr/viewtopic.php?t=1001": {
+    "_sn": "фильм",
+    "_so": "film",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001001\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм",
+    "originalname": "Film",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Фильм / Alt / Film (2020) BDRip 1080p",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1001",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1001": {
+    "_sn": "фильм",
+    "_so": "film",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001001\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм",
+    "originalname": "Film",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2020,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Фильм / Alt / Film (2020) BDRip 1080p",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1001",
+    "videotype": "sdr"
+   }
+  },
+  "фильмдва:filmtwo": {
+   "http://HOST/kr/viewtopic.php?t=1002": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001002\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "quality": 480,
+    "relased": 2019,
+    "sid": 12,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1002",
+    "videotype": "sdr"
+   },
+   "http://HOST/kr/viewtopic.php?t=4302": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004302\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 2147483648,
+    "sizeName": "2 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=4302",
+    "videotype": "sdr"
+   },
+   "http://HOST/kr/viewtopic.php?t=4303": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004303\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 3221225472,
+    "sizeName": "3 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=4303",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1002": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001002\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "quality": 480,
+    "relased": 2019,
+    "sid": 12,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/viewtopic.php?t=1002",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=4302": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004302\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 2147483648,
+    "sizeName": "2 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=4302",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=4303": {
+    "_sn": "фильмдва",
+    "_so": "filmtwo",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000004303\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Фильм два",
+    "originalname": "Film Two",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 5,
+    "size": 3221225472,
+    "sizeName": "3 GB",
+    "title": "Фильм два / Film Two (2019)",
+    "trackerName": "korsars",
+    "types": [
+     "multfilm",
+     "multserial"
+    ],
+    "url": "http://HOST/viewtopic.php?t=4303",
+    "videotype": "sdr"
+   }
+  },
+  "четвертыйampко:fourthco": {
+   "http://HOST/kr/viewtopic.php?t=1004": {
+    "_sn": "четвертыйampко",
+    "_so": "fourthco",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001004\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Четвёртый \u0026amp; Ко",
+    "originalname": "Fourth \"Co\"",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2017,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Четвёртый \u0026amp; Ко / Fourth \"Co\" (2017)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1004",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1004": {
+    "_sn": "четвертыйampко",
+    "_so": "fourthco",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001004\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Четвёртый \u0026amp; Ко",
+    "originalname": "Fourth \"Co\"",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2017,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Четвёртый \u0026amp; Ко / Fourth \"Co\" (2017)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1004",
+    "videotype": "sdr"
+   }
+  },
+  "чужойmagnet:foreign": {
+   "http://HOST/kr/viewtopic.php?t=1021": {
+    "_sn": "чужойmagnet",
+    "_so": "foreign",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001022\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Чужой magnet",
+    "originalname": "Foreign",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Чужой magnet / Foreign (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1021",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1021": {
+    "_sn": "чужойmagnet",
+    "_so": "foreign",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001022\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Чужой magnet",
+    "originalname": "Foreign",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2010,
+    "sid": 5,
+    "size": 1567663063,
+    "sizeName": "1.46 GB",
+    "title": "Чужой magnet / Foreign (2010)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1021",
+    "videotype": "sdr"
+   }
+  },
+  "шестой:sixth": {
+   "http://HOST/kr/viewtopic.php?t=1006": {
+    "_sn": "шестой",
+    "_so": "sixth",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001006\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Шестой",
+    "originalname": "Sixth",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2015,
+    "sid": 5,
+    "size": 2254857830,
+    "sizeName": "2,1 GB",
+    "title": "Шестой / Sixth (2015)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/kr/viewtopic.php?t=1006",
+    "videotype": "sdr"
+   },
+   "http://HOST/viewtopic.php?t=1006": {
+    "_sn": "шестой",
+    "_so": "sixth",
+    "createTime": "2026-12-01T07:31:00Z",
+    "magnet": "magnet:?xt=urn:btih:0000000000000000000000000000000000001006\u0026tr=http%3A%2F%2Fbt.korsars.example%2Fann",
+    "name": "Шестой",
+    "originalname": "Sixth",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2015,
+    "sid": 5,
+    "size": 2254857830,
+    "sizeName": "2,1 GB",
+    "title": "Шестой / Sixth (2015)",
+    "trackerName": "korsars",
+    "types": [
+     "movie"
+    ],
+    "url": "http://HOST/viewtopic.php?t=1006",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "by_category": null,
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "fetched=0 +0 ~0 =0 dup=0 failed=0",
+  "updated": 0
+ },
+ "busy_all": {
+  "code": 200,
+  "status": "ok",
+  "text": "work"
+ },
+ "changed": {
+  "added": 1,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 17,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 28,
+  "skipped": 23,
+  "status": "ok",
+  "text": "fetched=28 +1 ~2 =23 dup=2 failed=0",
+  "updated": 2
+ },
+ "conf": {
+  "code": 500,
+  "error": "korsars: login is not configured: not authorized",
+  "status": "work_login"
+ },
+ "disabled": {
+  "added": 0,
+  "by_category": null,
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "disabled",
+  "text": "fetched=0 +0 ~0 =0 dup=0 failed=0",
+  "updated": 0
+ },
+ "down": {
+  "added": 0,
+  "by_category": {},
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 dup=0 failed=0",
+  "updated": 0
+ },
+ "down_tasks": "{\"status\":\"ok\",\"tasks\":{}}\n",
+ "empty_latest": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "expired": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 25,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =25 dup=2 failed=0",
+  "updated": 0
+ },
+ "first": {
+  "added": 24,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=27 +24 ~0 =1 dup=2 failed=0",
+  "updated": 0
+ },
+ "fresh_all": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "fresh_all_tasks": {
+  "121": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "125": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "144": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "146": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "267": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "270": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "271": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "272": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "273": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "277": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "282": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "286": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "287": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "288": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "300": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "303": [
+   {
+    "page": 0,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "31": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "33": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "39": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "40": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "41": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "43": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "44": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "46": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ]
+ },
+ "fresh_latest": {
+  "code": 200,
+  "status": "ok",
+  "text": "282 - 0\n287 - 0\n288 - 0\n31 - 0\n43 - 0\n"
+ },
+ "fresh_latest_tasks": {
+  "121": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "125": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "144": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "146": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "267": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "270": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "271": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "272": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "273": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "277": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "282": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "286": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "287": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "288": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "300": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "303": [
+   {
+    "page": 0,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "31": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "33": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "39": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "40": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "41": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "43": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "44": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "46": [
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ]
+ },
+ "held": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 24,
+  "status": "ok",
+  "text": "fetched=27 +0 ~1 =24 dup=2 failed=0",
+  "updated": 1
+ },
+ "held_off": {
+  "code": 500,
+  "error": "korsars: login retry held off for 2m0s after a refused attempt: not authorized",
+  "status": "work_login"
+ },
+ "index": {
+  "безсидов:noseeds": "\u003cnow\u003e",
+  "восьмой:восьмой": "\u003cnow\u003e",
+  "годы:years": "\u003cnow\u003e",
+  "мульт:cartoon": "\u003cnow\u003e",
+  "новый:new": "\u003cnow\u003e",
+  "нулевойгод:yearzero": "\u003cnow\u003e",
+  "ответ503:status503": "\u003cnow\u003e",
+  "первыйгод:yearone": "\u003cnow\u003e",
+  "пятый:fifth": "\u003cnow\u003e",
+  "седьмой:seventh": "\u003cnow\u003e",
+  "сериал:serial": "\u003cnow\u003e",
+  "сериалдва:serialtwo": "\u003cnow\u003e",
+  "сериалпять:serialfiveсезон1": "\u003cnow\u003e",
+  "сериалтри:сериалтри": "\u003cnow\u003e",
+  "сериалчетыре:serialfour": "\u003cnow\u003e",
+  "сериалшесть:serialsix": "\u003cnow\u003e",
+  "страницадва:pagetwo": "\u003cnow\u003e",
+  "третий:третий": "\u003cnow\u003e",
+  "тридцатьодин:thirtyone": "\u003cnow\u003e",
+  "тысяча:1917": "\u003cnow\u003e",
+  "фильм:film": "\u003cnow\u003e",
+  "фильмдва:filmtwo": "\u003cnow\u003e",
+  "четвертыйampко:fourthco": "\u003cnow\u003e",
+  "чужойmagnet:foreign": "\u003cnow\u003e",
+  "шестой:sixth": "\u003cnow\u003e"
+ },
+ "log": [
+  "added   | http://HOST/kr/viewtopic.php?t=1001 | Фильм / Alt / Film (2020) BDRip 1080p",
+  "added   | http://HOST/kr/viewtopic.php?t=1002 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/kr/viewtopic.php?t=1003 | Третий (2018)",
+  "added   | http://HOST/kr/viewtopic.php?t=1004 | Четвёртый \u0026amp; Ко / Fourth \"Co\" (2017)",
+  "added   | http://HOST/kr/viewtopic.php?t=1005 | Пятый / Fifth (2016)",
+  "added   | http://HOST/kr/viewtopic.php?t=1006 | Шестой / Sixth (2015)",
+  "added   | http://HOST/kr/viewtopic.php?t=1007 | Седьмой / Seventh (2014)",
+  "added   | http://HOST/kr/viewtopic.php?t=1008 | Восьмой / Eighth",
+  "added   | http://HOST/kr/viewtopic.php?t=1014 | Первый год / Year One (2010)",
+  "added   | http://HOST/kr/viewtopic.php?t=1015 | Нулевой год / Year Zero (2010)",
+  "added   | http://HOST/kr/viewtopic.php?t=1019 | Без сидов / No Seeds (2010)",
+  "added   | http://HOST/kr/viewtopic.php?t=1021 | Чужой magnet / Foreign (2010)",
+  "added   | http://HOST/kr/viewtopic.php?t=1024 | Годы / Years (1999-2000)",
+  "added   | http://HOST/kr/viewtopic.php?t=1026 | Тысяча / 1917 (2019)",
+  "added   | http://HOST/kr/viewtopic.php?t=2001 | Сериал / Alt / Serial [S01-02] (2020-2021)",
+  "added   | http://HOST/kr/viewtopic.php?t=2002 | Сериал два / Serial Two [S01] (2021)",
+  "added   | http://HOST/kr/viewtopic.php?t=2003 | Сериал три [S03] (2022)",
+  "added   | http://HOST/kr/viewtopic.php?t=2004 | Сериал четыре / Serial Four (2019)",
+  "added   | http://HOST/kr/viewtopic.php?t=2005 | Сериал пять / Serial Five [Сезон 1] (2018)",
+  "added   | http://HOST/kr/viewtopic.php?t=2881 | Ответ 503 / Status 503 (2012)",
+  "added   | http://HOST/kr/viewtopic.php?t=3101 | Тридцать один / Thirty One (2013)",
+  "added   | http://HOST/kr/viewtopic.php?t=4301 | Мульт / Cartoon (2020)",
+  "added   | http://HOST/kr/viewtopic.php?t=4302 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/kr/viewtopic.php?t=4303 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/viewtopic.php?t=1001 | Фильм / Alt / Film (2020) BDRip 1080p",
+  "added   | http://HOST/viewtopic.php?t=1002 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/viewtopic.php?t=1003 | Третий (2018)",
+  "added   | http://HOST/viewtopic.php?t=1004 | Четвёртый \u0026amp; Ко / Fourth \"Co\" (2017)",
+  "added   | http://HOST/viewtopic.php?t=1005 | Пятый / Fifth (2016)",
+  "added   | http://HOST/viewtopic.php?t=1006 | Шестой / Sixth (2015)",
+  "added   | http://HOST/viewtopic.php?t=1007 | Седьмой / Seventh (2014)",
+  "added   | http://HOST/viewtopic.php?t=1008 | Восьмой / Eighth",
+  "added   | http://HOST/viewtopic.php?t=1014 | Первый год / Year One (2010)",
+  "added   | http://HOST/viewtopic.php?t=1015 | Нулевой год / Year Zero (2010)",
+  "added   | http://HOST/viewtopic.php?t=1019 | Без сидов / No Seeds (2010)",
+  "added   | http://HOST/viewtopic.php?t=1021 | Чужой magnet / Foreign (2010)",
+  "added   | http://HOST/viewtopic.php?t=1024 | Годы / Years (1999-2000)",
+  "added   | http://HOST/viewtopic.php?t=1026 | Тысяча / 1917 (2019)",
+  "added   | http://HOST/viewtopic.php?t=1030 | Страница два / Page Two (2011)",
+  "added   | http://HOST/viewtopic.php?t=1040 | Новый / New (2026)",
+  "added   | http://HOST/viewtopic.php?t=2001 | Сериал / Alt / Serial [S01-02] (2020-2021)",
+  "added   | http://HOST/viewtopic.php?t=2002 | Сериал два / Serial Two [S01] (2021)",
+  "added   | http://HOST/viewtopic.php?t=2003 | Сериал три [S03] (2022)",
+  "added   | http://HOST/viewtopic.php?t=2004 | Сериал четыре / Serial Four (2019)",
+  "added   | http://HOST/viewtopic.php?t=2005 | Сериал пять / Serial Five [Сезон 1] (2018)",
+  "added   | http://HOST/viewtopic.php?t=2006 | Сериал шесть / Serial Six [S01] (2023)",
+  "added   | http://HOST/viewtopic.php?t=2881 | Ответ 503 / Status 503 (2012)",
+  "added   | http://HOST/viewtopic.php?t=3101 | Тридцать один / Thirty One (2013)",
+  "added   | http://HOST/viewtopic.php?t=4301 | Мульт / Cartoon (2020)",
+  "added   | http://HOST/viewtopic.php?t=4302 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/viewtopic.php?t=4303 | Фильм два / Film Two (2019)",
+  "added   | http://HOST/viewtopic.php?t=4601 | Целый / Whole (2020)",
+  "added   | http://HOST/viewtopic.php?t=4601 | Целый / Whole (2020)",
+  "updated | http://HOST/viewtopic.php?t=1001 | Фильм / Alt / Film (2020) BDRip 1080p",
+  "updated | http://HOST/viewtopic.php?t=1001 | Фильм / Alt / Film (2020) BDRip 1080p",
+  "updated | http://HOST/viewtopic.php?t=1002 | Фильм два / Film Two (2019)",
+  "updated | http://HOST/viewtopic.php?t=1002 | Фильм два / Film Two (2019) PROPER",
+  "updated | http://HOST/viewtopic.php?t=4303 | Фильм два / Film Two (2019)"
+ ],
+ "moved": {
+  "added": 24,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=27 +24 ~0 =1 dup=2 failed=0",
+  "updated": 0
+ },
+ "negpage": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 25,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =25 dup=2 failed=0",
+  "updated": 0
+ },
+ "page1": {
+  "added": 2,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 2,
+   "286": 0,
+   "287": 1,
+   "288": 0,
+   "300": 0,
+   "31": 0,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 0,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 3,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=3 +2 ~0 =1 dup=0 failed=0",
+  "updated": 0
+ },
+ "parsealltask1": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "parsealltask2": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "parsealltask3": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "parsealltask4": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "parsealltask_force": {
+  "code": 200,
+  "status": "ok",
+  "text": "ok"
+ },
+ "parselatest": {
+  "code": 200,
+  "status": "ok",
+  "text": "282 - 0\n282 - 1\n287 - 0\n287 - 1\n288 - 0\n31 - 0\n43 - 0\n"
+ },
+ "parselatest0": {
+  "code": 200,
+  "status": "ok",
+  "text": "282 - 0\n282 - 1\n287 - 0\n287 - 1\n288 - 0\n31 - 0\n43 - 0\n"
+ },
+ "refused": {
+  "code": 500,
+  "error": "korsars: login refused (status 200, no bb_data cookie): not authorized",
+  "status": "work_login"
+ },
+ "relogin_empty": {
+  "code": 500,
+  "error": "korsars: cat=303 page=0 still served the login form after a fresh login: not authorized",
+  "status": "work_login"
+ },
+ "relogin_empty_session": {
+  "auth_cookie": "bb_data=d7; bb_t=t",
+  "auth_saved_at": "\u003ctime\u003e",
+  "domain": "127.0.0.1"
+ },
+ "relogin_refused": {
+  "added": 0,
+  "by_category": {},
+  "code": 200,
+  "duplicates": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 dup=0 failed=0",
+  "updated": 0
+ },
+ "relogin_refused_session": "missing",
+ "requests": {
+  "bigpage": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272\u0026start=-50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273\u0026start=-50"
+   }
+  ],
+  "broken": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "broken_all": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "changed": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "empty_latest": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121\u0026start=50"
+   }
+  ],
+  "expired": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D282"
+   },
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=stub+pass%26%3D\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "first": [
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=stub+pass%26%3D\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "fresh_all": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "fresh_latest": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "moved": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "negpage": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "page1": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273\u0026start=50"
+   }
+  ],
+  "parsealltask1": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   }
+  ],
+  "parsealltask2": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   }
+  ],
+  "parsealltask3": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   }
+  ],
+  "parsealltask4": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "parsealltask_force": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "parselatest": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "parselatest0": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=100"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287\u0026start=50"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303\u0026start=150"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   }
+  ],
+  "refused": [
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=wrong\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   }
+  ],
+  "relogin_empty": [
+   {
+    "cookie": "bb_data=dead; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=dead; bb_t=t",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D303"
+   },
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=stub+pass%26%3D\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   },
+   {
+    "cookie": "bb_data=d7; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   }
+  ],
+  "relogin_refused": [
+   {
+    "cookie": "bb_data=dead; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=dead; bb_t=t",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D282"
+   },
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=wrong\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D31"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D33"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D125"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D146"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D270"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D287"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D286"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D267"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D303"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D288"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D39"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D40"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D300"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D41"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D121"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D144"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D271"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D43"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D44"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D277"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D46"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D272"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/login.php?redirect=viewforum.php%3Ff%3D273"
+   }
+  ],
+  "second": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "stale": [
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=stub+pass%26%3D\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/kr/",
+    "uri": "/kr/login.php"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d6; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "tail": null,
+  "unconfigured": null,
+  "unordered_latest": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   }
+  ],
+  "updatetasksparse": [
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d1; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ],
+  "wall": [
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=282"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=31"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=33"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=125"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=146"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=270"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=287"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=286"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=267"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=303"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=288"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=39"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=40"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=300"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=41"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=121"
+   },
+   {
+    "cookie": "bb_data=d2; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "body": "autologin=1\u0026login=%D0%92%D1%85%D0%BE%D0%B4\u0026login_password=stub+pass%26%3D\u0026login_username=stub-user",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/",
+    "uri": "/login.php"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=144"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=271"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=43"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=44"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=277"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=46"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=272"
+   },
+   {
+    "cookie": "bb_data=d3; bb_t=t",
+    "method": "GET",
+    "uri": "/viewforum.php?f=273"
+   }
+  ]
+ },
+ "second": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 25,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =25 dup=2 failed=0",
+  "updated": 0
+ },
+ "session": {
+  "auth_cookie": "bb_data=d5; bb_t=t",
+  "auth_saved_at": "\u003ctime\u003e",
+  "domain": "127.0.0.1"
+ },
+ "stale": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "144": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 25,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =25 dup=2 failed=0",
+  "updated": 0
+ },
+ "stale_session": {
+  "auth_cookie": "bb_data=d6; bb_t=t",
+  "auth_saved_at": "\u003ctime\u003e",
+  "domain": "127.0.0.1"
+ },
+ "tasks": {
+  "121": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "125": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "144": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "146": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "267": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "270": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "271": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "272": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "273": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "277": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "282": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "286": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "287": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "288": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "300": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "303": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 3,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "31": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "33": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "39": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "40": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "41": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "43": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "44": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "46": [
+   {
+    "page": 0,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ]
+ },
+ "unconfigured": {
+  "code": 500,
+  "error": "korsars: login is not configured: not authorized",
+  "status": "work_login"
+ },
+ "unconfigured_all": {
+  "code": 500,
+  "error": "korsars: login retry held off for 2m0s after a refused attempt: not authorized",
+  "status": "work_login"
+ },
+ "unconfigured_latest": {
+  "code": 500,
+  "error": "korsars: login retry held off for 2m0s after a refused attempt: not authorized",
+  "status": "work_login"
+ },
+ "unordered_latest": {
+  "code": 200,
+  "status": "ok",
+  "text": "282 - 0"
+ },
+ "unordered_tasks": {
+  "282": [
+   {
+    "page": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 0,
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ]
+ },
+ "updatetasksparse": "{\"status\":\"ok\",\"tasks\":{\"121\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"125\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"144\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"146\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"267\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"270\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"271\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"272\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"273\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"277\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"282\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":2}],\"286\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"287\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1}],\"288\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"300\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"303\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":3}],\"31\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"33\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"39\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"40\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"41\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"43\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"44\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}],\"46\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":0}]}}\n",
+ "wall": {
+  "added": 0,
+  "by_category": {
+   "121": 0,
+   "125": 0,
+   "146": 0,
+   "267": 0,
+   "270": 0,
+   "271": 0,
+   "272": 0,
+   "273": 0,
+   "277": 0,
+   "282": 16,
+   "286": 0,
+   "287": 5,
+   "288": 1,
+   "300": 0,
+   "31": 2,
+   "33": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0,
+   "43": 3,
+   "44": 0,
+   "46": 0
+  },
+  "code": 200,
+  "duplicates": 2,
+  "failed": 0,
+  "fetched": 27,
+  "skipped": 25,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =25 dup=2 failed=0",
+  "updated": 0
+ },
+ "wall_all": {
+  "code": 500,
+  "error": "korsars: cat=144 page=0 still served the login form after a fresh login: not authorized",
+  "status": "work_login"
+ },
+ "wall_latest": {
+  "code": 500,
+  "error": "korsars: cat=144 page=0 still served the login form after a fresh login: not authorized",
+  "status": "work_login"
+ }
+}

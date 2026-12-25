@@ -1,0 +1,5395 @@
+{
+ "after_dl403": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "after_forbidden": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "blank": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "blank_session": "missing",
+ "broken": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 25,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=25 +0 ~17 =1 failed=7",
+  "updated": 17
+ },
+ "buckets": {
+  "naruto:naruto": {
+   "http://HOST/releases/102-naruto": {
+    "_sn": "naruto",
+    "_so": "naruto",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:21394b76b777408bd4f8a02f49164deacd3ad503\u0026dn=anifilm-1021.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Naruto",
+    "originalname": "Naruto",
+    "quality": 480,
+    "relased": 2002,
+    "sid": 1,
+    "title": "Naruto (220)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/102-naruto",
+    "videotype": "sdr"
+   }
+  },
+  "атакатитанов:shingekinokyojin": {
+   "http://HOST/releases/101-shingeki": {
+    "_sn": "атакатитанов",
+    "_so": "shingekinokyojin",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:d42cec04875c65674d0a1a3f15999fe2399b6bca\u0026dn=anifilm-1012.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Атака титанов",
+    "originalname": "Shingeki no Kyojin",
+    "quality": 480,
+    "relased": 2013,
+    "sid": 1,
+    "title": "Атака титанов / Shingeki no Kyojin (1-25)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/101-shingeki",
+    "videotype": "sdr"
+   }
+  },
+  "блокзаглавными:upperli": {
+   "http://HOST/releases/204-upperli": {
+    "_sn": "блокзаглавными",
+    "_so": "upperli",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:09c3d22cba5ca99810ed622dbdc2a6f4e1784e63\u0026dn=anifilm-2041.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Блок заглавными",
+    "originalname": "Upper Li",
+    "quality": 480,
+    "relased": 2020,
+    "sid": 1,
+    "title": "Блок заглавными / Upper Li",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/204-upperli",
+    "videotype": "sdr"
+   }
+  },
+  "ванпис:ванпиств": {
+   "http://HOST/releases/103-one-piece": {
+    "_sn": "ванпис",
+    "_so": "ванпиств",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:68ea2f5bfcf535f9ddfceacae7839e1b748c7630\u0026dn=anifilm-1031.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Ван-Пис",
+    "originalname": "Ван-Пис (ТВ)",
+    "quality": 480,
+    "relased": 1999,
+    "sid": 1,
+    "title": "Ван-Пис (ТВ) (5)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/103-one-piece",
+    "videotype": "sdr"
+   }
+  },
+  "глубокаястраница:deeppage": {
+   "http://HOST/releases/301-deep": {
+    "_sn": "глубокаястраница",
+    "_so": "deeppage",
+    "createTime": "\u003cnow-6d\u003e",
+    "magnet": "magnet:?xt=urn:btih:8fee4efa4260f4b0f2df43d3b747afe38dba8506\u0026dn=anifilm-3011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Глубокая страница",
+    "originalname": "Deep Page",
+    "quality": 480,
+    "relased": 2008,
+    "sid": 1,
+    "title": "Глубокая страница / Deep Page",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/301-deep",
+    "videotype": "sdr"
+   }
+  },
+  "доотказа:beforerefusal": {
+   "http://HOST/releases/801-ok": {
+    "_sn": "доотказа",
+    "_so": "beforerefusal",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:48d233330840bbbead2ac63dc2bac500fdab926a\u0026dn=anifilm-8011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "До отказа",
+    "originalname": "Before Refusal",
+    "quality": 480,
+    "relased": 2005,
+    "sid": 1,
+    "title": "До отказа / Before Refusal",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/801-ok",
+    "videotype": "sdr"
+   }
+  },
+  "дорама:dorama": {
+   "http://HOST/releases/701-dorama": {
+    "_sn": "дорама",
+    "_so": "dorama",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:e7fde1b6133c16cd25190dcc3c6e36d74cf47ba7\u0026dn=anifilm-7011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Дорама",
+    "originalname": "Dorama",
+    "quality": 480,
+    "relased": 2023,
+    "sid": 1,
+    "title": "Дорама / Dorama (1-16)",
+    "trackerName": "anifilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/701-dorama",
+    "videotype": "sdr"
+   }
+  },
+  "евангелион:evangelion": {
+   "http://HOST/releases/110-eva-tv": {
+    "_sn": "евангелион",
+    "_so": "evangelion",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:6dce76d1680c9330374eaa22e847e95f6e8a6b9d\u0026dn=anifilm-1101.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Евангелион",
+    "originalname": "Evangelion",
+    "quality": 480,
+    "relased": 1995,
+    "sid": 1,
+    "title": "Евангелион / Evangelion (1-26)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/110-eva-tv",
+    "videotype": "sdr"
+   },
+   "http://HOST/releases/111-eva-movie": {
+    "_sn": "евангелион",
+    "_so": "evangelion",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:e2fce8b62422f37b6200e9dc8fc4bccccd7a03c0\u0026dn=anifilm-1112.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Евангелион",
+    "originalname": "Evangelion",
+    "quality": 480,
+    "relased": 2345,
+    "sid": 1,
+    "title": "Евангелион / Evangelion",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/111-eva-movie",
+    "videotype": "sdr"
+   }
+  },
+  "заглавные:uppercase": {
+   "http://HOST/releases/113-upper": {
+    "_sn": "заглавные",
+    "_so": "uppercase",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:ba226f43c4cdb576df389b03b721247e9708211b\u0026dn=anifilm-1131.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Заглавные",
+    "originalname": "Upper Case",
+    "quality": 480,
+    "relased": 2015,
+    "sid": 1,
+    "title": "Заглавные / Upper Case",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/113-upper",
+    "videotype": "sdr"
+   }
+  },
+  "началоимя:hajimari": {
+   "http://HOST/releases/104-hajimari": {
+    "_sn": "началоимя",
+    "_so": "hajimari",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:c331f9459c760b48842481d0d0b60a1fe58d8207\u0026dn=anifilm-1041.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "(Начало) Имя",
+    "originalname": "Hajimari",
+    "quality": 480,
+    "relased": 2019,
+    "sid": 1,
+    "title": "(Начало) Имя / Hajimari (12)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/104-hajimari",
+    "videotype": "sdr"
+   }
+  },
+  "неразрывный:nbsp": {
+   "http://HOST/releases/114-nbsp": {
+    "_sn": "неразрывный",
+    "_so": "nbsp",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:3e109f1a729192aeb2967d8e653aff28fae03646\u0026dn=anifilm-1141.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Неразрывный",
+    "originalname": "Nbsp",
+    "quality": 480,
+    "relased": 2016,
+    "sid": 1,
+    "title": "Неразрывный / Nbsp",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/114-nbsp",
+    "videotype": "sdr"
+   }
+  },
+  "новая:brandnew": {
+   "http://HOST/releases/120-new": {
+    "_sn": "новая",
+    "_so": "brandnew",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:ca7ecac58f34248646ecbf7804fba470fb6106d0\u0026dn=anifilm-1201.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Новая",
+    "originalname": "Brand New",
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 1,
+    "title": "Новая / Brand New [1080p]",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/120-new",
+    "videotype": "sdr"
+   }
+  },
+  "ответ404:statusfour": {
+   "http://HOST/releases/404-201-status": {
+    "_sn": "ответ404",
+    "_so": "statusfour",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c6cf9f9fbdae8c81be251cf92a368aa66b1123e2\u0026dn=anifilm-2011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Ответ 404",
+    "originalname": "Status Four",
+    "quality": 480,
+    "relased": 2019,
+    "sid": 1,
+    "title": "Ответ 404 / Status Four",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/404-201-status",
+    "videotype": "sdr"
+   }
+  },
+  "плохойтекст:badname": {
+   "http://HOST/releases/112-badutf": {
+    "_sn": "плохойтекст",
+    "_so": "badname",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:847b9e55e10bee71c047e387e553571a21b55778\u0026dn=anifilm-1121.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Плохой текст",
+    "originalname": "Bad���Name",
+    "quality": 480,
+    "relased": 2014,
+    "sid": 1,
+    "title": "Плохой текст / Bad���Name",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/112-badutf",
+    "videotype": "sdr"
+   }
+  },
+  "послеотказа:afterrefusal": {
+   "http://HOST/releases/803-after": {
+    "_sn": "послеотказа",
+    "_so": "afterrefusal",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:18013074fcd2f125c4482494c461c260bf81c44c\u0026dn=anifilm-8031.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "После отказа",
+    "originalname": "After Refusal",
+    "quality": 480,
+    "relased": 2005,
+    "sid": 1,
+    "title": "После отказа / After Refusal",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/803-after",
+    "videotype": "sdr"
+   }
+  },
+  "сетевое:ona": {
+   "http://HOST/releases/501-ona": {
+    "_sn": "сетевое",
+    "_so": "ona",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:703bd639c8d288013230a28a07c4e8839bd69938\u0026dn=anifilm-5011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Сетевое",
+    "originalname": "Ona",
+    "quality": 480,
+    "relased": 2021,
+    "sid": 1,
+    "title": "Сетевое / Ona (1)",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/501-ona",
+    "videotype": "sdr"
+   }
+  },
+  "тестampкавычкивторое:testname": {
+   "http://HOST/releases/105-entities": {
+    "_sn": "тестampкавычкивторое",
+    "_so": "testname",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:411a4e0eaec5475d7a1429b9abfc4e63e81bb07c\u0026dn=anifilm-1051.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Тест \u0026amp; \"кавычки\" второе",
+    "originalname": "Te st Name",
+    "quality": 480,
+    "relased": 2010,
+    "sid": 1,
+    "title": "Тест \u0026amp; \"кавычки\" второе / Te st Name",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/105-entities",
+    "videotype": "sdr"
+   }
+  },
+  "торрент404:torrentnotfound": {
+   "http://HOST/releases/401-t404": {
+    "_sn": "торрент404",
+    "_so": "torrentnotfound",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:6f9ac2af95ba5b80d85207baf2ebf9fd4b536829\u0026dn=anifilm-9001.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Торрент 404",
+    "originalname": "Torrent Not Found",
+    "quality": 480,
+    "relased": 2003,
+    "sid": 1,
+    "title": "Торрент 404 / Torrent Not Found",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/401-t404",
+    "videotype": "sdr"
+   }
+  },
+  "уже1080p:alreadyhd": {
+   "http://HOST/releases/115-hd": {
+    "_sn": "уже1080p",
+    "_so": "alreadyhd",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:db7fb57a218c0da13b38aabd06e696075a5f8a06\u0026dn=anifilm-1151.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Уже [1080p]",
+    "originalname": "Already HD",
+    "quality": 1080,
+    "relased": 2017,
+    "sid": 1,
+    "title": "Уже [1080p] / Already HD",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/115-hd",
+    "videotype": "sdr"
+   }
+  },
+  "фильм:themovie": {
+   "http://HOST/releases/601-movie": {
+    "_sn": "фильм",
+    "_so": "themovie",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:08e634a018a3874f413006a86a0e99556785cc75\u0026dn=anifilm-6011.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Фильм",
+    "originalname": "The Movie",
+    "quality": 480,
+    "relased": 2022,
+    "sid": 1,
+    "title": "Фильм / The Movie",
+    "trackerName": "anifilm",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/releases/601-movie",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "cfg_dead": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "cfg_dead_session": "missing",
+ "cfg_live": {
+  "added": 1,
+  "code": 200,
+  "failed": 8,
+  "fetched": 30,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=30 +1 ~19 =2 failed=8",
+  "updated": 19
+ },
+ "cfg_live_session": "missing",
+ "changed": {
+  "added": 1,
+  "code": 200,
+  "failed": 5,
+  "fetched": 17,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=17 +1 ~11 =0 failed=5",
+  "updated": 11
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "config missing",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "cooldown": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "cooldown_again": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "dead": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "dead_session": "missing",
+ "dl403": {
+  "added": 1,
+  "code": 200,
+  "failed": 9,
+  "fetched": 26,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=26 +1 ~14 =2 failed=9",
+  "updated": 14
+ },
+ "down": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "expired": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "fail500": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "fail500_session": "missing",
+ "first": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "forbidden": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "full": {
+  "added": 1,
+  "code": 200,
+  "failed": 7,
+  "fetched": 28,
+  "skipped": 18,
+  "status": "ok",
+  "text": "fetched=28 +1 ~2 =18 failed=7",
+  "updated": 2
+ },
+ "full_types": {
+  "http://HOST/releases/110-eva-tv": [
+   "anime"
+  ],
+  "http://HOST/releases/111-eva-movie": [
+   "anime"
+  ]
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "index": {
+  "naruto:naruto": "\u003cnow\u003e",
+  "атакатитанов:shingekinokyojin": "\u003cnow\u003e",
+  "блокзаглавными:upperli": "\u003cnow\u003e",
+  "ванпис:ванпиств": "\u003cnow\u003e",
+  "глубокаястраница:deeppage": "\u003cnow\u003e",
+  "доотказа:beforerefusal": "\u003cnow\u003e",
+  "дорама:dorama": "\u003cnow\u003e",
+  "евангелион:evangelion": "\u003cnow\u003e",
+  "заглавные:uppercase": "\u003cnow\u003e",
+  "началоимя:hajimari": "\u003cnow\u003e",
+  "неразрывный:nbsp": "\u003cnow\u003e",
+  "новая:brandnew": "\u003cnow\u003e",
+  "ответ404:statusfour": "\u003cnow\u003e",
+  "плохойтекст:badname": "\u003cnow\u003e",
+  "послеотказа:afterrefusal": "\u003cnow\u003e",
+  "сетевое:ona": "\u003cnow\u003e",
+  "тестampкавычкивторое:testname": "\u003cnow\u003e",
+  "торрент404:torrentnotfound": "\u003cnow\u003e",
+  "уже1080p:alreadyhd": "\u003cnow\u003e",
+  "фильм:themovie": "\u003cnow\u003e"
+ },
+ "log": [
+  "added   | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25) [1080p]",
+  "added   | http://HOST/releases/102-naruto | Naruto (220)",
+  "added   | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5) [1080p]",
+  "added   | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "added   | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "added   | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26) [1080p]",
+  "added   | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "added   | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "added   | http://HOST/releases/113-upper | Заглавные / Upper Case [1080p]",
+  "added   | http://HOST/releases/114-nbsp | Неразрывный / Nbsp [1080p]",
+  "added   | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "added   | http://HOST/releases/120-new | Новая / Brand New [1080p]",
+  "added   | http://HOST/releases/130-before | Перед поломкой / Before Broken",
+  "added   | http://HOST/releases/204-upperli | Блок заглавными / Upper Li [1080p]",
+  "added   | http://HOST/releases/301-deep | Глубокая страница / Deep Page",
+  "added   | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "added   | http://HOST/releases/404-201-status | Ответ 404 / Status Four [1080p]",
+  "added   | http://HOST/releases/501-ona | Сетевое / Ona (1) [1080p]",
+  "added   | http://HOST/releases/601-movie | Фильм / The Movie [1080p]",
+  "added   | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "added   | http://HOST/releases/801-ok | До отказа / Before Refusal",
+  "added   | http://HOST/releases/803-after | После отказа / After Refusal",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25)",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-25) [1080p]",
+  "updated | http://HOST/releases/101-shingeki | Атака титанов / Shingeki no Kyojin (1-26) [1080p]",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/102-naruto | Naruto (220)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/103-one-piece | Ван-Пис (ТВ) (5)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/104-hajimari | (Начало) Имя / Hajimari (12)",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/105-entities | Тест \u0026amp; \"кавычки\" второе / Te st Name",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-13) [1080p]",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26)",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26) [1080p]",
+  "updated | http://HOST/releases/110-eva-tv | Евангелион / Evangelion (1-26) [1080p]",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/111-eva-movie | Евангелион / Evangelion",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/112-badutf | Плохой текст / Bad���Name",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/113-upper | Заглавные / Upper Case",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/114-nbsp | Неразрывный / Nbsp",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/115-hd | Уже [1080p] / Already HD",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/204-upperli | Блок заглавными / Upper Li",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/401-t404 | Торрент 404 / Torrent Not Found",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/404-201-status | Ответ 404 / Status Four",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/501-ona | Сетевое / Ona (1)",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/601-movie | Фильм / The Movie",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/701-dorama | Дорама / Dorama (1-16)",
+  "updated | http://HOST/releases/801-ok | До отказа / Before Refusal"
+ ],
+ "main_session": {
+  "auth_cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+  "auth_saved_at": "\u003ctime\u003e",
+  "domain": "127.0.0.1"
+ },
+ "maint": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "noauth": {
+  "added": 0,
+  "code": 200,
+  "failed": 26,
+  "fetched": 27,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=27 +0 ~0 =1 failed=26",
+  "updated": 0
+ },
+ "noauth_session": "missing",
+ "nocookie": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nocookie_session": "missing",
+ "nocsrf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nocsrf_again": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nocsrf_session": "missing",
+ "refused": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "refused_session": "missing",
+ "relogin": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "requests": {
+  "after_dl403": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "after_forbidden": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "blank": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "broken": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/101-shingeki"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1012"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/130-before"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1301"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "cfg_dead": [
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "PHPSESSID=nope",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "cfg_live": [
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/802-refused"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9004"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/803-after"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/download-torrent/8031"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "PHPSESSID=cfg",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "changed": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/101-shingeki"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1014"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/102-naruto"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1021"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/120-new"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1201"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "conf": null,
+  "cooldown": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "cooldown_again": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "dead": [
+   {
+    "cookie": "PHPSESSID=dead",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "dl403": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/801-ok"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/8011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/802-refused"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s4; remember=rs4",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9004"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/803-after"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "down": null,
+  "expired": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s5; remember=rs5",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "fail500": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "first": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "forbidden": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "full": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/301-deep"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/3011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/6?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/7?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/8?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/9?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/10?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/11?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/12?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/13?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/14?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/15?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/16?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/17?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/18?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/19?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/20?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/21?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/22?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/23?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/24?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/25?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/26?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/27?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/28?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/29?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/30?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/31?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/32?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/33?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/34?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/35?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/36?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/37?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/38?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/39?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/40?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/41?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/42?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/43?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/44?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/45?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/46?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/47?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/48?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/49?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/50?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/51?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/52?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/53?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/54?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/55?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/56?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/57?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/58?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/59?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/60?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/61?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/62?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/63?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/64?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/65?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/66?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/67?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/68?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/69?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/70?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/6?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/7?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/8?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/9?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/10?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/11?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/12?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/13?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/14?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/15?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/16?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/17?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/18?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/19?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/20?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/21?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/22?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/23?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/24?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/25?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/26?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/27?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/28?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/29?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/30?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/31?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/32?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/6?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/7?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/8?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/9?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/10?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/11?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/12?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/13?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/14?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/15?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/16?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/17?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/6?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/7?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/8?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/9?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/10?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/3?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/4?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/5?category=short-serials"
+   }
+  ],
+  "maint": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "noauth": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/101-shingeki"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1012"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/102-naruto"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1021"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/103-one-piece"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1031"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/104-hajimari"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1041"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/105-entities"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1051"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/101-shingeki"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1012"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/111-eva-movie"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1112"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/112-badutf"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1121"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/113-upper"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1131"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/114-nbsp"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1141"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/404-201-status"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/2011"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/204-upperli"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/2041"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/401-t404"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9001"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/501-ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/5011"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/601-movie"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/6011"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/701-dorama"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/download-torrent/7011"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "nocookie": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "nocsrf": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "nocsrf_again": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "refused": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=wrong\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest2",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "relogin": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "samesid": [
+   {
+    "cookie": "",
+    "method": "GET",
+    "uri": "/account/login"
+   },
+   {
+    "body": "LoginForm%5Bpass%5D=\u0026LoginForm%5Bpassword%5D=stub+pass%26%3D\u0026LoginForm%5Busername%5D=stub-user\u0026YII_CSRF_TOKEN=tok%261",
+    "content-type": "application/x-www-form-urlencoded",
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "POST",
+    "referer": "http://HOST/account/login",
+    "uri": "/account/login"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/101-shingeki"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1012"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/102-naruto"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1021"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/103-one-piece"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1031"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/104-hajimari"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1041"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/105-entities"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1051"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/110-eva-tv"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1101"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/111-eva-movie"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1112"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/112-badutf"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1121"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/113-upper"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1131"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/114-nbsp"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1141"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/404-201-status"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/2011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/204-upperli"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/2041"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/401-t404"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9001"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/501-ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/5011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/601-movie"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/6011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/701-dorama"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/download-torrent/7011"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "saved": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s6; remember=rs6",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "second": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ],
+  "third": [
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/years/2020"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/109-notorrent"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/115-hd"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/1151"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/500-202-empty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/203-nolink"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/402-tempty"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9002"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/403-thtml"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9003"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/405-tnoinfo"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/download-torrent/9005"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ova"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=ona"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=movies"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=dorams"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=special"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=hentai"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/1?category=short-serials"
+   },
+   {
+    "cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=s3; remember=rs3",
+    "method": "GET",
+    "uri": "/releases/page/2?category=short-serials"
+   }
+  ]
+ },
+ "samesid": {
+  "added": 17,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=27 +17 ~2 =1 failed=7",
+  "updated": 2
+ },
+ "samesid_session": {
+  "auth_cookie": "YII_CSRF_TOKEN=c1; PHPSESSID=guest",
+  "auth_saved_at": "\u003ctime\u003e",
+  "domain": "127.0.0.1"
+ },
+ "saved": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "second": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ },
+ "third": {
+  "added": 0,
+  "code": 200,
+  "failed": 7,
+  "fetched": 27,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=27 +0 ~18 =2 failed=7",
+  "updated": 18
+ }
+}

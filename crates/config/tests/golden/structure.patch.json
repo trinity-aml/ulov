@@ -1,0 +1,12 @@
+{
+  "listenport": null,
+  "listenip": "0.0.0.0",
+  "synctrackers": null,
+  "tsuri": ["http://z:1"],
+  "flaresolverr_go": {"headless": null, "chrome_version": "147"},
+  "Rutor": {"parseDelay": 5000, "login": {"u": "new"}},
+  "Kinozal": {"cookie": "c=1"},
+  "evercache": null,
+  "globalproxy": [{"pattern": "x"}],
+  "unknownKey": 1
+}

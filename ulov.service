@@ -1,0 +1,23 @@
+[Unit]
+Description=Ulov, torrent aggregator
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ulov
+Group=ulov
+# Здесь лежат init.yaml, crontab и Data/.
+WorkingDirectory=/opt/ulov
+# Браузер скачивается в $HOME/.cache/jacred.
+Environment=HOME=/opt/ulov
+ExecStart=/opt/ulov/ulov
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+# При остановке Ulov сам закрывает службу браузера и пишет базу на диск:
+# сигнал получает только он, и до SIGKILL у него две минуты.
+KillMode=mixed
+TimeoutStopSec=120
+
+[Install]
+WantedBy=multi-user.target

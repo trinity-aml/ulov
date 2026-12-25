@@ -1,0 +1,4 @@
+opensync_v1: true
+disable_trackers:
+  - " Kinozal "
+  - ANIDUB

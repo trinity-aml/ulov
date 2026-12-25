@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><title>Строки — LostFilm.TV</title></head><body>
+<section class="hor-breaker dashed"><span href="/series/hor_show/"></span>
+ <div class="left-part">3 сезон 4 серия</div>
+ <div class="name-ru">Хор &amp; Парсер</div><div class="name-en">Hor&nbsp;Show</div>
+ <div class="right-part">03.03.2022</div>
+</section>
+<section class="hor-breaker dashed"><span href="/movies/movie_direct/"></span>
+ <div class="left-part">Фильм</div><div class="name-ru">Фильм &amp; Прямой</div>
+ <div class="name-en">Movie &amp;amp; Direct</div><div class="right-part">04.04.2022</div>
+</section>
+<section class="hor-breaker dashed"><span href="/movies/movie_search/"></span>
+ <div class="left-part">Новый ФИЛЬМ</div><div class="name-ru">Фильм Поиск</div>
+ <div class="name-en">Movie Search</div><div class="right-part">05.05.2022</div>
+</section>
+<!-- id фильма: полный в кавычках (перед ним короткий), из трёх частей, короткий без кавычек. -->
+<section class="hor-breaker dashed"><span href="/movies/movie_three/"></span>
+ <div class="left-part">Фильм</div><div class="name-ru">Фильм Три</div>
+ <div class="name-en">Movie Three</div><div class="right-part">06.05.2022</div>
+</section>
+<section class="hor-breaker dashed"><span href="/movies/movie_short/"></span>
+ <div class="left-part">Фильм</div><div class="name-ru">Фильм Короткий</div>
+ <div class="name-en">Movie Short</div><div class="right-part">07.05.2022</div>
+</section>
+<!-- collectFromMovies сам отбрасывает этот повтор URL. -->
+<section class="hor-breaker dashed"><span href="/movies/movie_direct/"></span>
+ <div class="left-part">Фильм</div><div class="name-ru">Дубль</div><div class="name-en">Duplicate</div><div class="right-part">04.04.2022</div>
+</section>
+<!-- Пустые поля, неверная дата на page 3 и не-фильм. -->
+<section class="hor-breaker dashed"><span href="/series/empty_name/"></span><div class="left-part">1 сезон 1 серия</div><div class="name-ru"></div><div class="name-en">Empty</div><div class="right-part">06.06.2022</div></section>
+<!-- 01.01.0001 разбирается, но это нулевое время: у Go IsZero, и на page 3 строка уходит. -->
+<section class="hor-breaker dashed"><span href="/series/zero_hor_date/"></span><div class="left-part">1 сезон 1 серия</div><div class="name-ru">Нулевая</div><div class="name-en">Zero</div><div class="right-part">01.01.0001</div></section>
+<section class="hor-breaker dashed"><span href="/series/invalid_hor_date/"></span><div class="left-part">1 сезон 1 серия</div><div class="name-ru">Невалидный</div><div class="name-en">Invalid</div><div class="right-part">31.02.2022</div></section>
+<section class="hor-breaker dashed"><span href="/movies/not_a_movie/"></span><div class="left-part">Спецвыпуск</div><div class="name-ru">Не фильм</div><div class="name-en">Not Movie</div><div class="right-part">07.07.2022</div></section>
+</body></html>

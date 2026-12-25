@@ -1,0 +1,634 @@
+# jacred-go configuration example
+# Copy to init.yaml and fill in credentials for trackers you want to use.
+# Trackers without credentials can still be parsed for publicly available data.
+#
+# Comment style: inline comments are supported — a `#` preceded by whitespace
+# starts a comment. A `#` inside a token is kept (`u: user#1`), and to keep one
+# after a space put the value in double quotes (`p: "pa # word"`).
+# Comments are written on their own line throughout this file for readability.
+#
+# Note: parsing is NOT scheduled by jacred itself. Use the `crontab` file in the
+# repo root (system cron -> curl to /cron/<tracker>/...) to drive parse runs.
+
+# ── Server ────────────────────────────────────────────────────────────────────
+
+# "any" listens on all interfaces (0.0.0.0)
+listenip: "127.0.0.1"
+listenport: 9117
+
+# API key for /api/v1.0/* and /api/v2.0/* endpoints (Jackett/Sonarr/Radarr).
+# Leave empty to disable authentication.
+apikey: ""
+
+# Key for /dev/* and /cron/* endpoints when accessed from a LAN IP.
+# If empty, these endpoints are accessible from any local/private IP without a key.
+devkey: ""
+
+# ── Database ──────────────────────────────────────────────────────────────────
+
+# Directory nesting depth for bucket files under Data/fdb/
+# 2 (default) creates Data/fdb/ab/cdef...  — recommended for large databases
+# 1 creates Data/fdb/a/abcd...
+fdbPathLevels: 2
+
+# Merge duplicate entries for the same title from different trackers
+mergeduplicates: true
+mergenumduplicates: true
+
+# Max number of bucket files read concurrently during a search
+maxreadfile: 200
+
+# ── Logging ───────────────────────────────────────────────────────────────────
+
+# General application log to stdout
+log: true
+# Verbose per-request debug log for parsers
+logParsers: false
+# Log every FileDB read/write operation
+logFdb: false
+
+# Per-tracker parse logs are written to Data/log/<tracker>.log
+# Delete log files older than N days (0 = keep forever)
+logFdbRetentionDays: 7
+# Max total size of all log files in MB (0 = unlimited)
+logFdbMaxSizeMb: 100
+# Max number of log files per tracker (0 = unlimited)
+logFdbMaxFiles: 0
+
+# ── API access ────────────────────────────────────────────────────────────────
+
+# Enable /stats/* endpoints without API key
+openstats: true
+# Enable /sync/fdb/torrents (V2 protocol) without API key
+opensync: true
+# Enable /sync/torrents (V1 legacy protocol) without API key
+opensync_v1: false
+# Serve index.html and stats.html
+web: true
+
+# ── Stats ─────────────────────────────────────────────────────────────────────
+
+# Rebuild Data/temp/stats.json every N minutes.
+# -1 disables automatic scans, including startup; /stats/refresh stays available.
+timeStatsUpdate: 90
+
+# ── Memory ────────────────────────────────────────────────────────────────────
+# Controls Go runtime memory usage. Useful on VPS with limited RAM.
+#
+# memlimit: soft Go runtime memory target, in MB; excludes the browser.
+#   When the heap approaches this limit the GC runs very aggressively to stay
+#   under it, at the cost of more CPU for GC. It does not prevent OOM-kill
+#   when the live set or child-process memory exceeds the container limit.
+#   Leave at 0 (disabled) if you have plenty of RAM.
+#   Recommended for 2 GB VPS: 1500  (leaves ~500 MB for the OS)
+#   Recommended for 1 GB VPS:  700
+#
+# gcpercent: how often the GC runs (Go's GOGC knob).
+#   100 = GC when heap doubles since last collection (Go default).
+#    50 = GC when heap grows 50% — twice as frequent, lower peak usage.
+#    20 = very aggressive; suitable for very tight memory budgets.
+#   -1  = disable GC entirely (not recommended).
+
+memlimit: 0
+gcpercent: 50
+
+# ── In-memory bucket cache (Evercache) ────────────────────────────────────────
+# Keeps recently opened buckets in memory to reduce disk reads on searches.
+# The cache is capped at maxOpenWriteTask entries; when full the oldest
+# dropCacheTake entries are evicted. Stale entries (older than validHour) are
+# swept periodically by the background evercache cron.
+#
+#   validHour        — cache TTL in hours; entries older than this are evicted
+#   maxOpenWriteTask — max buckets held in memory (reduce to 200-300 on 1 GB VPS)
+#   dropCacheTake    — how many buckets to evict when the cap is hit
+
+evercache:
+  enable: true
+  validHour: 1
+  maxOpenWriteTask: 500
+  dropCacheTake: 100
+
+# ── Torznab XML (Sonarr / Radarr / Prowlarr) ─────────────────────────────────
+#   enable       — serve Torznab XML at /torznab/api,
+#                  /api/v2.0/indexers/<tracker>/results/torznab/api and
+#                  /api/v1/indexer/<id>/newznab. The Jackett JSON endpoint at
+#                  /api/v2.0/indexers/<tracker>/results is separate and always on.
+#   enrichTitles — append the record's voices to the XML title as
+#                  "Title | [voice1 voice2].rus". Sonarr and Radarr match on the
+#                  title, and for a Russian release the dub is most of what
+#                  tells two otherwise identical rows apart.
+#   The <tracker> segment of the path filters by tracker; "all" (or "jacred")
+#   means every tracker.
+
+torznab:
+  enable: true
+  enrichTitles: true
+
+# ── CloudFlare bypass (flaresolverr-go) ──────────────────────────────────────
+# Built-in CF challenge solver — no external Docker service needed.
+# An embedded browser solves CF challenges; cookies are cached per domain in
+# Data/cookie/<domain>.json and reused via standard HTTP where possible.
+#
+# Auto-detect: any tracker that returns a CF challenge during a standard
+# request is automatically promoted to flaresolverr routing for future calls.
+# The registry persists in Data/temp/cf_auto.json (30-day TTL, refreshed on
+# each successful solve, ages out if the site stops challenging).
+#
+# So `fetchmode: "flaresolverr"` below is only a hint that skips the very first
+# detection roundtrip — it is NOT the authority on how a tracker is routed.
+# To see what is actually going through the browser: GET /admin/cf-domains.
+# Currently hinted: megapeer, nnmclub, bitru, toloka, mazepa, selezen,
+# anistar, anifilm.
+#
+# Requires Xvfb on headless servers: apt install xvfb
+#
+#   headless        — true = headless, false = visible (needs Xvfb on servers).
+#                     Keep false with cloakbrowser: measured on rutracker,
+#                     headed clears the managed challenge in ~7 s with no
+#                     click, while headless gets the interactive Turnstile
+#                     widget and loops on it indefinitely.
+#   browser_backend — cloakbrowser (patched stealth Chromium, recommended for
+#                     CF — the only one that clears rutracker), geckodriver
+#                     (Camoufox) or chromedriver (Chrome for Testing).
+#   browser_path    — browser binary. Ignored with cloakbrowser, which manages
+#                     its own binary. Empty + geckodriver = auto-download
+#                     Camoufox (~680 MB, one-time) to ~/.cache.
+#                     Empty + chromedriver = use system Chrome.
+#   driver_path     — custom geckodriver/chromedriver path.
+#                     Empty = auto-download a matching driver.
+#   chrome_version  — pin Chrome for Testing to a major (e.g. "146").
+#                     Only used with browser_backend: chromedriver.
+#
+# cloakbrowser auto-downloads github.com/CloakHQ/CloakBrowser (~217 MB,
+# one-time) to ~/.cache/jacred/cloakbrowser, chromedriver included. Only the
+# v146 line is a free public release; v148+ are Pro-only, so the version is
+# pinned to v146 and the free build ages as CF detection evolves.
+
+flaresolverr_go:
+  # 1 serializes browser work on a small NAS; 0 keeps the existing limit of 2.
+  # Applied at startup; restart after changing it.
+  max_concurrent_solves: 0
+  headless: false
+  browser_backend: cloakbrowser
+  browser_path: ""
+  driver_path: ""
+  chrome_version: ""
+
+# ── Multi-instance sync ───────────────────────────────────────────────────────
+# Pull torrent data from another jacred instance running elsewhere.
+
+# URL of the remote instance, e.g. "http://192.168.1.10:9117"
+syncapi: ""
+# Sync interval in seconds
+timeSync: 60
+# Spider (metadata-only) sync interval in seconds
+timeSyncSpidr: 60
+# Include sport torrents in sync
+syncsport: true
+# Enable spider mode (only url/sid/pir, lighter payload)
+syncspidr: true
+
+# Sync only these trackers from the remote (empty list = sync all)
+synctrackers: []
+#  - "Rutor"
+#  - "Kinozal"
+#  - "NNMClub"
+
+# Never sync these trackers even if listed on the remote
+disable_trackers: []
+#  - "Mazepa"
+
+# ── Media tracks (ffprobe enrichment) ─────────────────────────────────────────
+# When enabled, jacred downloads a static ffprobe into Data/ and inspects
+# torrent contents to record audio/subtitle track info on each record.
+# Disabled by default — it costs bandwidth and CPU.
+#
+#   tracksmod    — 0 = default mode
+#   tracksdelay  — ms between analysis attempts
+#   tracksatempt — retries per torrent before giving up
+#   trackslog    — verbose per-torrent analysis log
+
+tracks: false
+tracksmod: 0
+tracksdelay: 20000
+tracksatempt: 5
+trackslog: false
+
+# Minutes between passes for the primary (task0) and secondary (task1) tasks
+tracksinterval:
+  task0: 180
+  task1: 60
+
+# Deprecated, kept for init.yaml back-compat — unused since the native ffprobe
+# analyzer replaced the TorrServer round-trip:
+# trackscategory: "jacred"
+# tsuri:
+#   - "http://127.0.0.1:8090"
+
+# ── Tracker sections ──────────────────────────────────────────────────────────
+# Each section is optional — defaults are used if omitted.
+#
+# Common keys for every tracker:
+#   host               — base URL; change if the tracker moves domain.
+#                        Also the value written into stored record URLs.
+#   alias              — mirror to send the actual requests to, while `host`
+#                        stays what records are keyed by. Use it when a tracker
+#                        is only reachable via a mirror but you do not want to
+#                        re-key every record already stored. Honoured by
+#                        kinozal, korsars, animelayer, torrentby, rutracker.
+#   parseDelay         — ms between requests within a single parse call.
+#                        For trackers with many categories (Rutor=11,
+#                        Kinozal=25, Rutracker=64+) this prevents rate-limit
+#                        bans. Set to 0 to disable.
+#   fetchmode          — "flaresolverr" to skip CF auto-detection (see above)
+#   insecureSkipVerify — accept invalid/expired TLS certificates
+#   useproxy           — route through a matching globalproxy entry
+#   log                — per-tracker verbose log
+#   cookie             — static session cookie (alternative to login: u/p)
+#   useragent          — override the User-Agent on standard-mode requests.
+#                        Needed when `cookie` holds a cf_clearance copied out of
+#                        a real browser: Cloudflare binds that cookie to the
+#                        exact UA that earned it, so sending our own UA next to
+#                        it invalidates the cookie.
+#   login: {u, p}      — credentials; the parser logs in and persists the
+#                        session to Data/cookie/<domain>.json, re-logging in
+#                        automatically when the cookie expires
+#
+# Legacy key, still accepted so old configs load unchanged but no longer shown
+# here because nothing reads it:
+#   reqMinute          — in the C# original parseDelay did not exist as a key;
+#                        it was computed as (60/reqMinute)*1000 ms and reqMinute
+#                        was the only knob. This port made parseDelay a real key
+#                        and wired that instead, which left reqMinute with
+#                        nothing to do. Set parseDelay directly.
+
+# ── Rutor ─────────────────────────────────────────────────────────────────────
+# Auth: not required
+# Parses 11 categories per page call; parseDelay applies between categories.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Rutor:
+  host: "https://rutor.is"
+  parseDelay: 7000
+
+# ── Megapeer ──────────────────────────────────────────────────────────────────
+# Auth: not required  |  CF-protected
+# Supports: parse?maxpage=N
+
+Megapeer:
+  host: "https://megapeer.vip"
+  fetchmode: "flaresolverr"
+  parseDelay: 3000
+
+# ── TorrentBy ─────────────────────────────────────────────────────────────────
+# Auth: login supported (session persisted, auto-renewed on expiry)
+# Uses a certificate from an unknown CA — keep insecureSkipVerify: true.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+TorrentBy:
+  host: "https://torrent.by"
+  insecureSkipVerify: true
+  parseDelay: 5000
+  login:
+    u: ""
+    p: ""
+
+# ── Kinozal ───────────────────────────────────────────────────────────────────
+# Auth: LOGIN REQUIRED — for browsing, not just for magnets. Every path except
+# /login.php, /rss.xml and /robots.txt redirects to login.php?m=5, so without
+# credentials a parse yields nothing at all.
+# A static `cookie:` may be used instead of login: u/p.
+# The host moved from kinozal.tv (DNS gone) to kinozal.guru, and the site
+# rebranded "Кинозал.ТВ" to "Кинозал.GURU" at the same time. Fronted by
+# Cloudflare, but it does not challenge — no fetchmode hint needed.
+# Parses 25 categories x year range; parseDelay is critical to avoid bans.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Kinozal:
+  host: "https://kinozal.guru"
+  parseDelay: 7000
+  login:
+    u: ""
+    p: ""
+
+# ── NNMClub ───────────────────────────────────────────────────────────────────
+# Auth: REQUIRED for magnet links  |  CF-protected
+# Either set login: u/p (preferred — the session is renewed automatically),
+# or paste a static cookie ("bb_session=...; bb_data=...").
+# Without either, only metadata is available.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+NNMClub:
+  host: "https://nnmclub.to"
+  fetchmode: "flaresolverr"
+  cookie: ""
+  parseDelay: 5000
+  login:
+    u: ""
+    p: ""
+
+# ── Bitru ─────────────────────────────────────────────────────────────────────
+# Auth: not required  |  CF-protected
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+#
+# The bitruapi parser (/cron/bitruapi/parse?limit=N and
+# /cron/bitruapi/parsefromdate?lastnewtor=YYYY-MM-DD) is a separate public-API
+# parser for the same site. It has NO config section of its own — it reads the
+# Bitru settings below. A "Bitruapi:" section in init.yaml is ignored.
+
+Bitru:
+  host: "https://bitru.org"
+  fetchmode: "flaresolverr"
+  parseDelay: 3000
+
+# ── Toloka ────────────────────────────────────────────────────────────────────
+# Auth: login recommended (required for full access)  |  CF-protected
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Toloka:
+  host: "https://toloka.to"
+  parseDelay: 5000
+  login:
+    u: ""
+    p: ""
+
+# ── Mazepa ────────────────────────────────────────────────────────────────────
+# Auth: LOGIN REQUIRED for magnets  |  CF-protected
+# The site dropped magnets from its listings in Jul 2026. They are now taken
+# from each row's dl.php attachment, which is served to logged-in users only —
+# anonymous listings carry no dl.php links at all. Without credentials every
+# row is discarded and the run reports fetched=0 without any error.
+# Magnets are built WITHOUT announce URLs on purpose: mazepa stamps the
+# account's passkey into every attachment it serves, and a magnet keeps being
+# republished through the search API, torznab and /sync.
+# Already-stored magnets are reused, so only genuinely new rows cost a
+# .torrent download — but the first pass after an upgrade downloads a lot.
+# Parses 47+ categories — a high parseDelay is recommended.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Mazepa:
+  host: "https://mazepa.to"
+  parseDelay: 10000
+  fetchmode: "flaresolverr"
+  login:
+    u: ""
+    p: ""
+
+# ── Rutracker ─────────────────────────────────────────────────────────────────
+# Auth: LOGIN REQUIRED — without login the site returns nothing useful.
+# CF-protected since Jul 2026: a managed challenge covers every forum path
+# except /forum/index.php, login included. No fetchmode hint is set here on
+# purpose — auto-detect promotes the domain on the first challenge — but the
+# challenge only clears with browser_backend: cloakbrowser and headless: false.
+# Camoufox and stock Chrome both get the interactive Turnstile and loop forever.
+# If you would rather not run a browser, paste a cf_clearance cookie from your
+# own browser into `cookie` and set `useragent` to that browser's exact UA.
+# Parses 64+ categories x year range. A full parse is very long — use
+# parselatest daily. Strict rate limits: do not lower parseDelay.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Rutracker:
+  host: "https://rutracker.org"
+  parseDelay: 8000
+  login:
+    u: ""
+    p: ""
+
+# ── Selezen ───────────────────────────────────────────────────────────────────
+# Auth: login optional  |  CF-protected
+# The host below is the built-in default; the site has also been reachable as
+# https://selezen.top — set whichever currently resolves.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Selezen:
+  host: "https://use.selezen.club"
+  fetchmode: "flaresolverr"
+  parseDelay: 3000
+  login:
+    u: ""
+    p: ""
+
+# ── Lostfilm ──────────────────────────────────────────────────────────────────
+# Auth: cookie optional (required for HD quality links); no login: u/p support.
+# Cookie format: "lf_session=..."
+# Supports: parse, parsepages?pageTo=N, parseseasonpacks, verifypage, stats
+
+Lostfilm:
+  host: "https://www.lostfilm.tv"
+  cookie: ""
+  parseDelay: 3000
+
+# ── Animelayer ────────────────────────────────────────────────────────────────
+# Auth: login optional
+# Supports: parse?maxpage=N
+
+Animelayer:
+  host: "https://animelayer.ru"
+  parseDelay: 3000
+  login:
+    u: ""
+    p: ""
+
+# ── Anidub ────────────────────────────────────────────────────────────────────
+# Auth: not required
+# Supports: parse?parseFrom=N&parseTo=M
+
+Anidub:
+  host: "https://tr.anidub.com"
+  parseDelay: 2000
+
+# ── Aniliberty ────────────────────────────────────────────────────────────────
+# Auth: not required (public RSS/API)
+# Supports: parse?parseFrom=N&parseTo=M  (response includes lastPage)
+# Note: the section key is "Aniliberty", but "Anilibria" is also accepted.
+
+Aniliberty:
+  host: "https://aniliberty.top"
+  parseDelay: 1000
+
+# ── Knaben ────────────────────────────────────────────────────────────────────
+# Auth: not required (public JSON API)
+# API-based search — parseDelay is not used between requests.
+# parse?from=0&size=300&pages=1&query=...&hours=24&orderBy=date&categories=...
+
+Knaben:
+  host: "https://api.knaben.org"
+  parseDelay: 0
+
+# ── Anistar ───────────────────────────────────────────────────────────────────
+# Auth: not required  |  CF-protected
+# Supports: parse?limit_page=N  (0 = all pages, default 0)
+
+Anistar:
+  host: "https://anistar.org"
+  fetchmode: "flaresolverr"
+  parseDelay: 3000
+
+# ── Anifilm ───────────────────────────────────────────────────────────────────
+# Auth: login optional (a static cookie is also accepted)  |  CF-protected
+# Supports: parse?fullparse=false (incremental) or fullparse=true (all pages)
+
+Anifilm:
+  host: "https://anifilm.pro"
+  fetchmode: "flaresolverr"
+  parseDelay: 3000
+  login:
+    u: ""
+    p: ""
+
+# ── Leproduction ──────────────────────────────────────────────────────────────
+# Auth: not required
+# Supports: parse?limit_page=N  (0 = all pages, default 0)
+
+Leproduction:
+  host: "https://www.le-production.tv"
+  parseDelay: 3000
+
+# ── Korsars ───────────────────────────────────────────────────────────────────
+# Auth: LOGIN REQUIRED — without credentials the site shows no torrent metadata.
+# phpBB-mod tracker (films/series/cartoons), magnets inline in listings.
+# 24 categories: 6 films + 12 series + 6 cartoons (forum IDs hardcoded).
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Korsars:
+  host: "https://korsars.pro"
+  parseDelay: 5000
+  login:
+    u: ""
+    p: ""
+
+# ── Ultradox ──────────────────────────────────────────────────────────────────
+# Auth: not required
+# Listing -> detail magnet pull. Listing rows carry placeholder magnets (empty
+# btih), so the parser follows each detail URL; a detail page exposes 1-3
+# quality variants and one record is stored per variant (sid=1, pir=1).
+# 6 sections: serial-hd, hd, rufilm, camrip, webrips, anime.
+#
+# The host moved ultradox.top (dead) -> ultradox.onl -> ultradox.vip. Each one
+# 307s to a numbered mirror (002.ultradox.vip today, 021.ultadox.space before) —
+# follow the redirect, never hardcode the mirror. ultradox.onl answers 503
+# unless the Referer is a search engine; ultradox.vip has no such gate, which is
+# why it is the host here. The parser sends the browser headers either way, so
+# nothing is needed below. TLS certificates are valid, so insecureSkipVerify is
+# off.
+#
+# Changing this host does NOT change stored records: their URLs are built from
+# a frozen recordHost in the parser, because per-row dedup is by URL and a move
+# would otherwise re-add the whole tracker.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Ultradox:
+  host: "https://ultradox.vip"
+  parseDelay: 5000
+
+# ── Viruseproject ─────────────────────────────────────────────────────────────
+# Auth: not required
+# Replaced the removed Baibako parser (same niche: series with translations).
+# Supports: parse?limit_page=N  (1 = first page only, 0 = all pages)
+
+Viruseproject:
+  host: "https://viruseproject.tv"
+  parseDelay: 7000
+
+# ── Anibelka ──────────────────────────────────────────────────────────────────
+# Auth: not required — and deliberately not used.
+# Anime-only phpBB tracker. 5 forums under its "Скачать аниме" menu:
+# 32 Универсальные, 33 С озвучкой, 34 С субтитрами, 36 Полнометражки, 37 PSP.
+# 15 topics per listing page; each topic holds exactly one .torrent attachment
+# and no magnet, so the parser downloads the file and derives the magnet from
+# its info dict.
+#
+# Do not add credentials here: a logged-in .torrent download embeds the
+# account's personal passkey in the announce URL, and that passkey would then
+# be copied into every magnet this instance serves over the search API and
+# /sync. Anonymous downloads yield the same info hash.
+#
+# Two requests per topic (page + torrent), so keep parseDelay conservative.
+# Supports: parse?page=N, updatetasksparse, parsealltask, parselatest?pages=N
+
+Anibelka:
+  host: "https://anibelka.com"
+  parseDelay: 3000
+
+# ── Scheduler ─────────────────────────────────────────────────────────────────
+# Run the jobs in the crontab file from inside the process, so the deployment
+# needs no system cron.
+#
+# OFF by default on purpose: the deployed system crontab keeps working, and
+# enabling both would run every job twice. To switch over, set scheduler: true
+# and then remove the system crontab entry.
+#
+# schedulerfile is read relative to the working directory. It is the same file
+# system cron would use, so there is nothing to migrate and no second place to
+# describe a schedule. Only `curl -s "<url>"` lines are accepted and nothing is
+# passed to a shell; anything else is logged and skipped.
+#
+# The file is re-read when it changes, so an edit needs no restart, and this
+# flag itself is read on every tick — turning the scheduler on or off takes
+# effect within a minute rather than at the next restart.
+#
+# The /schedule page edits the same file from the browser: one row per rule,
+# with a run button and a toggle that comments a rule out rather than deleting
+# it. Comments in the file are shown in place and preserved on save.
+
+scheduler: false
+schedulerfile: "crontab"
+
+# ── Rudub ─────────────────────────────────────────────────────────────────────
+# Ex-BaibaKoTV dubbing tracker. cp1251, card layout on browse.php.
+# Only HD 1080 + 2160 are fetched (videoformat 4 and 5).
+#
+# Use rudub.world, NOT a numbered mirror: it redirects to whichever rN is live
+# (r4 today; r3 is already dead), so the config survives a rotation.
+#
+# cookie / login are OPTIONAL. As of 2026-09-25 both the listing and
+# download2.php answer a guest in full. Upstream requires a session, so the
+# site may gate again — the parser detects that (download2.php answering HTML)
+# and stops with work_login instead of failing row by row.
+#
+# Magnets are built WITHOUT announces: every .torrent embeds a passkey, even
+# the ones served anonymously.
+#
+# Supports: parse?limit_page=N
+
+Rudub:
+  host: "https://rudub.world"
+  parseDelay: 7000
+  log: true
+  # cookie: "PHPSESSID=...; uid=...; pass=..."
+  # login:
+  #   u: ""
+  #   p: ""
+
+# ── SubsPlease ────────────────────────────────────────────────────────────────
+# Public anime release group. One JSON API, no account, no Cloudflare — so
+# there is nothing to configure beyond the host.
+#
+# Polled harder than the HTML trackers (parseDelay 1000 rather than 7000)
+# because the API is fast and every call is a single JSON document.
+#
+# Only 1080p is stored; the size comes from the magnet's xl= parameter, so no
+# .torrent is ever downloaded. Magnets keep their tr= announces — they are
+# public trackers with no passkey.
+#
+# Supports: parse?pages=N, parseshows?limit=N&reset=true
+# The catalogue sweep keeps its cursor in Data/temp/subsplease_shows.json.
+
+SubsPlease:
+  host: "https://subsplease.org"
+  parseDelay: 1000
+  log: true
+
+# ── Proxy ─────────────────────────────────────────────────────────────────────
+# Route specific tracker requests through a proxy.
+# Set useproxy: true on the tracker section to activate.
+# "pattern" is a regex matched against the tracker host URL.
+
+# globalproxy:
+#   - pattern: \.onion
+#     list:
+#       - "socks5://127.0.0.1:9050"
+#     useAuth: false
+#     BypassOnLocal: true
+#     username: ""
+#     password: ""

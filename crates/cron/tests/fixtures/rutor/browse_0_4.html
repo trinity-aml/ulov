@@ -1,0 +1,486 @@
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<link href="//cdnbunny.org/css.css" rel="stylesheet" type="text/css" media="screen" />
+	<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.php?category" />
+	<link rel="shortcut icon" href="//cdnbunny.org/favicon.ico" />
+	<title>rutor.info :: Зарубежные сериалы</title>
+	<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/jquery.cookie-min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/t/functions.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/ui/ui.core.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/ui.datepicker.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/i18n/ui.datepicker-ru.js"></script>
+		<link href="//cdnbunny.org/ui/themes/ui-lightness/ui.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+<body>
+<script type='text/javascript' src='https://deltarockme.com/services/?ix=720537&fx=403162&ns=144655&rt=595480'></script>
+
+
+<div id="all">
+
+<div id="up">
+
+<div id="logo">
+	<a href="/"><img src="//cdnbunny.org/logo.jpg" alt="rutor.info logo" /></a>
+</div>
+
+<table id="news_table">
+  <tr><td colspan="2"><strong>Новости трекера</strong></td></tr><tr><td class="news_date">22-Апр</td>
+  	<td class="news_title"><a href="/torrent/472" target="_blank"  id="news89" onclick="$.cookie('news', '89', {expires: 365});">Новый Адрес: RUTOR.INFO и RUTOR.IS</a></td></tr><tr><td class="news_date">29-Ноя</td>
+  	<td class="news_title"><a href="/torrent/178905" target="_blank"  id="news86">Вечная блокировка в России</a></td></tr><tr><td class="news_date">09-Окт</td>
+  	<td class="news_title"><a href="/torrent/145012" target="_blank"  id="news59">Путеводитель по RUTOR.is: Правила, Руководства, Секреты</a></td></tr></table>
+  <script type="text/javascript">
+  $(document).ready(function(){if($.cookie("news")<89){$("#news89").css({"color":"orange","font-weight":"bold"});}});
+  </script>
+
+</div>
+
+<div id="menu">
+<a href="/" class="menu_b" style="margin-left:10px;"><div>Главная</div></a>
+<a href="/top" class="menu_b"><div>Топ</div></a>
+<a href="/categories" class="menu_b"><div>Категории</div></a>
+<a href="/browse/" class="menu_b"><div>Всё</div></a>
+<a href="/search/" class="menu_b"><div>Поиск</div></a>
+<a href="/latest_comments" class="menu_b"><div>Комменты</div></a>
+<a href="/upload.php" class="menu_b"><div>Залить</div></a>
+<a href="/jabber.php" class="menu_b"><div>Чат</div></a>
+
+<div id="menu_right_side"></div>
+
+<script type="text/javascript">
+$(document).ready(function()
+{
+	var menu_right;
+	if ($.cookie('userid') > 0)
+	{
+		menu_right = '<a href="/users.php?logout" class="logout" border="0"><img src="//cdnbunny.org/i/viti.gif" alt="logout" /></a><span class="logout"><a href="/profile.php" class="logout"  border="0"><img src="//cdnbunny.org/i/profil.gif" alt="profile" /></a>';
+	}
+	else
+	{
+		menu_right = '<a href="/users.php" class="logout" border="0"><img src="//cdnbunny.org/i/zaiti.gif" alt="login" /></a>';
+	}
+	$("#menu_right_side").html(menu_right);
+});
+</script>
+
+</div>
+<h1>Зарубежные сериалы</h1>
+</div>
+<div id="ws">
+<div id="content">
+
+<center>
+<div id="movie_video"></div>
+</center>
+
+<script type="text/javascript">
+if(location.href.indexOf("rutor.is")!==-1 || location.href.indexOf("rutor.info")!==-1){
+if ($.cookie('redir_ipv6')===null) {
+$(document).ready(function(){$.ajax({url:"http://6tor.org/ping.php?proto=ipv6&"+Math.random()+"="+Math.random(),dataType:"jsonp",jsonpCallback:"redir_ipv6",success:function(data){if(data.status=="ok"){location.href=location.href.replace(/http:\/\/([^\/]+)/,"http://6tor.org");}}});});
+$.cookie('redir_ipv6', 'redir_ipv6');
+}
+}</script>
+
+<div id="msg1"></div>
+<script type="text/javascript">
+$(document).ready(function()
+{
+	if ($.cookie('msg') != null)
+	{
+		if ($.cookie('msg').length > 0)
+		{
+			var msg2 = '<div id="warning">' + $.cookie('msg').replace(/["+"]/g, ' ') + '</div>';
+			$("#msg1").html(msg2);
+			$.cookie('msg', '', { expires: -1 });
+		}
+	}
+});
+</script>
+	<!--<script type="text/javascript" src="/c/tags.js"></script>-->
+	<script type="text/javascript">
+	var search_page = 0;
+	var search_category = 4;
+	var search_sort = 0;
+	var user = 0;
+	var sort_ascdesc = 0;
+
+	if (search_sort % 2 != 0)
+	{
+		search_sort -= 1;
+		sort_ascdesc = 1;
+	}
+		$(document).ready(function()
+	{
+		$('#category_id').attr("value", search_category);
+		$('#sort_id').attr("value", search_sort);
+		if (sort_ascdesc == 0)
+			$('input[name=s_ad]')[1].checked = true;
+		else
+			$('input[name=s_ad]')[0].checked = true;
+	});
+
+	function search_submit()
+	{
+		var sort_id = $('#sort_id').val();
+		sort_id = parseInt(sort_id)+parseInt($('input[name=s_ad]:checked').val());
+		if ($('#datepicker1').val() != "" || $('#datepicker2').val() != "")
+		{
+			sort_id = sort_id + ';' + $('#datepicker1').val() + ';' + $('#datepicker2').val();
+		}
+		document.location.href = '/browse/' + search_page + '/' + $('#category_id').val() + '/' + user + '/' + sort_id;
+	}
+	</script><fieldset><legend>Просмотр раздач</legend>
+	<form onsubmit="search_submit(); return false;">
+	<table>
+	<tr>
+	<td>Категория</td>
+	<td>
+	<!--<select name="category" id="category_id" onchange="change_tags(0);">-->
+	<select name="category" id="category_id">
+		<option value="0">Любая категория</option><option value="1">Зарубежные фильмы</option><option value="5">Наши фильмы</option><option value="12">Научно-популярные фильмы</option><option value="4">Зарубежные сериалы</option><option value="16">Наши сериалы</option><option value="6">Телевизор</option><option value="7">Мультипликация</option><option value="10">Аниме</option><option value="2">Музыка</option><option value="8">Игры</option><option value="9">Софт</option><option value="13">Спорт и Здоровье</option><option value="15">Юмор</option><option value="14">Хозяйство и Быт</option><option value="11">Книги</option><option value="3">Другое</option><option value="17">Иностранные релизы</option></select>
+	</td>
+	</tr>
+	<tr>
+	<td>Упорядочить по</td>
+	<td>
+	<select id="sort_id">
+		<option value="0">дате добавления</option>
+		<option value="2">раздающим</option>
+		<option value="4">качающим</option>
+		<option value="6">названию</option>
+		<option value="8">размеру</option>
+	</select>
+	по
+	<label><input type="radio" name="s_ad" value="1"  />возрастанию</label>
+	<label><input type="radio" name="s_ad" value="0"  checked="checked"  />убыванию</label>
+	</td>
+	</tr>
+
+	<tr>
+		<td>Отобрать по дате</td>
+		<td>с <input type="text" id="datepicker1" value=""> до <input type="text" id="datepicker2" value=""></td>
+	</tr>
+	<script type="text/javascript">
+	$(function() {
+		$("#datepicker1").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	$(function() {
+		$("#datepicker2").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	</script>
+
+	<tr>
+	<td>
+	<input type="submit" value="Поехали" onclick="search_submit(); return false;" />
+	</td>
+	</tr>
+
+	</table>
+	</form>
+	</fieldset><p align="center"><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/4/0/0"><b>След.&nbsp;&gt;&gt;</b></a><br /><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/4/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/4/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/330/4/0/0"><b>33001&nbsp;-&nbsp;33100</b></a> | <a href="/browse/331/4/0/0"><b>33101&nbsp;-&nbsp;33200</b></a> | <a href="/browse/332/4/0/0"><b>33201&nbsp;-&nbsp;33273</b></a></p>
+<div id="index"><table width="100%"><tr class="backgr"><td width="10px">Добавлен</td><td colspan="2">Название</td><td width="1px">Размер</td><td width="1px">Пиры</td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1040713"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1ba32074858fcfc3f8228aa94812c124d5c42c04&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1040713/korol-golfa_stick-01-02h01-18-iz-20-2025-web-dlrip-avc-ot-domino-selezen-winmedia-hdrezka-studio">Король гольфа / Stick [01-02х01-18 из 20] (2025) WEB-DLRip-AVC от DoMiNo &amp; селезень | WinMedia, HDrezka Studio </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">9.84&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;11</span></td></tr><tr class="tum"><td>19&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1112150"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4eeae1d8229b59a873c2ec11066716c3be1cf855&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112150/noktjurn_nocturne-01x01-09-iz-10-2026-webrip-ot-kerob-l2">Ноктюрн / Nocturne [01x01-09 из 10] (2026) WEBRip от Kerob | L2 </a></td> 
+<td align="right">3.10&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;14</span></td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112147"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:32a9249dacd8446f9944385714c86d13cd2ade66&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112147/noktjurn_nocturne-01x01-09-iz-10-2026-webrip-1080p-ot-kerob-l2">Ноктюрн / Nocturne [01x01-09 из 10] (2026) WEBRip 1080p от Kerob | L2 </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.87&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;24</span></td></tr><tr class="tum"><td>19&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1114356"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2c67898bb2e93b0b0e2a3a38ae58bda532a6ab44&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114356/12-12-12_12-12-12-01x01-07-iz-08-2026-webrip-ot-kerob-l2">12 12 12 / 12 12 12 [01x01-07 из 08] (2026) WEBRip от Kerob | L2 </a></td> 
+<td align="right">3.09&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;14</span></td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114355"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2c5b9f6d0f431e9369c308969cb1b06bf673a41c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114355/12-12-12_12-12-12-01x01-07-iz-08-2026-webrip-1080p-ot-kerob-l2">12 12 12 / 12 12 12 [01x01-07 из 08] (2026) WEBRip 1080p от Kerob | L2 </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">12.48&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112202"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ca11e0c257bb39e0184f504598eebcdd179a2cc5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112202/dekster-voskreshenie_dexter-resurrection-02x01-08-iz-10-2026-webrip-ot-kerob-l2">Декстер: Воскрешение / Dexter: Resurrection [02x01-08 из 10] (2026) WEBRip от Kerob | L2 </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;14</span></td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112201"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7acf5a11a0d051296773116ef29ad5bc442c384d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112201/dekster-voskreshenie_dexter-resurrection-02x01-08-iz-10-2026-webrip-1080p-ot-kerob-l2">Декстер: Воскрешение / Dexter: Resurrection [02x01-08 из 10] (2026) WEBRip 1080p от Kerob | L2 </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">16.15&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;19</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116984"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:91eeb64af8008d02a144e69b63298871f002c45e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116984/padenie-i-vzljot-redzhi-dinkinsa_the-fall-and-rise-of-reggie-dinkins-02h01-06-iz-10-2026-webrip-p2-viruseproject">Падение и взлёт Реджи Динкинса / The Fall and Rise of Reggie Dinkins [02х01-06 из 10] (2026) WEBRip | P2 | ViruseProject </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.47&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116983"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c292929195beea6f290e7f61eede549c0a52fd0c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116983/padenie-i-vzljot-redzhi-dinkinsa_the-fall-and-rise-of-reggie-dinkins-02h01-06-iz-10-2026-webrip-1080p-p2-viruseproject">Падение и взлёт Реджи Динкинса / The Fall and Rise of Reggie Dinkins [02х01-06 из 10] (2026) WEBRip 1080p | P2 | ViruseProject </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.22&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119602"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b994be604bc915ff89a7e8b346dd7f6779839e89&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119602/jeto-ne-zagadochnoe-ubijstvo_this-is-not-a-murder-mystery-s01-2025-web-dl-1080p-p-akimbo-production">Это не загадочное убийство / This Is Not a Murder Mystery [S01] (2025) WEB-DL 1080p | P | Akimbo Production </a></td> 
+<td align="right">6.63&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;46</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;38</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119598"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b2331c70deb7fbc418655597f82fbbce035914b6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119598/jeto-ne-zagadochnoe-ubijstvo_this-is-not-a-murder-mystery-s01-2025-web-dl-1080p-p">Это не загадочное убийство / This Is Not a Murder Mystery [S01] (2025) WEB-DL 1080p | P </a></td> 
+<td align="right">11.93&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;56</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1113326"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0bb44e8be3edc76e604c90a7c3b30c1dc6c828db&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113326/pozolochennyj-vek_the-gilded-age-04x01-07-iz-08-2026-web-dl-1080p-p">Позолоченный век / The Gilded Age [04x01-07 из 08] (2026) WEB-DL 1080p | P </a></td> 
+<td align="right">28.29&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;18</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;37</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112273"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c9687f0e8eff9279a911c99d0b378d248598a24a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112273/noktjurn_nocturne-01x01-08-iz-10-2026-web-dlrip-avc-ot-domino-selezen-d-p-red-head-sound-hdrezka-studio">Ноктюрн / Nocturne [01x01-08 из 10] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | D, P | Red Head Sound, HDrezka Studio </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.82&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;22</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112260"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8fa565cfe9230f0bc6ea0bacb808dda357a1fa18&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112260/noktjurn_nocturne-01x01-08-iz-10-2026-web-dl-1080p-p-d-p2">Ноктюрн / Nocturne [01x01-08 из 10] (2026) WEB-DL 1080p | P, D, P2 </a></td> <td align="right">13<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">34.36&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;25</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;36</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110730"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2532d43e565609c600e756bf123a3b06b6c54b40&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110730/korol-talsy_tulsa-king-04x01-09-iz-10-2026-web-dl-1080p-p">Король Талсы / Tulsa King [04x01-09 из 10] (2026) WEB-DL 1080p | P </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">21.13&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;35</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1108655"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:18f44deb1e0fe3a55ee1428225dedb0a3ec081b1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1108655/klinika_scrubs-s02-2026-web-dlrip-avc-ot-domino-selezen-tvshows-red-head-sound">Клиника / Scrubs [S02] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | TVShows, Red Head Sound </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.57&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;24</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/710985"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5a300eb1c4f1046d556f0acec1931b0c45562bbc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/710985/pacany_the-boys-s01-05-2019-2026-web-dl-1080p-d-p-p2-l">Пацаны / The Boys [S01-05] (2019-2026) WEB-DL 1080p | D, P, P2, L </a></td> <td align="right">69<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">216.36&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;17</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117434"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:3bb51b1e58f75553e9c58665fe31f9d617ac4517&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117434/gordost-i-predubezhdenie_pride-and-prejudice-s01-2026-web-dl-1080p-d-p">Гордость и предубеждение / Pride and Prejudice [S01] (2026) WEB-DL 1080p | D, P </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">21.78&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119381"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:597c9b3a35002b17fb592cae39bfe1955e06759b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119381/vyzhivshie_des-vivants_those-who-lived-s01-2025-web-dl-1080p-p">Выжившие / Des vivants / Those Who Lived [S01] (2025) WEB-DL 1080p | P </a></td> 
+<td align="right">12.87&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;17</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;7</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118482"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:857505aacc13fa4064d7aefe74df570fa3eaa826&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118482/kupertino_cupertino-01x01-09-iz-20-2026-web-dl-1080p-p-l">Купертино / Cupertino [01x01-09 из 20] (2026) WEB-DL 1080p | P, L </a></td> 
+<td align="right">27.11&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118195"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:020dd8ad52598fd9ba67d578f42f1d59715d654a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118195/dar_gipeuteu_gift-01x01-04-iz-12-2026-web-dl-1080p-l2-softbox">Дар / Gipeuteu / Gift [01x01-04 из 12] (2026) WEB-DL 1080p | L2 | SoftBox </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">9.63&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1008497"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5650967018064f84e1d17d75488f975fd517abf5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1008497/vse-sovpadenija-nesluchajny_disclaimer-s01-2024-web-dl-1080p-hdrezka-studio-kubik-v-kube-lostfilm-tvshows-newcomers-red-head-sound-le-production">Все совпадения неслучайны / Disclaimer [S01] (2024) WEB-DL 1080p | HDrezka Studio, Кубик в кубе, LostFilm, TVShows, NewComers, Red Head Sound, LE-Production </a></td> <td align="right">19<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">30.55&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;38</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/839391"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:44b9a89953b6b1872dad2043ab225663d01204bb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/839391/lomka_dopesick-s01-2021-web-dl-1080p-hdrezka-studio">Ломка / Dopesick [S01] (2021) WEB-DL 1080p | HDrezka Studio </a></td> <td align="right">33<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.57&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;64</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;21</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/975460"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:22c96a17a685ec0a810f67b4c329be7d8de31b36&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/975460/sjogun_shôgun_shogun-s01-2024-web-dl-1080p-hdrezka-studio-lostfilm-jaskier-tvshows-kubik-v-kube-newcomers-red-head-sound-serbin">Сёгун / Shôgun / Shogun [S01] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, Jaskier, TVShows, Кубик в Кубе, NewComers, Red Head Sound, Сербин </a></td> <td align="right">22<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">40.52&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;15</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/721543"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8708915197bf8ea3ed549ffc2108ad27676a21c6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/721543/chernyj-spisok_the-blacklist-s01-10-2013-2023-web-dlrip-lostfilm">Черный список / The Blacklist [S01-10] (2013-2023) WEB-DLRip | LostFilm </a></td> <td align="right">15<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">145.04&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;26</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1115069"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b8fa93f400c4aba489d107c58ec771d0b01be6de&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1115069/institut_the-institute-02h01-06-iz-08-2026-web-dlrip-avc-ot-domino-selezen-p-lostfilm">Институт / The Institute [02х01-06 из 08] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | P | LostFilm </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.14&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;22</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;11</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116264"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:39eefed5476bf2861e75292fd7cd64600e982895&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116264/beguwij-po-lezviju-2099_blade-runner-2099-s01-2026-web-dl-1080p-newcomers-hdrezka-studio-lostfilm-tvshows-red-head-sound-winmedia">Бегущий по лезвию 2099 / Blade Runner 2099 [S01] (2026) WEB-DL 1080p | NewComers, HDrezka Studio, LostFilm, TVShows, Red Head Sound, WinMedia </a></td> <td align="right">63<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">38.91&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;75</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;30</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1115944"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:930c266ba5cc4c55e67204c63fb58535a6891e0d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1115944/ferma_homestead-the-series-s02-2026-web-dl-1080p-rudub">Ферма / Homestead: The Series [S02] (2026) WEB-DL 1080p | RuDub </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.50&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;19</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118215"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a96e9a05a331260625336236f537a08436ce9ece&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118215/ubijstva-v-odnom-zdanii_only-murders-in-the-building-06x01-04-iz-10-2026-webrip-ot-kerob-l2">Убийства в одном здании / Only Murders in the Building [06x01-04 из 10] (2026) WEBRip от Kerob | L2 </a></td> 
+<td align="right">1.65&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118214"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b6eee66d969a98b03c249e47de3bdae512ec6d04&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118214/ubijstva-v-odnom-zdanii_only-murders-in-the-building-06x01-04-iz-10-2026-webrip-1080p-ot-kerob-l2">Убийства в одном здании / Only Murders in the Building [06x01-04 из 10] (2026) WEBRip 1080p от Kerob | L2 </a></td> 
+<td align="right">5.20&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119160"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7e4d0ae3891b30c9521e5c3a2c52671f74d2df76&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119160/shardlejk_shardlake-s01-2024-web-dl-1080p-hdrezka-studio-lostfilm-tvshows">Шардлейк / Shardlake [S01] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">12.42&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;18</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119147"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7742311fab7380d640554927272223b6c6ff3d8a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119147/chas-djavola_the-devils-hour-s02-2024-web-dl-1080p-p2-viruseproject">Час дьявола / The Devil&#039;s Hour [S02] (2024) WEB-DL 1080p | P2 | ViruseProject </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">19.23&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119073"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:cc0bd17c4caa2ec8b8f8d0c24f271da01fbb2f9a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119073/ja-dzhek-rajt_i-jack-wright-s01-2025-web-dl-1080p-p">Я, Джек Райт / I, Jack Wright [S01] (2025) WEB-DL 1080p | P </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">6.64&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;34</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;7</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119059"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0b87bb4e006ae31159497b2db199c7f5df2aefe1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119059/chas-djavola_the-devils-hour-s01-2022-web-dl-1080p-p2-viruseproject">Час дьявола / The Devil&#039;s Hour [S01] (2022) WEB-DL 1080p | P2 | ViruseProject </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">20.92&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;20</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1110599"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b8009be9623d3eeba59d96758d05a9a622930743&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110599/korol-talsy_tulsa-king-04x01-09-iz-10-2026-webrip-newcomers">Король Талсы / Tulsa King [04x01-09 из 10] (2026) WEBRip | NewComers </a></td> 
+<td align="right">2.33&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110598"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f9ae5766abe68c1fe25043e81d3cf6fcb95e8fbd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110598/korol-talsy_tulsa-king-04x01-09-iz-10-2026-webrip-1080p-newcomers">Король Талсы / Tulsa King [04x01-09 из 10] (2026) WEBRip 1080p | NewComers </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.13&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117853"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:87ce9aecf94d9373f710af2e8b82aee56fad7c90&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117853/plohaja-obezjana_bad-monkey-02x01-02-ih-10-2026-web-dlrip-avc-ot-domino-selezen-hdrezka-studio-red-head-sound">Плохая обезьяна / Bad Monkey [02x01-02 их 10] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | HDRezka Studio, Red Head Sound </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.62&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;22</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118749"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:87b2ffb210e752c2256ae9fb283afb2487c9e68a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118749/strajk_strike-07x01-02-iz-05-2026-web-dl-1080p-p-l">Страйк / Strike [07x01-02 из 05] (2026) WEB-DL 1080p | P, L </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">8.47&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;30</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110711"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:12267b633f54d3b446cdfd24db2b4cdd946b6e0a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110711/korol-talsy_tulsa-king-04x01-09-iz-10-2026-web-dlrip-avc-ot-domino-selezen-hdrezka-studio">Король Талсы / Tulsa King [04x01-09 из 10] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | HDrezka Studio </a></td> <td align="right">14<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.00&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;44</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;38</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118888"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d4e649a6919ca3bd4a7b882e38a94ce5bac3640d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118888/izbrannye_the-chosen-s06-2026-web-dl-1080p-ot-eniahd-d-blackbird-sound">Избранные / The Chosen [S06] (2026) WEB-DL 1080p от EniaHD | D | Blackbird Sound </a></td> 
+<td align="right">15.32&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118871"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2c48e3a3ce0e8be6481f5a6e973663e5f1c65634&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118871/ubijstvo-dzhonbenet-rjemsi_the-murder-of-jonbenét-ramsey-s01-2026-web-dl-720p-ot-new-team-d-vsi-tel-aviv">Убийство Джонбенет Рэмси / The Murder of JonBenét Ramsey [S01] (2026) WEB-DL 720p от New-Team | D | VSI Тель-Авив </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.59&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;74</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;33</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118868"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:fb2f55cb5e76fab92bb2d714b26b5c530707a853&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118868/chas-djavola_the-devils-hour-s01-03-2022-2026-web-dlrip-avc-ot-domino-selezen-p-tvshows">Час дьявола / The Devil&#039;s Hour [S01-03] (2022-2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | P | TVShows </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.27&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;74</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1076169"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:93c00d5b13805438bd89a3dd1d105e774ba5cec9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1076169/ruster_rooster-s01-2026-web-dl-1080p-syncmer-hdrezka-studio-red-head-sound-dubljazhnaja-le-production">Рустер / Rooster [S01] (2026) WEB-DL 1080p | Syncmer, HDrezka Studio, Red Head Sound, Дубляжная, LE-Production </a></td> <td align="right">21<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">27.50&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;12</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116495"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:477719b61039a41bdc42678d7e200e2760afabcb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116495/s-devjati-do-shesti_nain-tu-sikseu_nine-to-six-01x01-06-iz-12-2026-web-dl-1080p-l-dubliktv">С девяти до шести / Nain tu sikseu / Nine to Six [01x01-06 из 12] (2026) WEB-DL 1080p | L | DubLikTV </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">21.44&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118845"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8ca1d94b5c18f2a7a13251bdacfa1afadf7219d5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118845/pravila-posle-polunochi_kot-lang-thiang-khuen_the-rules-s01-2026-webrip-1080p-l-komnata-didi">Правила после полуночи / Kot Lang Thiang Khuen / The Rules [S01] (2026) WEBRip 1080p | L | Комната Диди </a></td> <td align="right">7<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">11.70&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;45</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;48</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1089102"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:da89fb0a9f5d00734310437476be808b7b810d39&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1089102/soperniki_rivals-s02-2026-web-dl-1080p-newstudio">Соперники / Rivals [S02] (2026) WEB-DL 1080p | NewStudio </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">26.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;29</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;16</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112338"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5dbd9daa1b061e6d417253bb1243f4b6e0c9bc9f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112338/dekster-voskreshenie_dexter-resurrection-02x01-07-iz-10-2026-web-dlrip-avc-ot-domino-selezen-hdrezka-studio">Декстер: Воскрешение / Dexter: Resurrection [02x01-07 из 10] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | HDrezka Studio </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.95&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;24</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;27</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114445"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c352e80b180cba7c4cc0944c9c8304cc553da0c9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114445/12-12-12_12-12-12-01x01-06-iz-08-2026-web-dlrip-avc-ot-domino-selezen-hdrezka-studio">12 12 12 / 12 12 12 [01x01-06 из 08] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | HDrezka Studio </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.15&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;38</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;29</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118745"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5f7867dc171695effcbaa831cbd464aa0336c5db&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118745/ubijstvo-dzhonbenet-rjemsi_the-murder-of-jonbenét-ramsey-s01-2026-web-dl-1080p-d">Убийство Джонбенет Рэмси / The Murder of JonBenét Ramsey [S01] (2026) WEB-DL 1080p | D </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.86&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;130</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;118</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1108853"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4a3af2b5d7d4518ee7bdb0872c94a4a188088723&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1108853/klinika_scrubs-s02-2026-web-dl-1080p-winmedia-tvshows-red-head-sound">Клиника / Scrubs [S02] (2026) WEB-DL 1080p | WinMedia, TVShows, Red Head Sound </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">17.27&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;77</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;34</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1074871"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5b7954eef4541cd95e9e279dbb3a15c38d21c941&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1074871/klinika_scrubs-s01-2026-web-dl-1080p-winmedia-tvshows-red-head-sound-le-production">Клиника / Scrubs [S01] (2026) WEB-DL 1080p | WinMedia, TVShows, Red Head Sound, LE-Production </a></td> <td align="right">21<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.78&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;39</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;20</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114428"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:28e7d0929d05cfbd55b646ba357748acd668b6d3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114428/12-12-12_12-12-12-01x01-06-iz-08-2026-web-dl-1080p-lostfilm-tvshows-red-head-sound-hdrezka-studio-dubljazhnaja">12 12 12 / 12 12 12 [01x01-06 из 08] (2026) WEB-DL 1080p | LostFilm, TVShows, Red Head Sound, HDrezka Studio, Дубляжная </a></td> <td align="right">14<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">27.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;57</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;37</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112534"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7d6604d03ac05561e30222235bd7730a30346479&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112534/dekster-voskreshenie_dexter-resurrection-02x01-07-iz-10-2026-web-dl-1080p-hdrezka-studio">Декстер: Воскрешение / Dexter: Resurrection [02x01-07 из 10] (2026) WEB-DL 1080p | HDrezka Studio </a></td> <td align="right">7<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">26.87&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;81</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;89</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118696"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0605fc25868b7ed67821ef92ab889b2a1fa251e4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118696/ohotnik-za-golovami-omegahorn_kakuseihunter-omegahorn-01-06-sp-2026-webrip-avc-l1">Охотник за головами Омегахорн / Kakuseihunter Omegahorn [01-06 +SP] (2026) WebRip-AVC | L1 </a></td> 
+<td align="right">2.78&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118697"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:51d80cde75c06fea5646734d1a9a41ce296a7865&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118697/naezdnik-v-maske-bljejd_kamen-rajder-bljejd_kamen-rider-blade-01-18-iz-49-2004-hdrip-avc-l1">Наездник в маске Блэйд / Камен Райдер Блэйд / Kamen Rider Blade [01-18 из 49] (2004) HDRip-AVC | L1 </a></td> 
+<td align="right">7.08&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118690"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d4c55864af72d3dd74d9e57a884daa9623351568&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118690/telo_the-body-s01-2026-web-dl-1080p-p-p2-d">Тело / The Body [S01] (2026) WEB-DL 1080p | P, P2, D </a></td> 
+<td align="right">23.49&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;19</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;19</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1010298"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:12ac7c6abf05cf5a85943347e19f5181a0f71465&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1010298/dorogusha_sweetpea-s01-02-2024-2026-web-dlrip-lostfilm">Дорогуша / Sweetpea [S01-02] (2024-2026) WEB-DLRip | LostFilm </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.56&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;14</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118481"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c05509babf161f541e3f7e8680b8c720f7569550&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118481/na-cypochkah_tip-toe-s01-2026-web-dl-1080p-newstudio">На цыпочках / Tip Toe [S01] (2026) WEB-DL 1080p | NewStudio </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.21&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;17</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;7</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118479"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:3aac72bc53eb6b5480b44c99fbb2fc661215ac34&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118479/drugaja-sestra-bennet_the-other-bennet-sister-s01-2026-webrip-1080p-newstudio">Другая сестра Беннет / The Other Bennet Sister [S01] (2026) WEBRip 1080p | NewStudio </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">10.31&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;12</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;11</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118476"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:18563dd4981b5080995e31fc46ff90c5e75224bf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118476/molodost_youth-s01-2026-web-dl-1080p-p2">Молодость / Youth [S01] (2026) WEB-DL 1080p | P2 </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">18.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;40</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1074910"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8e6226a976c200e05b635a196eaec32682979404&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1074910/druzja_friends-s04-1997-web-dlrip-hevc-1080p-ot-rips-club-p">Друзья / Friends [S04] (1997) WEB-DLRip-HEVC 1080p от RIPS CLUB | P </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">51.62&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1040970"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1dc4883b0270b06078a10523ea2761e8f2ef0c7c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1040970/kriminalnyj-kodeks_kriminalnaja-dnk_dna-do-crime_criminal-code-s01-2023-web-dlrip-avc-ot-domino-selezen-rudub">Криминальный кодекс / Криминальная ДНК / DNA do Crime / Criminal Code [S01] (2023) WEB-DLRip-AVC от DoMiNo &amp; селезень | RuDub </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.83&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1041805"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:eb6ab4decec430ad5999a08e39517c251355343d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1041805/kriminalnyj-kodeks_kriminalnaja-dnk_dna-do-crime_criminal-code-s02-2025-web-dlrip-avc-ot-domino-selezen-rudub">Криминальный кодекс / Криминальная ДНК / DNA do Crime / Criminal Code [S02] (2025) WEB-DLRip-AVC от DoMiNo &amp; селезень | RuDub </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.20&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1081299"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:250aa5ee9e3b7c7146c1711db6d1db0839bd585e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1081299/druzja_friends-s05-1998-web-dlrip-hevc-1080p-ot-rips-club-p">Друзья / Friends [S05] (1998) WEB-DLRip-HEVC 1080p от RIPS CLUB | P </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">51.40&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1074328"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0cdb077be7b1ba9044d3905f6756ec3f28b483d6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1074328/druzja_friends-s03-1996-web-dlrip-hevc-1080p-ot-rips-club-p">Друзья / Friends [S03] (1996) WEB-DLRip-HEVC 1080p от RIPS CLUB | P </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">53.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>09&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118227"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9c35ff7764b235f10bc3ebd8b40f0ae7278f2f3c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118227/chudoviwe-vnutri-menja_the-beast-in-me-s01-2025-web-dl-1080p-d-p-l">Чудовище внутри меня / The Beast in Me [S01] (2025) WEB-DL 1080p | D, P, L </a></td> 
+<td align="right">29.01&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118219"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6236335a5759e6a4e30a80ee0cf3b1bf35dedbbe&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118219/sas-neizvestnye-geroi_sas-rogue-heroes-s02-2025-web-dl-1080p-tvshows">САС: Неизвестные герои / SAS Rogue Heroes [S02] (2025) WEB-DL 1080p | TVShows </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">17.55&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="tum"><td>08&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118108"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:304f3bd59de412fec1ffd9d2b163854b97ec9d0b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118108/dekster-voskreshenie_dexter-resurrection-02x01-04-iz-10-2026-webrip-1080p-jetvis">Декстер: Воскрешение / Dexter: Resurrection [02x01-04 из 10] (2026) WEBRip 1080p | Jetvis </a></td> 
+<td align="right">13.53&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>08&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110176"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9dea7298157eb6f1e5979f2a3ab02b83604f5afa&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110176/kvest-vizhna_kvest-vizhena_visionquest-s01-2026-web-dl-1080p-p-d">Квест Вижна / Квест Вижена / VisionQuest [S01] (2026) WEB-DL 1080p | P, D </a></td> <td align="right">11<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">24.02&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;19</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>08&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118106"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d951e11ae2969b90c7b4f5b49b0bf6604ac720fb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118106/osadok_pylepad_dustfall-s01-2026-webrip-1080p-newstudio-rudub">Осадок / Пылепад / Dustfall [S01] (2026) WEBRip 1080p | NewStudio, RuDub </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;72</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;11</span></td></tr><tr class="gai"><td>08&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1110817"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2b9984a1e7470b3ad700b8891b856350774bb97c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110817/jelloustoun-marshaly_marshals-02x01-09-iz-12-2026-webrip-1080p-ot-kerob-l2">Йеллоустоун: Маршалы / Marshals [02x01-09 из 12] (2026) WEBRip 1080p от Kerob | L2 </a></td> 
+<td align="right">13.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="tum"><td>08&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110819"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:78fb9d7426971a99632f957ccea022bd0d29ab0a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110819/jelloustoun-marshaly_marshals-02x01-09-iz-12-2026-webrip-ot-kerob-l2">Йеллоустоун: Маршалы / Marshals [02x01-09 из 12] (2026) WEBRip от Kerob | L2 </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.10&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>07&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1110704"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ad1c5c34a32d490f65edcb24ba98cab5f88b1e57&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110704/sledopyt_tracker-04x01-09-iz-10-2026-webrip-ot-kerob-l2">Следопыт / Tracker [04x01-09 из 10] (2026) WEBRip от Kerob | L2 </a></td> 
+<td align="right">4.46&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>07&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1110703"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8b5383a91dd6f8a0fc9d35543f668570e509a8b5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110703/sledopyt_tracker-04x01-09-iz-10-2026-webrip-1080p-ot-kerob-l2">Следопыт / Tracker [04x01-09 из 10] (2026) WEBRip 1080p от Kerob | L2 </a></td> 
+<td align="right">13.52&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="gai"><td>07&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114221"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e26909b2f95b7070a5803cdbe5e241182b727d96&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114221/vlastelin-kolec-kolca-vlasti_the-lord-of-the-rings-the-rings-of-power-s03-2026-web-dl-1080p-hdrezka-studio-red-head-sound-tvshows-lostfilm">Властелин колец: Кольца власти / The Lord of the Rings: The Rings of Power [S03] (2026) WEB-DL 1080p | HDrezka Studio, Red Head Sound, TVShows, LostFilm </a></td> <td align="right">25<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">32.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;47</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;34</span></td></tr><tr class="tum"><td>06&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117834"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:369400522a26c7368c3c1ce15524ee5f851ed211&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117834/plohaja-obezjana_bad-monkey-02x01-ih-10-2026-web-dl-1080p-p-red-head-sound">Плохая обезьяна / Bad Monkey [02x01 их 10] (2026) WEB-DL 1080p | P | Red Head Sound </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.97&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;26</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>06&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/887753"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e47818be8707bdfd57228def7c4651622546c14d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/887753/vlastelin-kolec-kolca-vlasti_the-lord-of-the-rings-the-rings-of-power-s01-03-2022-2026-web-dlrip-avc-kpk-d-p">Властелин колец: Кольца власти / The Lord of the Rings: The Rings of Power [S01-03] (2022-2026) WEB-DLRip-AVC | КПК | D, P </a></td> <td align="right">12<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.98&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;30</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;14</span></td></tr><tr class="tum"><td>05&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117769"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a0a21bab0a1404c0281dba30da6d9bfd35bbc26b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117769/ultramen-dzhid_ultraman-geed-s01-2017-bdrip-hevc-1080p-l1">Ультрамен Джид / Ultraman Geed [S01] (2017) BDRip-HEVC 1080p | L1 </a></td> 
+<td align="right">11.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>05&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117771"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:76303a96939dc5cc48eca8de94a4624adc57e8cd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117771/baba-jaga_yaga-s01-2026-web-dlrip-avc-ot-generalfilm-kpk-d-hdrezka-studio">Баба-яга / Yaga [S01] (2026) WEB-DLRip-AVC от Generalfilm | КПК  | D | HDRezka Studio </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.06&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>05&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117382"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0684975545cd827268bbc64d93f9cac951544184&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117382/zhut_freakish-s02-2017-webrip-1080p-hdrezka-studio">Жуть / Freakish [S02] (2017) WEBRip 1080p | HDrezka Studio </a></td> 
+<td align="right">9.17&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>05&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116813"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:94b524a90fcfcab29a78c9324fd4f5d04eba7810&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116813/dorogusha_sweetpea-s02-2026-web-dl-1080p-p-red-head-sound">Дорогуша / Sweetpea [S02] (2026) WEB-DL 1080p | P | Red Head Sound </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">16.79&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;22</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>05&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117610"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c58f9f74fe60d90b33fd697e9c8d8ba652e06446&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117610/fbr_fbi-09x01-08-iz-22-2026-web-dl-720p-le-production">ФБР / FBI [09x01-08 из 22] (2026) WEB-DL 720p | LE-Production </a></td> 
+<td align="right">7.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>05&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1090639"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7856ed90d2c8b6c232b00b91e02a66b4c91eab36&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1090639/shugar_sugar-s02-2026-web-dl-1080p-p-l-p2">Шугар / Sugar [S02] (2026) WEB-DL 1080p | P, L, P2 </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">27.83&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>04&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117505"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a1e90d303acdde0403d5d9b43dd8c93f6701b8d9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117505/gordost-i-predubezhdenie_pride-and-prejudice-s01-2026-web-dlrip-avc-ot-domino-selezen-d-videofilm-int.">Гордость и предубеждение / Pride and Prejudice [S01] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | D | Videofilm Int. </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;34</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="gai"><td>04&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1106619"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:50296ada706c6dacbc2fd2c26028cf13bd646ce1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1106619/medlennye-loshadi_hromye-loshadi_slow-horses-s06-2026-web-dl-1080p-p-a">Медленные лошади / Хромые лошади / Slow Horses [S06] (2026) WEB-DL 1080p | P, A </a></td> <td align="right">10<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">26.21&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;13</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>04&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117487"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4520e09f29cac778812b9c83a85aa201bbe12b9e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117487/linija-ognja_line-of-fire-01x01-09-iz-18-2026-web-dl-1080p-rudub">Линия огня / Line of Fire [01x01-09 из 18] (2026) WEB-DL 1080p | RuDub </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">24.44&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;13</span></td></tr><tr class="gai"><td>04&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1109147"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:99276375adff29b362f35f7977ac1be7edec9719&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1109147/dok_doc-03x01-09-iz-22-2026-web-dl-1080p-l-le-production">Док / Doc [03x01-09 из 22] (2026) WEB-DL 1080p | L | LE-Production </a></td> 
+<td align="right">25.17&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="tum"><td>04&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117026"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6e9207cc0174063c30a69cd7e8aaa3a2973e471f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117026/raskopki_dig-s01-2026-web-dl-1080p-p-red-head-sound">Раскопки / Dig [S01] (2026) WEB-DL 1080p | P | Red Head Sound </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">23.73&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="gai"><td>03&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1106940"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7915f08e25d11cf4c08333a6b29be07dfee3a419&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1106940/gangsterlend_mobland-s02-2026-web-dl-1080p-p-d-p2">Гангстерленд / MobLand [S02] (2026) WEB-DL 1080p | P, D, P2 </a></td> <td align="right">17<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">42.04&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;53</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;39</span></td></tr><tr class="tum"><td>03&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117380"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7642aead13a6536f6e04cbff9682876c4767c274&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117380/chjornyj-sneg_black-snow-s02-2025-web-dl-1080p-tvshows">Чёрный снег / Black Snow [S02] (2025) WEB-DL 1080p | TVShows </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;20</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>03&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117375"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e0e32aa2689cb64bda272e1de2bb4f97c5ea6924&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117375/chjornyj-sneg_black-snow-s01-2022-web-dl-1080p-jaskier-tvshows-rudub">Чёрный снег / Black Snow [S01] (2022) WEB-DL 1080p | Jaskier, TVShows, RuDub </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.45&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;8</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="tum"><td>02&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117266"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:51a48394e7e064671aa58e433832d39cc5f974ec&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117266/jetot-gorod-prinadlezhit-nam_this-city-is-ours-s02-2026-web-dl-1080p-p-newstudio">Этот город принадлежит нам / This City Is Ours [S02] (2026) WEB-DL 1080p | P | NewStudio </a></td> 
+<td align="right">23.08&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>02&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117142"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:51b2370759b0b1da1ffd6fc2f144a048bbc5d90c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117142/triniti_trinity-s01-2026-web-dl-720p-ot-new-team-d-videofilm-int.">Тринити / Trinity [S01] (2026) WEB-DL 720p от New-Team | D | Videofilm Int. </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.70&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;32</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>01&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117101"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7fb07a557194facaecd1c8c6b9a02a00efb20abc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117101/naveki-vashi_eternally-yours-01x01-07-iz-20-2026-web-dlrip-1080p-dablin">Навеки ваши / Eternally Yours [01x01-07 из 20] (2026) WEB-DLRip 1080p | Даблин </a></td> 
+<td align="right">10.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;10</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>01&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1115249"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c5c1cd51c1412a164f2dae7030e60d1923254dc1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1115249/horoshaja-doch_the-good-daughter-s01-2026-web-dl-1080p-p">Хорошая дочь / The Good Daughter [S01] (2026) WEB-DL 1080p | P </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">25.25&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;18</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="tum"><td>01&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117126"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0a207c4d0ac42baf4466216fc6d0326972c51ee3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117126/ubijca-po-imeni-nero_néro-the-assassin_nero-s01-2025-web-dlrip-avc-kpk-hdrezka-studio">Убийца по имени Неро / Néro the Assassin / Nero [S01] (2025) WEB-DLRip-AVC | КПК  | HDrezka Studio </a></td> 
+<td align="right">1.90&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;7</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>01&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117086"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6c850fa8ff37daa2f09a1cc63f2ce39a9134c1e6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117086/triniti_trinity-s01-2026-web-dlrip-avc-ot-domino-selezen-d-videofilm-int.">Тринити / Trinity [S01] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | D | Videofilm Int. </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;48</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>01&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1115044"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:28f44fe494c989aa2e7417ae09a8555114211917&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1115044/vlastelin-kolec-kolca-vlasti_the-lord-of-the-rings-the-rings-of-power-s03-2026-web-dl-1080p-d-rhs">Властелин колец: Кольца власти / The Lord of the Rings: The Rings of Power [S03] (2026) WEB-DL 1080p | D | RHS </a></td> <td align="right">10<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">30.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;123</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;51</span></td></tr><tr class="gai"><td>01&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1115328"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e44bc7881129d6fb26471b7a1d74d98031cfc730&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1115328/horoshaja-doch_the-good-daughter-s01-2026-web-dlrip-avc-ot-domino-selezen-digi-media">Хорошая дочь / The Good Daughter [S01] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень | Digi Media </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.57&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;20</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="tum"><td>01&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117061"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8b6961c3c9864459f51d20b1c65a387c03d0516f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117061/triniti_trinity-s01-2026-web-dl-1080p-ot-eniahd-d">Тринити / Trinity [S01] (2026) WEB-DL 1080p от EniaHD | D </a></td> <td align="right">8<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;134</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;26</span></td></tr></table></div><p align="center"><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/4/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/4/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/330/4/0/0"><b>33001&nbsp;-&nbsp;33100</b></a> | <a href="/browse/331/4/0/0"><b>33101&nbsp;-&nbsp;33200</b></a> | <a href="/browse/332/4/0/0"><b>33201&nbsp;-&nbsp;33273</b></a><br /><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/4/0/0"><b>След.&nbsp;&gt;&gt;</b></a></p>
+
+<center><a href="#up"><img src="//cdnbunny.org/t/top.gif" alt="up" /></a></center>
+
+<!-- bottom banner -->
+
+<div id="down">
+Файлы для обмена предоставлены пользователями сайта. Администрация не несёт ответственности за их содержание.
+На сервере хранятся только торрент-файлы. Это значит, что мы не храним никаких нелегальных материалов. <a href="/advertise.php">Реклама</a>. 
+</div>
+
+
+</div>
+
+<div id="sidebar">
+
+<div class="sideblock">
+	<a id="fforum" href="/torrent/145012"><img src="//cdnbunny.org/i/forum.gif" alt="forum" /></a>
+</div>
+
+<div class="sideblock">
+<center>
+<table border="0" background="//cdnbunny.org/i/poisk_bg.gif" cellspacing="0" cellpadding="0" width="100%" height="56px">
+<script type="text/javascript">function search_sidebar() { window.location.href = '/search/'+$('#in').val(); return false; }</script>
+<form action="/b.php" method="get" onsubmit="return search_sidebar();">
+ <tr>
+  <td scope="col" rowspan=2><img src="//cdnbunny.org/i/lupa.gif" border="0" alt="img" /></td>
+  <td valign="middle"><input type="text" name="search" size="18" id="in"></td>
+ </tr>
+ <tr>
+  <td><input name="submit" type="submit" id="sub" value="искать по названию"></td>
+ </tr>
+</form>
+</table>
+</center>
+</div>
+
+
+
+<div class="sideblock2">
+<center>
+
+</center>
+</div>
+
+<div class="sideblock2">
+<!--LiveInternet counter--><script type="text/javascript"><!--
+document.write("<a href='http://www.liveinternet.ru/click' "+
+"target=_blank><img src='http://counter.yadro.ru/hit?t39.6;r"+
+escape(document.referrer)+((typeof(screen)=="undefined")?"":
+";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
+screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
+";"+Math.random()+
+"' alt='' title='LiveInternet' "+
+"border=0 width=31 height=31><\/a>")//--></script><!--/LiveInternet-->
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<script type='text/javascript' data-cfasync='false'>
+	let ec592524fc_cnt = 0;
+	let ec592524fc_interval = setInterval(function(){
+		if (typeof ec592524fc_country !== 'undefined') {
+			clearInterval(ec592524fc_interval);
+			(function(){
+				var ud;
+				try { ud = localStorage.getItem('ec592524fc_uid'); } catch (e) { }
+				var script = document.createElement('script');
+				script.type = 'text/javascript';
+				script.charset = 'utf-8';
+				script.async = 'true';
+				script.src = 'https://' + ec592524fc_domain + '/' + ec592524fc_path + '/' + ec592524fc_file + '.js?24105&v=3&u=' + ud + '&a=' + Math.random();
+				document.body.appendChild(script);
+			})();
+		} else {
+			ec592524fc_cnt += 1;
+			if (ec592524fc_cnt >= 60) {
+				clearInterval(ec592524fc_interval);
+			}
+		}
+	}, 500);
+</script>
+
+
+
+
+
+<script type="text/javascript" src="https://vak345.com/s.js?v=ea59f7a89d04d570fbb4ef98a8a1693c" async></script>
+
+</body>
+</html>

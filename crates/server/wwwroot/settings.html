@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Настройки Ulov" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <title>Настройки | Ulov</title>
+  <link rel="icon" type="image/svg+xml" href="./img/logo.svg" />
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico" />
+  <link rel="apple-touch-icon" href="./img/icon-192.png" />
+
+  <script>
+    // Runs before first paint, so the page never flashes the wrong theme. It has
+    // to be inline for that reason — assets/app.js owns everything else about
+    // the theme. Keep these three copies identical.
+    (function () {
+      try {
+        var storedTheme = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', storedTheme === 'dark' || (storedTheme === null && prefersDark));
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.classList.add('dark');
+        }
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./assets/app.css" />
+  <script defer src="./assets/app.js"></script>
+
+
+  <style>
+
+    
+
+    
+
+    
+
+    
+
+    details.section { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 1rem; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); transition: border-color 150ms; }
+    .dark details.section { background: #111827; border-color: #1f2937; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
+    details.section summary { list-style: none; cursor: pointer; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; font-weight: 600; color: #111827; user-select: none; }
+    .dark details.section summary { color: #f3f4f6; }
+    details.section summary::-webkit-details-marker { display: none; }
+    details.section summary .chevron { transition: transform 200ms; flex-shrink: 0; }
+    details.section[open] summary .chevron { transform: rotate(90deg); }
+    details.section .body { padding: 0 1.25rem 1.25rem; }
+
+    .tracker-card { border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1rem; }
+    .dark .tracker-card { border-color: #1f2937; background: rgba(17, 24, 39, 0.5); }
+
+    .grid-fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 1rem 1.25rem; }
+    .field-label { font-size: 0.875rem; text-transform: none; letter-spacing: normal; color: var(--text-body); }
+    .checkbox-row input { flex-shrink: 0; }
+    .hint { font-size: 0.75rem; line-height: 1.5; color: var(--text-muted); margin-top: 0.25rem; }
+    .hint + .hint { margin-top: 0.5rem; }
+    .key { font-size: 0.6875rem; color: var(--text-muted); opacity: 0.8; font-weight: 400; white-space: nowrap; }
+
+    #saveBar {
+      position: sticky;
+      bottom: 0;
+      background: linear-gradient(to top, var(--bg) 80%, transparent);
+      padding: 1rem 0 0.5rem;
+      z-index: 20;
+    }
+    /* На телефоне внизу меню. */
+    @media (max-width: 900px) { #saveBar { bottom: calc(64px + env(safe-area-inset-bottom, 0px)); } }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 0.625rem 1rem;
+      border-radius: 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      z-index: 50;
+      opacity: 0;
+      transition: opacity 200ms, transform 200ms;
+      pointer-events: none;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(-8px); }
+    .toast.success { background: #10b981; color: white; }
+    .toast.error { background: #ef4444; color: white; }
+  </style>
+</head>
+
+<body class="min-h-screen text-gray-900 dark:text-gray-100 font-sans">
+  <!-- Filled in by assets/app.js — one navigation for all three pages. -->
+  <header id="appHeader" data-page="settings"></header>
+  <div id="app" class="max-w-6xl mx-auto px-3 sm:px-4 md:px-6 py-4 sm:py-6">
+    <main>
+      <header class="mb-4 sm:mb-6 animate-slide-up">
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+            <div class="min-w-0">
+              <h1
+                class="text-xl sm:text-2xl font-bold bg-gradient-to-r from-red-400 to-amber-400 bg-clip-text text-transparent truncate">
+                Настройки
+              </h1>
+              <p class="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mt-0.5 hidden sm:block">
+                Параметры <code class="font-mono">init.yaml</code> и трекеров
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div id="loadingState" class="flex items-center justify-center py-16">
+        <div class="w-8 h-8 border-2 border-blue-500 border-t-transparent rounded-full spinner"></div>
+      </div>
+
+      <form id="settingsForm" class="hidden space-y-4 animate-slide-up">
+        <!-- Server -->
+        <details class="section" open>
+          <summary>
+            <span>Сервер</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <label class="field-label" for="f_listenip">На каком адресе слушать <code class="key">listenip</code></label>
+              <input class="field-input" id="f_listenip" data-path="listenip"/>
+              <p class="hint"><code>127.0.0.1</code> — только эта машина, <code>any</code> — все адреса. Действует после перезапуска.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_listenport">Порт <code class="key">listenport</code></label>
+              <input type="number" class="field-input" id="f_listenport" data-path="listenport" min="1" max="65535"/>
+              <p class="hint">Обычно 9117. Действует после перезапуска.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_apikey">Ключ для поиска <code class="key">apikey</code></label>
+              <input class="field-input" id="f_apikey" data-path="apikey"/>
+              <p class="hint">Если задан, без него не ответят ни поиск, ни Radarr с Sonarr. Пусто — ключ не нужен.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_devkey">Ключ для управления <code class="key">devkey</code></label>
+              <input class="field-input" id="f_devkey" data-path="devkey"/>
+              <p class="hint">Нужен для этой страницы, расписания и запуска парсеров. Пусто — достаточно локальной сети.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Scheduler -->
+        <details class="section">
+          <summary>
+            <span>Расписание</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_scheduler" data-path="scheduler"/><label for="f_scheduler">Запускать парсеры по расписанию самому <code class="key">scheduler</code></label></div>
+              <p class="hint">Действует в течение минуты, без перезапуска. Если задания уже стоят в системном cron, сначала уберите их оттуда, иначе каждое выполнится дважды.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_schedulerfile">Файл расписания <code class="key">schedulerfile</code></label>
+              <input class="field-input" id="f_schedulerfile" data-path="schedulerfile" placeholder="crontab"/>
+              <p class="hint">Правила правятся на странице <a class="underline" href="/schedule">Расписание</a>.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Database / merge -->
+        <details class="section">
+          <summary>
+            <span>Поиск и база</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_mergeduplicates" data-path="mergeduplicates"/><label for="f_mergeduplicates">Объединять одинаковые раздачи <code class="key">mergeduplicates</code></label></div>
+              <p class="hint">Раздача с нескольких трекеров показывается один раз, со всеми трекерами сразу.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_mergenumduplicates" data-path="mergenumduplicates"/><label for="f_mergenumduplicates">Объединять и для приложения NUM <code class="key">mergenumduplicates</code></label></div>
+              <p class="hint">То же для запросов приложения NUM.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_maxreadfile">Сколько файлов базы читать за один поиск <code class="key">maxreadfile</code></label>
+              <input type="number" class="field-input" id="f_maxreadfile" data-path="maxreadfile" min="1"/>
+              <p class="hint">Больше — полнее выдача по коротким запросам, но дольше ответ. Обычно 200.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_fdbPathLevels">Вложенность папок базы <code class="key">fdbPathLevels</code></label>
+              <input type="number" class="field-input" id="f_fdbPathLevels" data-path="fdbPathLevels" min="0" max="2"/>
+              <p class="hint">2 — обычная. Не меняйте у работающей базы: старые файлы не найдутся.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Evercache -->
+        <details class="section">
+          <summary>
+            <span>Кэш базы в памяти</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_evercache_enable" data-path="evercache.enable"/><label for="f_evercache_enable">Держать недавно прочитанное в памяти <code class="key">enable</code></label></div>
+              <p class="hint">Поиск реже обращается к диску.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_evercache_validHour">Сколько часов хранить <code class="key">validHour</code></label>
+              <input type="number" class="field-input" id="f_evercache_validHour" data-path="evercache.validHour" min="0"/>
+              <p class="hint">Обычно 1. При 0 кэш не работает, а поиск читает все подходящие файлы.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_evercache_maxOpenWriteTask">Сколько файлов держать <code class="key">maxOpenWriteTask</code></label>
+              <input type="number" class="field-input" id="f_evercache_maxOpenWriteTask" data-path="evercache.maxOpenWriteTask" min="1"/>
+              <p class="hint">На машине с 1 ГБ памяти хватит 200–300. Сверх того есть общий предел: около 60 МБ.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_evercache_dropCacheTake">Сколько убирать, когда место кончилось <code class="key">dropCacheTake</code></label>
+              <input type="number" class="field-input" id="f_evercache_dropCacheTake" data-path="evercache.dropCacheTake" min="1"/>
+              <p class="hint">Первыми уходят самые старые.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Logging -->
+        <details class="section">
+          <summary>
+            <span>Журналы</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_logParsers" data-path="logParsers"/><label for="f_logParsers">Журналы парсеров <code class="key">logParsers</code></label></div>
+              <p class="hint">Включает журналы, отмеченные у трекеров: <code>Data/log/&lt;трекер&gt;.log</code>.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_logFdb" data-path="logFdb"/><label for="f_logFdb">Журнал изменений базы <code class="key">logFdb</code></label></div>
+              <p class="hint">Каждая новая и изменённая раздача — в <code>Data/log/fdb.&lt;дата&gt;.log</code>. Действует после перезапуска.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_logFdbRetentionDays">Хранить журнал базы, дней <code class="key">logFdbRetentionDays</code></label>
+              <input type="number" class="field-input" id="f_logFdbRetentionDays" data-path="logFdbRetentionDays" min="0"/>
+              <p class="hint">0 — без срока.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_logFdbMaxSizeMb">Предел журналов базы, МБ <code class="key">logFdbMaxSizeMb</code></label>
+              <input type="number" class="field-input" id="f_logFdbMaxSizeMb" data-path="logFdbMaxSizeMb" min="0"/>
+              <p class="hint">0 — без предела.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_logFdbMaxFiles">Сколько файлов журнала базы хранить <code class="key">logFdbMaxFiles</code></label>
+              <input type="number" class="field-input" id="f_logFdbMaxFiles" data-path="logFdbMaxFiles" min="0"/>
+              <p class="hint">0 — сколько угодно.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Public API -->
+        <details class="section">
+          <summary>
+            <span>Статистика и отдача базы</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_openstats" data-path="openstats"/><label for="f_openstats">Показывать статистику <code class="key">openstats</code></label></div>
+              <p class="hint">Данные страницы <a class="underline" href="/stats">Статистика</a>.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_timeStatsUpdate">Пересчитывать статистику раз в N минут <code class="key">timeStatsUpdate</code></label>
+              <input type="number" class="field-input" id="f_timeStatsUpdate" data-path="timeStatsUpdate" min="-1"/>
+              <p class="hint">0 — раз в час, −1 — никогда.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_opensync" data-path="opensync"/><label for="f_opensync">Отдавать базу другим серверам <code class="key">opensync</code></label></div>
+              <p class="hint">Другой такой же сервер сможет забирать отсюда раздачи.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_opensync_v1" data-path="opensync_v1"/><label for="f_opensync_v1">Отдавать и по старому протоколу <code class="key">opensync_v1</code></label></div>
+              <p class="hint">Нужно только очень старым серверам.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Sync -->
+        <details class="section">
+          <summary>
+            <span>Получение базы с другого сервера</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <p class="hint">Ulov может забирать раздачи у другого такого же сервера и сам трекеры не обходить.</p>
+            <div class="grid-fields">
+            <div>
+              <label class="field-label" for="f_syncapi">Адрес сервера <code class="key">syncapi</code></label>
+              <input class="field-input" id="f_syncapi" data-path="syncapi" placeholder="http://192.168.1.10:9117"/>
+              <p class="hint">Пусто — не забирать. Действует после перезапуска.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_timeSync">Забирать раз в N минут <code class="key">timeSync</code></label>
+              <input type="number" class="field-input" id="f_timeSync" data-path="timeSync" min="20"/>
+              <p class="hint">Не меньше 20.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_syncsport" data-path="syncsport"/><label for="f_syncsport">Забирать спорт <code class="key">syncsport</code></label></div>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_syncspidr" data-path="syncspidr"/><label for="f_syncspidr">Обновлять сиды и личи <code class="key">syncspidr</code></label></div>
+              <p class="hint">Отдельный лёгкий обход всей базы сервера. Действует после перезапуска.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_timeSyncSpidr">Обновлять сиды раз в N минут <code class="key">timeSyncSpidr</code></label>
+              <input type="number" class="field-input" id="f_timeSyncSpidr" data-path="timeSyncSpidr" min="20"/>
+              <p class="hint">Не меньше 20.</p>
+            </div>
+            </div>
+            <div>
+              <label class="field-label" for="f_synctrackers">Только эти трекеры <code class="key">synctrackers</code></label>
+              <textarea class="field-textarea" id="f_synctrackers" data-path="synctrackers" data-type="lines" rows="3"></textarea>
+              <p class="hint">По одному на строку. Пусто — все. Список действует и на поиск: раздачи остальных трекеров не показываются.</p>
+            </div>
+          </div>
+        </details>
+
+        <!-- Torznab -->
+        <details class="section">
+          <summary>
+            <span>Radarr, Sonarr, Prowlarr (Torznab)</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_torznab_enable" data-path="torznab.enable"/><label for="f_torznab_enable">Отвечать на запросы Torznab <code class="key">enable</code></label></div>
+              <p class="hint">Адрес для программ — <code>/torznab/api</code>.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_torznab_enrichTitles" data-path="torznab.enrichTitles"/><label for="f_torznab_enrichTitles">Дополнять названия <code class="key">enrichTitles</code></label></div>
+              <p class="hint">Дописывает озвучки, а сериалам ставит сезон и серии в виде, который понимает Sonarr.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Tracks -->
+        <details class="section">
+          <summary>
+            <span>Анализ дорожек</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <p class="hint">Озвучки и языки раздачи берутся из самого видео. Программа скачивает в память начало и конец самого большого файла раздачи (не больше 128 МБ, на диск ничего не пишется) и отдаёт их <code>ffprobe</code>. Если он не установлен, на Linux скачается сам. Спорт и передачи пропускаются.</p>
+            <div class="grid-fields">
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_tracks" data-path="tracks"/><label for="f_tracks">Анализировать дорожки <code class="key">tracks</code></label></div>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_trackslog" data-path="trackslog"/><label for="f_trackslog">Подробный журнал анализа <code class="key">trackslog</code></label></div>
+              <p class="hint"><code>Data/log/tracks.log</code></p>
+            </div>
+            <div>
+              <label class="field-label" for="f_tracksmod">Какие раздачи <code class="key">tracksmod</code></label>
+              <select class="field-select" id="f_tracksmod" data-path="tracksmod" data-type="number"><option value="0">все</option><option value="1">без старых, которые не обновляются</option></select>
+            </div>
+            <div>
+              <label class="field-label" for="f_tracksatempt">Сколько раз пробовать раздачу <code class="key">tracksatempt</code></label>
+              <input type="number" class="field-input" id="f_tracksatempt" data-path="tracksatempt" min="1"/>
+              <p class="hint">Потом она пропускается.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_tracksinterval_task1">Раздачи за сутки — раз в N минут <code class="key">task1</code></label>
+              <input type="number" class="field-input" id="f_tracksinterval_task1" data-path="tracksinterval.task1" min="1"/>
+              <p class="hint">Обычно 60.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_tracksinterval_task0">Остальные раздачи — раз в N минут <code class="key">task0</code></label>
+              <input type="number" class="field-input" id="f_tracksinterval_task0" data-path="tracksinterval.task0" min="1"/>
+              <p class="hint">Обычно 180.</p>
+            </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Cloudflare -->
+        <details class="section">
+          <summary>
+            <span>Обход Cloudflare</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <p class="hint">Проверку Cloudflare проходит браузер. Им управляет отдельная программа <code>flaresolverr-rust</code> или <code>flaresolverr-go</code>: положите её рядом с Ulov или в <code>PATH</code>. Без неё трекеры за Cloudflare не работают, остальным она не нужна.</p>
+            <p class="hint">Сайты за Cloudflare определяются сами (<a href="/admin/cf-domains" class="underline">список</a>), отмечать их у трекеров не обязательно.</p>
+            <div class="grid-fields">
+            <div>
+              <label class="field-label" for="f_flaresolverr_go_browser_backend">Браузер <code class="key">browser_backend</code></label>
+              <select class="field-select" id="f_flaresolverr_go_browser_backend" data-path="flaresolverr_go.browser_backend">
+                <option value="cloakbrowser">CloakBrowser (рекомендуется)</option>
+                <option value="chromedriver">Chrome или Chromium</option>
+                <option value="geckodriver">Camoufox или Firefox</option>
+                <option value="">определить по пути к браузеру</option>
+              </select>
+              <p class="hint">CloakBrowser скачивается сам, около 217 МБ. Проверку rutracker проходит только он.</p>
+            </div>
+            <div>
+              <div class="checkbox-row"><input type="checkbox" id="f_flaresolverr_go_headless" data-path="flaresolverr_go.headless"/><label for="f_flaresolverr_go_headless">Без окна <code class="key">headless</code></label></div>
+              <p class="hint">Для CloakBrowser выключите: без окна проверка не проходит. Если экрана у машины нет, окно откроется в Xvfb.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_flaresolverr_go_max_concurrent_solves">Сколько проверок сразу <code class="key">max_concurrent_solves</code></label>
+              <input type="number" class="field-input" id="f_flaresolverr_go_max_concurrent_solves" data-path="flaresolverr_go.max_concurrent_solves" min="0"/>
+              <p class="hint">0 — две, 1 — по одной, для слабых машин.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_flaresolverr_go_browser_path">Путь к браузеру <code class="key">browser_path</code></label>
+              <input class="field-input" id="f_flaresolverr_go_browser_path" data-path="flaresolverr_go.browser_path" placeholder="/usr/bin/google-chrome"/>
+              <p class="hint">Пусто — найти или скачать самому. Для CloakBrowser не используется.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_flaresolverr_go_driver_path">Путь к драйверу браузера <code class="key">driver_path</code></label>
+              <input class="field-input" id="f_flaresolverr_go_driver_path" data-path="flaresolverr_go.driver_path" placeholder="/usr/local/bin/chromedriver"/>
+              <p class="hint">chromedriver или geckodriver. Пусто — скачать самому. Для CloakBrowser не используется.</p>
+            </div>
+            <div>
+              <label class="field-label" for="f_flaresolverr_go_chrome_version">Версия Chrome <code class="key">chrome_version</code></label>
+              <input class="field-input" id="f_flaresolverr_go_chrome_version" data-path="flaresolverr_go.chrome_version"/>
+              <p class="hint">Скачать именно эту версию, например 146. Пусто — системный Chrome.</p>
+            </div>
+            </div>
+            <p class="hint">Изменения в этом разделе действуют после перезапуска.</p>
+          </div>
+        </details>
+
+        <!-- Trackers -->
+        <details class="section">
+          <summary>
+            <span>Трекеры</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-4">
+            <div>
+              <label class="field-label" for="f_disable_trackers">Отключённые трекеры <code class="key">disable_trackers</code></label>
+              <textarea class="field-textarea" id="f_disable_trackers" data-path="disable_trackers" data-type="lines" rows="3"></textarea>
+              <p class="hint">По одному на строку. Их раздачи не показываются в поиске и не отдаются другим серверам.</p>
+            </div>
+            <div id="trackerContainer" class="space-y-3"></div>
+          </div>
+        </details>
+
+        <!-- Global Proxy -->
+        <details class="section">
+          <summary>
+            <span>Прокси</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body space-y-3">
+            <p class="hint">Прокси с адресами сайтов работает для этих сайтов всегда. Прокси без них — для трекеров, у которых включено «Через прокси».</p>
+            <div id="proxyContainer" class="space-y-3"></div>
+            <button type="button" id="addProxyBtn"
+              class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/50 text-blue-700 dark:text-blue-300 text-sm font-medium transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+              Добавить прокси
+            </button>
+          </div>
+        </details>
+
+        <!-- Settings backup -->
+        <details class="section">
+          <summary>
+            <span>Резервная копия настроек</span>
+            <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </summary>
+          <div class="body">
+            <p class="text-xs text-gray-500 dark:text-gray-400 mb-3 leading-relaxed">
+              В архив входят <code>init.yaml</code>, расписание, список сайтов за Cloudflare и места, на которых
+              остановились обходы. Это килобайты. Сама база в архив не входит: её ежедневные копии лежат в
+              <code>Data/backup</code>.
+            </p>
+            <div class="checkbox-row">
+              <input type="checkbox" id="cb_backupCreds"/>
+              <label for="cb_backupCreds">Положить в архив пароли, ключи и сессии трекеров</label>
+            </div>
+            <p id="backupCredsWarn" class="text-xs text-amber-600 dark:text-amber-500 mt-2 mb-3 leading-relaxed hidden">
+              С таким архивом можно войти на трекеры от вашего имени. Храните его там же, где пароли.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 mt-3">
+              <button type="button" id="backupDownloadBtn"
+                class="inline-flex items-center gap-1.5 px-4 h-10 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm font-medium transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                Скачать архив
+              </button>
+              <input type="file" id="backupFile" accept=".gz,.tgz,application/gzip" class="field-input max-w-xs"/>
+              <button type="button" id="backupRestoreBtn"
+                class="inline-flex items-center gap-1.5 px-4 h-10 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                Восстановить
+              </button>
+            </div>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-3 leading-relaxed">
+              При восстановлении заменяемые файлы сохраняются рядом как <code>&lt;имя&gt;.before-restore</code>.
+              Архив без паролей не затирает действующие — они остаются на месте.
+            </p>
+            <pre id="backupReport" class="hidden mt-3 text-xs bg-gray-100 dark:bg-gray-800 rounded-lg p-3 overflow-x-auto"></pre>
+          </div>
+        </details>
+
+        <div id="saveBar" class="flex flex-wrap items-center gap-3 justify-end">
+          <span id="saveStatus" class="text-sm text-gray-500 dark:text-gray-400 flex-1 min-w-0"></span>
+          <button type="button" id="reloadBtn"
+            class="inline-flex items-center gap-1.5 px-4 h-10 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm font-medium transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            Перечитать
+          </button>
+          <button type="submit" id="saveBtn"
+            class="inline-flex items-center gap-1.5 px-5 h-10 rounded-lg bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-sm font-semibold shadow shadow-blue-900/20 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
+            <svg id="saveIcon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V3"/></svg>
+            Сохранить
+          </button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      // Поля, которые парсер трекера не читает, на его карточке не показываются
+      // (в файле они сохраняются как есть). Списки сверяет с кодом парсеров
+      // тест settings_page_shows_what_parsers_read.
+      const WITH_LOGIN = ['TorrentBy', 'Kinozal', 'NNMClub', 'Toloka', 'Mazepa', 'Rutracker', 'Selezen', 'Animelayer', 'Anifilm', 'Korsars'];
+      const WITH_ALIAS = ['Megapeer', 'TorrentBy', 'Kinozal', 'NNMClub', 'Rutracker', 'Animelayer', 'Korsars'];
+      const WITH_USERAGENT = ['Kinozal', 'Toloka', 'Rutracker'];
+      const WITHOUT_DELAY = ['Megapeer', 'Bitru'];
+      const WITHOUT_FETCHMODE = ['Bitru'];
+
+      // Секции трекеров — все объекты конфига, у которых есть host.
+      function trackerNames(cfg) {
+        return Object.keys(cfg).filter(k => cfg[k] && typeof cfg[k] === 'object' && 'host' in cfg[k]);
+      }
+
+      const loadingEl = document.getElementById('loadingState');
+      const formEl = document.getElementById('settingsForm');
+      const trackerEl = document.getElementById('trackerContainer');
+      const proxyEl = document.getElementById('proxyContainer');
+      const saveBtn = document.getElementById('saveBtn');
+      const reloadBtn = document.getElementById('reloadBtn');
+      const saveStatus = document.getElementById('saveStatus');
+      const addProxyBtn = document.getElementById('addProxyBtn');
+      const toastEl = document.getElementById('toast');
+
+      function getByPath(obj, path) {
+        return path.split('.').reduce((a, k) => (a == null ? a : a[k]), obj);
+      }
+      function setByPath(obj, path, value) {
+        const parts = path.split('.');
+        let cur = obj;
+        for (let i = 0; i < parts.length - 1; i++) {
+          if (cur[parts[i]] == null || typeof cur[parts[i]] !== 'object') cur[parts[i]] = {};
+          cur = cur[parts[i]];
+        }
+        cur[parts[parts.length - 1]] = value;
+      }
+      function showToast(msg, kind) {
+        toastEl.textContent = msg;
+        toastEl.className = 'toast show ' + (kind || 'success');
+        setTimeout(() => { toastEl.className = 'toast'; }, 2500);
+      }
+      function escapeHtml(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function trackerCard(name, t) {
+        t = t || {};
+        const login = t.login || {};
+        return `
+          <details class="tracker-card" ${t.log || t.useproxy ? 'open' : ''}>
+            <summary class="flex items-center justify-between gap-2 cursor-pointer list-none font-semibold text-gray-900 dark:text-gray-100 select-none">
+              <span class="flex items-center gap-2">
+                <svg class="chevron w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                ${name}
+              </span>
+              <span class="text-xs font-normal text-gray-500 dark:text-gray-400 truncate max-w-[60%]">${escapeHtml(t.host || '')}</span>
+            </summary>
+            <div class="mt-3 grid-fields">
+              <div><label class="field-label">Адрес сайта <code class="key">host</code></label><input class="field-input" data-tr="${name}" data-k="host" value="${escapeHtml(t.host || '')}"/></div>
+              ${WITH_ALIAS.includes(name) ? `<div><label class="field-label">Зеркало для запросов <code class="key">alias</code></label><input class="field-input" data-tr="${name}" data-k="alias" value="${escapeHtml(t.alias || '')}"/><p class="hint">Адреса раздач в базе остаются от основного сайта.</p></div>` : ''}
+              ${WITHOUT_FETCHMODE.includes(name) ? '' : `<div><label class="field-label">Как открывать сайт <code class="key">fetchmode</code></label>
+                <select class="field-select" data-tr="${name}" data-k="fetchmode">
+                  <option value="" ${!t.fetchmode ? 'selected' : ''}>обычно (рекомендуется)</option>
+                  <option value="flaresolverr" ${t.fetchmode === 'flaresolverr' ? 'selected' : ''}>сразу через браузер</option>
+                </select>
+              </div>`}
+              ${WITHOUT_DELAY.includes(name) ? '' : `<div>
+                <label class="field-label">Пауза между страницами, мс <code class="key">parseDelay</code></label>
+                <input type="number" class="field-input" data-tr="${name}" data-k="parseDelay" value="${t.parseDelay ?? ''}"/>
+              </div>`}
+              <div class="checkbox-row"><input type="checkbox" id="cb_${name}_useproxy" data-tr="${name}" data-k="useproxy" ${t.useproxy ? 'checked' : ''}/><label for="cb_${name}_useproxy">Через прокси <code class="key">useproxy</code></label></div>
+              <div class="checkbox-row"><input type="checkbox" id="cb_${name}_skip" data-tr="${name}" data-k="insecureSkipVerify" ${t.insecureSkipVerify ? 'checked' : ''}/><label for="cb_${name}_skip">Не проверять сертификат сайта <code class="key">insecureSkipVerify</code></label></div>
+              <div class="checkbox-row"><input type="checkbox" id="cb_${name}_log" data-tr="${name}" data-k="log" ${t.log ? 'checked' : ''}/><label for="cb_${name}_log" title="Работает, только если включены «Журналы парсеров»">Вести журнал <code class="key">log</code></label></div>
+              ${WITH_LOGIN.includes(name) ? `<div><label class="field-label">Логин <code class="key">login.u</code></label><input class="field-input" data-tr="${name}" data-k="login.u" value="${escapeHtml(login.u || '')}"/></div>
+              <div><label class="field-label">Пароль <code class="key">login.p</code></label><input type="password" class="field-input" data-tr="${name}" data-k="login.p" value="${escapeHtml(login.p || '')}"/></div>` : ''}
+              <div class="col-span-full"><label class="field-label">Кука <code class="key">cookie</code></label><input class="field-input" data-tr="${name}" data-k="cookie" value="${escapeHtml(t.cookie || '')}"/></div>
+              ${WITH_USERAGENT.includes(name) ? `<div class="col-span-full">
+                <label class="field-label">User-Agent <code class="key">useragent</code></label>
+                <input class="field-input" data-tr="${name}" data-k="useragent" value="${escapeHtml(t.useragent || '')}" placeholder="пусто — обычный"/>
+                <p class="hint">Нужен, только если в куке лежит <code>cf_clearance</code> из вашего браузера: тогда впишите сюда его User-Agent.</p>
+              </div>` : ''}
+            </div>
+          </details>`;
+      }
+
+      function proxyCard(i, p) {
+        p = p || {};
+        const listLines = Array.isArray(p.list) ? p.list.join('\n') : '';
+        return `
+          <div class="tracker-card" data-proxy-idx="${i}">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-semibold text-sm text-gray-900 dark:text-gray-100">Прокси #${i + 1}</span>
+              <button type="button" class="text-xs text-red-600 dark:text-red-400 hover:underline" data-remove-proxy="${i}">Удалить</button>
+            </div>
+            <div class="grid-fields">
+              <div><label class="field-label">Для каких адресов <code class="key">pattern</code></label><input class="field-input" data-px="${i}" data-k="pattern" value="${escapeHtml(p.pattern || '')}"/><p class="hint">Регулярное выражение, например <code>\\.onion</code>. Пусто — для трекеров с «Через прокси».</p></div>
+              <div class="checkbox-row"><input type="checkbox" id="cb_px${i}_auth" data-px="${i}" data-k="useAuth" ${p.useAuth ? 'checked' : ''}/><label for="cb_px${i}_auth">Вход по логину и паролю <code class="key">useAuth</code></label></div>
+              <div><label class="field-label">Логин <code class="key">username</code></label><input class="field-input" data-px="${i}" data-k="username" value="${escapeHtml(p.username || '')}"/></div>
+              <div><label class="field-label">Пароль <code class="key">password</code></label><input type="password" class="field-input" data-px="${i}" data-k="password" value="${escapeHtml(p.password || '')}"/></div>
+            </div>
+            <div class="mt-3">
+              <label class="field-label">Адреса прокси, по одному на строку <code class="key">list</code></label>
+              <textarea class="field-textarea" data-px="${i}" data-k="list" rows="3">${escapeHtml(listLines)}</textarea>
+            </div>
+          </div>`;
+      }
+
+      const HEADLESS = 'flaresolverr_go.headless';
+      const BACKEND = 'flaresolverr_go.browser_backend';
+      const field = path => [...formEl.querySelectorAll('[data-path]')].find(el => el.dataset.path === path);
+      // Сменили браузер — ставим ему подходящий режим.
+      field(BACKEND).addEventListener('change', e => {
+        field(HEADLESS).checked = e.target.value !== 'cloakbrowser';
+      });
+
+      let config = {};
+
+      function render(cfg) {
+        config = cfg || {};
+        // Populate top-level inputs
+        formEl.querySelectorAll('[data-path]').forEach(el => {
+          const path = el.dataset.path;
+          const val = getByPath(cfg, path);
+          if (el.type === 'checkbox') el.checked = !!val;
+          else if (el.dataset.type === 'lines') el.value = Array.isArray(val) ? val.join('\n') : '';
+          else {
+            // Нулевых чисел и пустых строк в JSON может не быть.
+            const s = val == null ? (el.type === 'number' ? '0' : '') : String(val);
+            el.value = s;
+            // Assigning a <select> a value no <option> carries deselects it
+            // outright (selectedIndex -1, value ""), and collect() would then
+            // save that "" over the real setting. Surface the config's value
+            // as an option instead of losing it on the next save.
+            if (el.tagName === 'SELECT' && el.selectedIndex === -1 && s !== '') {
+              const opt = document.createElement('option');
+              opt.value = s;
+              opt.textContent = s + ' (из конфига)';
+              el.appendChild(opt);
+              el.value = s;
+            }
+          }
+        });
+        // Не заданный headless сервер выводит из браузера: окно — только у cloakbrowser.
+        if (getByPath(cfg, HEADLESS) == null) {
+          const backend = getByPath(cfg, BACKEND) || '';
+          field(HEADLESS).checked = backend.trim().toLowerCase() !== 'cloakbrowser';
+        }
+        // Trackers
+        trackerEl.innerHTML = trackerNames(cfg).map(n => trackerCard(n, cfg[n])).join('');
+        // Proxies
+        const proxies = Array.isArray(cfg.globalproxy) ? cfg.globalproxy : [];
+        proxyEl.innerHTML = proxies.map((p, i) => proxyCard(i, p)).join('');
+      }
+
+      function collect() {
+        const out = JSON.parse(JSON.stringify(config));
+        // Top-level inputs
+        formEl.querySelectorAll('[data-path]').forEach(el => {
+          const path = el.dataset.path;
+          let v;
+          if (el.type === 'checkbox') v = !!el.checked;
+          else if (el.type === 'number' || el.dataset.type === 'number') v = el.value === '' ? 0 : Number(el.value);
+          else if (el.dataset.type === 'lines') v = el.value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+          else v = el.value;
+          setByPath(out, path, v);
+        });
+        // Trackers
+        trackerNames(out).forEach(name => {
+          const t = out[name];
+          t.login = t.login || { u: '', p: '' };
+          trackerEl.querySelectorAll(`[data-tr="${name}"]`).forEach(el => {
+            const k = el.dataset.k;
+            let v;
+            if (el.type === 'checkbox') v = !!el.checked;
+            else if (el.type === 'number') v = el.value === '' ? 0 : Number(el.value);
+            else v = el.value;
+            if (k === 'login.u') t.login.u = v;
+            else if (k === 'login.p') t.login.p = v;
+            else t[k] = v;
+          });
+        });
+        // Proxies
+        const px = [];
+        proxyEl.querySelectorAll('[data-proxy-idx]').forEach(card => {
+          const i = Number(card.dataset.proxyIdx);
+          const p = { pattern: '', useAuth: false, username: '', password: '', list: [] };
+          card.querySelectorAll(`[data-px="${i}"]`).forEach(el => {
+            const k = el.dataset.k;
+            if (k === 'list') p.list = el.value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+            else if (el.type === 'checkbox') p[k] = !!el.checked;
+            else p[k] = el.value;
+          });
+          px.push(p);
+        });
+        out.globalproxy = px;
+        return out;
+      }
+
+      async function load() {
+        loadingEl.classList.remove('hidden');
+        formEl.classList.add('hidden');
+        try {
+          const r = await App.fetch('/admin/config');
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          const cfg = await r.json();
+          render(cfg);
+          loadingEl.classList.add('hidden');
+          formEl.classList.remove('hidden');
+        } catch (e) {
+          loadingEl.innerHTML = '<div class="text-red-500">Не удалось загрузить конфиг: ' + escapeHtml(e.message) + '</div>';
+        }
+      }
+
+      async function save() {
+        saveBtn.disabled = true;
+        saveStatus.textContent = 'Сохранение…';
+        try {
+          const payload = collect();
+          const r = await App.fetch('/admin/config', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const js = await r.json().catch(() => ({}));
+          if (!r.ok || !js.ok) {
+            throw new Error(js.error || ('HTTP ' + r.status));
+          }
+          // Со следующего запроса сервер ждёт уже новые ключи.
+          App.saveKey('api_key', payload.apikey);
+          App.saveKey('dev_key', payload.devkey);
+          saveStatus.textContent = 'Сохранено, конфиг перечитан';
+          showToast('Настройки сохранены', 'success');
+          await load();
+        } catch (e) {
+          saveStatus.textContent = '';
+          showToast('Ошибка: ' + e.message, 'error');
+        } finally {
+          saveBtn.disabled = false;
+        }
+      }
+
+      // Settings backup. Both go through App.fetch: a plain navigation could
+      // not carry the access keys.
+      const backupCreds = document.getElementById('cb_backupCreds');
+      const backupCredsWarn = document.getElementById('backupCredsWarn');
+      const backupFile = document.getElementById('backupFile');
+      const backupReport = document.getElementById('backupReport');
+
+      backupCreds.addEventListener('change', () => {
+        backupCredsWarn.classList.toggle('hidden', !backupCreds.checked);
+      });
+
+      document.getElementById('backupDownloadBtn').addEventListener('click', async () => {
+        try {
+          const r = await App.fetch('/admin/backup' + (backupCreds.checked ? '?credentials=1' : ''));
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(await r.blob());
+          a.download = (/filename="([^"]+)"/.exec(r.headers.get('Content-Disposition') || '') || [])[1] || 'settings.tar.gz';
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+        } catch (e) {
+          showToast('Ошибка: ' + e.message, 'error');
+        }
+      });
+
+      document.getElementById('backupRestoreBtn').addEventListener('click', async () => {
+        const f = backupFile.files && backupFile.files[0];
+        if (!f) { showToast('Выберите файл архива', 'error'); return; }
+        if (!confirm('Восстановить настройки из «' + f.name + '»?\n\nТекущие init.yaml и расписание будут заменены (копии останутся рядом как .before-restore).')) {
+          return;
+        }
+        const btn = document.getElementById('backupRestoreBtn');
+        btn.disabled = true;
+        saveStatus.textContent = 'Восстановление…';
+        backupReport.classList.add('hidden');
+        try {
+          const r = await App.fetch('/admin/backup/restore', { method: 'POST', body: f });
+          const js = await r.json().catch(() => ({}));
+          backupReport.textContent = JSON.stringify(js, null, 2);
+          backupReport.classList.remove('hidden');
+          if (!r.ok || !js.ok) {
+            throw new Error(js.error || ('HTTP ' + r.status));
+          }
+          saveStatus.textContent = 'Восстановлено файлов: ' + (js.restored || []).length;
+          showToast('Настройки восстановлены', 'success');
+          await load();
+        } catch (e) {
+          saveStatus.textContent = '';
+          showToast('Ошибка: ' + e.message, 'error');
+        } finally {
+          btn.disabled = false;
+        }
+      });
+
+      formEl.addEventListener('submit', e => { e.preventDefault(); save(); });
+      reloadBtn.addEventListener('click', load);
+      addProxyBtn.addEventListener('click', () => {
+        const cur = collect();
+        const px = Array.isArray(cur.globalproxy) ? cur.globalproxy : [];
+        px.push({ pattern: '', useAuth: false, username: '', password: '', list: [] });
+        cur.globalproxy = px;
+        config = cur;
+        proxyEl.innerHTML = px.map((p, i) => proxyCard(i, p)).join('');
+      });
+      proxyEl.addEventListener('click', e => {
+        const btn = e.target.closest('[data-remove-proxy]');
+        if (!btn) return;
+        const idx = Number(btn.dataset.removeProxy);
+        const cur = collect();
+        cur.globalproxy.splice(idx, 1);
+        config = cur;
+        proxyEl.innerHTML = cur.globalproxy.map((p, i) => proxyCard(i, p)).join('');
+      });
+
+      // App — из app.js, а он (defer) выполняется после разбора страницы.
+      document.addEventListener('DOMContentLoaded', load);
+    })();
+  </script>
+</body>
+
+</html>

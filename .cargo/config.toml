@@ -1,0 +1,4 @@
+# В musl, с которым собирает zig, time_t и на 32-битных машинах 64-битный. libc по
+# умолчанию считает его 32-битным, и BoringSSL (btls) не собирается.
+[target.'cfg(all(target_env = "musl", target_pointer_width = "32"))']
+rustflags = ["--cfg=libc_unstable_musl_v1_2"]

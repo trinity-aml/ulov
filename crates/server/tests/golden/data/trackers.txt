@@ -1,0 +1,2 @@
+udp://tracker.example:80/announce
+http://t2.example/announce

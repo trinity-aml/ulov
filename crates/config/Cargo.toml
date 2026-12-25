@@ -1,0 +1,10 @@
+[package]
+name = "ulov-config"
+description = "init.yaml: разбор, запись и JSON-форма для /admin/config — совместимо с jacred-go"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

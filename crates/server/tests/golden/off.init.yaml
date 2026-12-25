@@ -1,0 +1,6 @@
+torznab:
+  enable: false
+  enrichTitles: true
+disable_trackers:
+  - selezen
+  - Toloka

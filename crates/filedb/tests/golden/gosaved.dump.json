@@ -1,0 +1,150 @@
+{
+ "buckets": {
+  "f1:f1themovie": {
+   "bucket": {
+    "http://x.test/f": {
+     "name": "F1",
+     "originalname": "F1: The Movie",
+     "quality": 480,
+     "title": "F1 (2025)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "url": "http://x.test/f",
+     "videotype": "sdr"
+    }
+   }
+  },
+  "елки:елки": {
+   "bucket": {
+    "http://x.test/e": {
+     "name": "Ёлки",
+     "originalname": "Ёлки",
+     "quality": 480,
+     "relased": 2010,
+     "title": "Ёлки (2010)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2020-12-31T23:59:59.9999999+03:00",
+     "url": "http://x.test/e",
+     "videotype": "sdr"
+    }
+   }
+  },
+  "кошмарынакухне:kitchennightmares": {
+   "bucket": {
+    "http://x.test/k": {
+     "createTime": "2014-03-03T03:03:03Z",
+     "name": "Кошмары на кухне",
+     "originalname": "Kitchen Nightmares",
+     "quality": 480,
+     "relased": 2014,
+     "seasons": [
+      1,
+      2
+     ],
+     "title": "Кошмары на кухне (Kitchen Nightmares) (2014) [PDTVRip] [400p] 1-2 сезон",
+     "trackerName": "viruseproject",
+     "types": [
+      "tvshow"
+     ],
+     "updateTime": "2014-03-03T03:03:03Z",
+     "url": "http://x.test/k",
+     "videotype": "sdr"
+    }
+   }
+  },
+  "матрица:thematrix": {
+   "bucket": {
+    "http://kinozal.test/2": {
+     "createTime": "2016-01-01T00:00:00.5Z",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "quality": 720,
+     "relased": 1999,
+     "size": 1610612736,
+     "sizeName": "1.5 GB",
+     "title": "Матрица (1999) WEB-DL 720p",
+     "trackerName": "kinozal",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2026-11-13T00:00:00Z",
+     "url": "http://kinozal.test/2",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/1": {
+     "createTime": "2015-10-02T01:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:28a88bc1dab1f7e6d09716794e92a45c2843896a\u0026dn=Matrix\u0026tr=http%3A%2F%2Fx",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 3,
+     "quality": 1080,
+     "relased": 1999,
+     "sid": 12,
+     "size": 7934952079,
+     "sizeName": "7.39 GB",
+     "title": "Матрица / The Matrix (1999) BDRip 1080p \u003cHDR\u003e \u0026 Co",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2026-11-14T21:05:00.123456789Z",
+     "url": "http://rutor.test/1",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ "fast": {
+  "f1": [
+   "f1:f1themovie"
+  ],
+  "f1themovie": [
+   "f1:f1themovie"
+  ],
+  "kitchennightmares": [
+   "кошмарынакухне:kitchennightmares"
+  ],
+  "thematrix": [
+   "матрица:thematrix"
+  ],
+  "елки": [
+   "елки:елки"
+  ],
+  "кошмарынакухне": [
+   "кошмарынакухне:kitchennightmares"
+  ],
+  "матрица": [
+   "матрица:thematrix"
+  ]
+ },
+ "lastUpdate": "14.11.2026 21:05",
+ "master": {
+  "f1:f1themovie": {
+   "fileTime": 134391531001234567,
+   "updateTime": "2026-11-14T18:05:00.123456789Z"
+  },
+  "елки:елки": {
+   "fileTime": 134391567001234567,
+   "updateTime": "2026-11-14T19:05:00.123456789Z"
+  },
+  "кошмарынакухне:kitchennightmares": {
+   "fileTime": 134391603001234567,
+   "updateTime": "2026-11-14T20:05:00.123456789Z"
+  },
+  "матрица:thematrix": {
+   "fileTime": 134391639001234567,
+   "updateTime": "2026-11-14T21:05:00.123456789Z"
+  }
+ },
+ "ordered": [
+  "f1:f1themovie",
+  "елки:елки",
+  "кошмарынакухне:kitchennightmares",
+  "матрица:thematrix"
+ ]
+}

@@ -1,0 +1,2599 @@
+{
+ "buckets": {
+  "абсолютнаяссылка:absolute": {
+   "http://MIRROR/hd/2011-absolute.html#h=00010000": {
+    "_sn": "абсолютнаяссылка",
+    "_so": "absolute",
+    "createTime": "2026-03-03T09:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007db\u0026xl=2011006033\u0026dn=absolute.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Абсолютная ссылка",
+    "originalname": "absolute",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2023,
+    "sid": 1,
+    "size": 2007897210,
+    "sizeName": "1.87 GB",
+    "title": "Абсолютная ссылка (2023) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://MIRROR/hd/2011-absolute.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "http://MIRROR/hd/2011-absolute.html#h=00020000": {
+    "_sn": "абсолютнаяссылка",
+    "_so": "absolute",
+    "createTime": "2026-03-03T09:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007db\u0026xl=14077\u0026dn=absolute.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Абсолютная ссылка",
+    "originalname": "absolute",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2023,
+    "sid": 1,
+    "sizeName": "13.75 KB",
+    "title": "Абсолютная ссылка (2023) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://MIRROR/hd/2011-absolute.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "агенткимсновавделеменеджерким:agentkimsnovavdelemenedzherkim1sezon": {
+   "https://ultradox.onl/serial-hd/56206-agent-kim-snova-v-dele-menedzher-kim-1-sezon.html#h=00010000": {
+    "_sn": "агенткимсновавделеменеджерким",
+    "_so": "agentkimsnovavdelemenedzherkim1sezon",
+    "createTime": "\u003cyesterday 19:54\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000db8e\u0026xl=56206168618\u0026dn=agent.kim.snova.v.dele.menedzher.kim.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Агент Ким снова в деле (Менеджер Ким)",
+    "originalname": "agent kim snova v dele menedzher kim 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56210384486,
+    "sizeName": "52.35 GB",
+    "title": "Агент Ким снова в деле (Менеджер Ким) (1 сезон) [+9 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56206-agent-kim-snova-v-dele-menedzher-kim-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56206-agent-kim-snova-v-dele-menedzher-kim-1-sezon.html#h=00020000": {
+    "_sn": "агенткимсновавделеменеджерким",
+    "_so": "agentkimsnovavdelemenedzherkim1sezon",
+    "createTime": "\u003cyesterday 19:54\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000db8e\u0026xl=393442\u0026dn=agent.kim.snova.v.dele.menedzher.kim.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Агент Ким снова в деле (Менеджер Ким)",
+    "originalname": "agent kim snova v dele menedzher kim 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "384.22 KB",
+    "title": "Агент Ким снова в деле (Менеджер Ким) (1 сезон) [+9 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56206-agent-kim-snova-v-dele-menedzher-kim-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "астридирафаэлла:astridetraphalle": {
+   "https://ultradox.onl/hd/2003-astrid.html#h=00010000": {
+    "_sn": "астридирафаэлла",
+    "_so": "astridetraphalle",
+    "createTime": "\u003cyesterday 22:05\u003e",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007d3\u0026xl=2003006009\u0026dn=astrid.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Астрид и Рафаэлла",
+    "originalname": "Astrid et Raphaëlle",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "sid": 1,
+    "size": 2007897210,
+    "sizeName": "1.87 GB",
+    "title": "Астрид и Рафаэлла / Astrid et Raphaëlle (2025) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2003-astrid.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2003-astrid.html#h=00020000": {
+    "_sn": "астридирафаэлла",
+    "_so": "astridetraphalle",
+    "createTime": "\u003cyesterday 22:05\u003e",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007d3\u0026xl=14021\u0026dn=astrid.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Астрид и Рафаэлла",
+    "originalname": "Astrid et Raphaëlle",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2025,
+    "sid": 1,
+    "sizeName": "13.69 KB",
+    "title": "Астрид и Рафаэлла / Astrid et Raphaëlle (2025) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2003-astrid.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "беззапятой:xnoyearbezzapjatoj": {
+   "https://ultradox.onl/hd/2007-x-noyear-bez-zapjatoj.html#h=00010000": {
+    "_sn": "беззапятой",
+    "_so": "xnoyearbezzapjatoj",
+    "createTime": "\u003ctoday 23:59\u003e",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007d7\u0026xl=2007006021\u0026dn=x.noyear.bez.zapjatoj.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Без запятой",
+    "originalname": "x noyear bez zapjatoj",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 1,
+    "size": 2007897210,
+    "sizeName": "1.87 GB",
+    "title": "Без запятой (2024) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2007-x-noyear-bez-zapjatoj.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2007-x-noyear-bez-zapjatoj.html#h=00020000": {
+    "_sn": "беззапятой",
+    "_so": "xnoyearbezzapjatoj",
+    "createTime": "\u003ctoday 23:59\u003e",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007d7\u0026xl=14049\u0026dn=x.noyear.bez.zapjatoj.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Без запятой",
+    "originalname": "x noyear bez zapjatoj",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "sizeName": "13.72 KB",
+    "title": "Без запятой (2024) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2007-x-noyear-bez-zapjatoj.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "брат:brother": {
+   "https://ultradox.onl/rufilm/3002-brat.html#h=00010000": {
+    "_sn": "брат",
+    "_so": "brother",
+    "createTime": "2026-05-05T07:01:00Z",
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000bba\u0026xl=3002009006\u0026dn=brat.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Брат",
+    "originalname": "Brother",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 1997,
+    "sid": 1,
+    "size": 3006477107,
+    "sizeName": "2.80 GB",
+    "title": "Брат / Brother (1997) [BDRip] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/rufilm/3002-brat.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/rufilm/3002-brat.html#h=00020000": {
+    "_sn": "брат",
+    "_so": "brother",
+    "createTime": "2026-05-05T07:01:00Z",
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000bba\u0026xl=21014\u0026dn=brat.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Брат",
+    "originalname": "Brother",
+    "pir": 1,
+    "quality": 480,
+    "relased": 1997,
+    "sid": 1,
+    "sizeName": "20.52 KB",
+    "title": "Брат / Brother (1997) [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/rufilm/3002-brat.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "властьвночномгородекнигатретьяюностькэнена:vlastvnochnomgorodeknigatretjajunostkjenena5sezon": {
+   "https://ultradox.onl/serial-hd/55900-vlast-v-nochnom-gorode-kniga-tretja-junost-kjenena-5-sezon.html#h=00010000": {
+    "_sn": "властьвночномгородекнигатретьяюностькэнена",
+    "_so": "vlastvnochnomgorodeknigatretjajunostkjenena5sezon",
+    "createTime": "\u003cyesterday 12:09\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000da5c\u0026xl=55900167700\u0026dn=vlast.v.nochnom.gorode.kniga.tretja.junost.kjenena.5.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Власть в ночном городе. Книга третья: Юность Кэнена",
+    "originalname": "vlast v nochnom gorode kniga tretja junost kjenena 5 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     5
+    ],
+    "sid": 1,
+    "size": 55898999357,
+    "sizeName": "52.06 GB",
+    "title": "Власть в ночном городе. Книга третья: Юность Кэнена (5 сезон) [+6 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55900-vlast-v-nochnom-gorode-kniga-tretja-junost-kjenena-5-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/55900-vlast-v-nochnom-gorode-kniga-tretja-junost-kjenena-5-sezon.html#h=00020000": {
+    "_sn": "властьвночномгородекнигатретьяюностькэнена",
+    "_so": "vlastvnochnomgorodeknigatretjajunostkjenena5sezon",
+    "createTime": "\u003cyesterday 12:09\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000da5c\u0026xl=391300\u0026dn=vlast.v.nochnom.gorode.kniga.tretja.junost.kjenena.5.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Власть в ночном городе. Книга третья: Юность Кэнена",
+    "originalname": "vlast v nochnom gorode kniga tretja junost kjenena 5 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     5
+    ],
+    "sid": 1,
+    "sizeName": "382.13 KB",
+    "title": "Власть в ночном городе. Книга третья: Юность Кэнена (5 сезон) [+6 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55900-vlast-v-nochnom-gorode-kniga-tretja-junost-kjenena-5-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "вовсетяжкиемедведи:vovsetjazhkiemedvedi1sezon": {
+   "https://ultradox.onl/serial-hd/56709-vo-vse-tjazhkie-medvedi-1-sezon.html#h=00010000": {
+    "_sn": "вовсетяжкиемедведи",
+    "_so": "vovsetjazhkiemedvedi1sezon",
+    "createTime": "\u003cyesterday 14:05\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd85\u0026xl=56709170127\u0026dn=vo.vse.tjazhkie.medvedi.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Во все тяжкие: Медведи",
+    "originalname": "vo vse tjazhkie medvedi 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56704305725,
+    "sizeName": "52.81 GB",
+    "title": "Во все тяжкие: Медведи (1 сезон) [+2 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56709-vo-vse-tjazhkie-medvedi-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56709-vo-vse-tjazhkie-medvedi-1-sezon.html#h=00020000": {
+    "_sn": "вовсетяжкиемедведи",
+    "_so": "vovsetjazhkiemedvedi1sezon",
+    "createTime": "\u003cyesterday 14:05\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd85\u0026xl=396963\u0026dn=vo.vse.tjazhkie.medvedi.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Во все тяжкие: Медведи",
+    "originalname": "vo vse tjazhkie medvedi 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.66 KB",
+    "title": "Во все тяжкие: Медведи (1 сезон) [+2 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56709-vo-vse-tjazhkie-medvedi-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "губкабобквадратныештаны:gubkabobkvadratnyeshtany17sezon": {
+   "https://ultradox.onl/serial-hd/55681-gubka-bob-kvadratnye-shtany-17-sezon.html#h=00010000": {
+    "_sn": "губкабобквадратныештаны",
+    "_so": "gubkabobkvadratnyeshtany17sezon",
+    "createTime": "\u003ctoday 09:35\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000d981\u0026xl=55681167043\u0026dn=gubka.bob.kvadratnye.shtany.17.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Губка Боб квадратные штаны",
+    "originalname": "gubka bob kvadratnye shtany 17 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     17
+    ],
+    "sid": 1,
+    "size": 55684250992,
+    "sizeName": "51.86 GB",
+    "title": "Губка Боб квадратные штаны (17 сезон) [+6 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55681-gubka-bob-kvadratnye-shtany-17-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/55681-gubka-bob-kvadratnye-shtany-17-sezon.html#h=00020000": {
+    "_sn": "губкабобквадратныештаны",
+    "_so": "gubkabobkvadratnyeshtany17sezon",
+    "createTime": "\u003ctoday 09:35\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000d981\u0026xl=389767\u0026dn=gubka.bob.kvadratnye.shtany.17.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Губка Боб квадратные штаны",
+    "originalname": "gubka bob kvadratnye shtany 17 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     17
+    ],
+    "sid": 1,
+    "sizeName": "380.63 KB",
+    "title": "Губка Боб квадратные штаны (17 сезон) [+6 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55681-gubka-bob-kvadratnye-shtany-17-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "двасезона:dvasezona": {
+   "https://ultradox.onl/anime/4004-dva-sezona.html#h=00010000": {
+    "_sn": "двасезона",
+    "_so": "dvasezona",
+    "createTime": "2025-10-10T07:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000fa4\u0026xl=4004012012\u0026dn=dva.sezona.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Два сезона",
+    "originalname": "dva sezona",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1,
+     2
+    ],
+    "sid": 1,
+    "size": 4005057003,
+    "sizeName": "3.73 GB",
+    "title": "Два сезона (1-2 сезон) [+24 серия] [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4004-dva-sezona.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/anime/4004-dva-sezona.html#h=00020000": {
+    "_sn": "двасезона",
+    "_so": "dvasezona",
+    "createTime": "2025-10-10T07:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000fa4\u0026xl=28028\u0026dn=dva.sezona.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Два сезона",
+    "originalname": "dva sezona",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1,
+     2
+    ],
+    "sid": 1,
+    "sizeName": "27.37 KB",
+    "title": "Два сезона (1-2 сезон) [+24 серия] [WEB-DL] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4004-dva-sezona.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "жизньларриистремлениекнесчастьюпочтиисторияамерики:zhiznlarriistremleniekneschastjupochtiistorijaameriki1sezon": {
+   "https://ultradox.onl/serial-hd/56213-zhizn-larri-i-stremlenie-k-neschastju-pochti-istorija-ameriki-1-sezon.html#h=00010000": {
+    "_sn": "жизньларриистремлениекнесчастьюпочтиисторияамерики",
+    "_so": "zhiznlarriistremleniekneschastjupochtiistorijaameriki1sezon",
+    "createTime": "\u003ctoday 08:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000db95\u0026xl=56213168639\u0026dn=zhizn.larri.i.stremlenie.k.neschastju.pochti.istorija.ameriki.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Жизнь, Ларри и стремление к несчастью: Почти история Америки",
+    "originalname": "zhizn larri i stremlenie k neschastju pochti istorija ameriki 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56210384486,
+    "sizeName": "52.35 GB",
+    "title": "Жизнь, Ларри и стремление к несчастью: Почти история Америки (1 сезон) [+5 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56213-zhizn-larri-i-stremlenie-k-neschastju-pochti-istorija-ameriki-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56213-zhizn-larri-i-stremlenie-k-neschastju-pochti-istorija-ameriki-1-sezon.html#h=00020000": {
+    "_sn": "жизньларриистремлениекнесчастьюпочтиисторияамерики",
+    "_so": "zhiznlarriistremleniekneschastjupochtiistorijaameriki1sezon",
+    "createTime": "\u003ctoday 08:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000db95\u0026xl=393491\u0026dn=zhizn.larri.i.stremlenie.k.neschastju.pochti.istorija.ameriki.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Жизнь, Ларри и стремление к несчастью: Почти история Америки",
+    "originalname": "zhizn larri i stremlenie k neschastju pochti istorija ameriki 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "384.27 KB",
+    "title": "Жизнь, Ларри и стремление к несчастью: Почти история Америки (1 сезон) [+5 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56213-zhizn-larri-i-stremlenie-k-neschastju-pochti-istorija-ameriki-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "землябитвазажизнь:zemljabitvazazhizn1sezon": {
+   "https://ultradox.onl/serial-hd/55902-zemlja-bitva-za-zhizn-1-sezon.html#h=00010000": {
+    "_sn": "землябитвазажизнь",
+    "_so": "zemljabitvazazhizn1sezon",
+    "createTime": "\u003cyesterday 14:59\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000da5e\u0026xl=55902167706\u0026dn=zemlja.bitva.za.zhizn.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Земля: битва за жизнь",
+    "originalname": "zemlja bitva za zhizn 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 55898999357,
+    "sizeName": "52.06 GB",
+    "title": "Земля: битва за жизнь (1 сезон) [+7 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55902-zemlja-bitva-za-zhizn-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/55902-zemlja-bitva-za-zhizn-1-sezon.html#h=00020000": {
+    "_sn": "землябитвазажизнь",
+    "_so": "zemljabitvazazhizn1sezon",
+    "createTime": "\u003cyesterday 14:59\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000da5e\u0026xl=391314\u0026dn=zemlja.bitva.za.zhizn.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Земля: битва за жизнь",
+    "originalname": "zemlja bitva za zhizn 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "382.14 KB",
+    "title": "Земля: битва за жизнь (1 сезон) [+7 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55902-zemlja-bitva-za-zhizn-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "игранавылет:igranavylet1sezon": {
+   "https://ultradox.onl/serial-hd/56685-igra-na-vylet-1-sezon.html#h=00010000": {
+    "_sn": "игранавылет",
+    "_so": "igranavylet1sezon",
+    "createTime": "2026-07-23T17:16:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd6d\u0026xl=56685170055\u0026dn=igra.na.vylet.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Игра на вылет",
+    "originalname": "igra na vylet 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56682830888,
+    "sizeName": "52.79 GB",
+    "title": "Игра на вылет (1 сезон) [+2 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56685-igra-na-vylet-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56685-igra-na-vylet-1-sezon.html#h=00020000": {
+    "_sn": "игранавылет",
+    "_so": "igranavylet1sezon",
+    "createTime": "2026-07-23T17:16:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd6d\u0026xl=396795\u0026dn=igra.na.vylet.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Игра на вылет",
+    "originalname": "igra na vylet 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.50 KB",
+    "title": "Игра на вылет (1 сезон) [+2 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56685-igra-na-vylet-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "ипманбитвакланов:ipman": {
+   "https://ultradox.onl/hd/2001-ip-man.html#h=00010000": {
+    "_sn": "ипманбитвакланов",
+    "_so": "ipman",
+    "createTime": "2025-04-02T11:32:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007d1\u0026xl=2001006003\u0026dn=ip.man.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Ип Ман: Битва кланов",
+    "originalname": "ip man",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 1,
+    "size": 1997159792,
+    "sizeName": "1.86 GB",
+    "title": "Ип Ман: Битва кланов (2026) (ПМ) [BDRip] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2001-ip-man.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2001-ip-man.html#h=00020000": {
+    "_sn": "ипманбитвакланов",
+    "_so": "ipman",
+    "createTime": "2025-04-02T11:32:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007d1\u0026xl=14007\u0026dn=ip.man.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Ип Ман: Битва кланов",
+    "originalname": "ip man",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2026,
+    "sid": 1,
+    "sizeName": "13.68 KB",
+    "title": "Ип Ман: Битва кланов (2026) (ПМ) [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2001-ip-man.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "качествовназвании:xqualityintitle": {
+   "https://ultradox.onl/hd/2022-x-quality-in-title.html#h=00010000": {
+    "_sn": "качествовназвании",
+    "_so": "xqualityintitle",
+    "createTime": "2026-03-03T09:11:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e6\u0026xl=2022006066\u0026dn=x.quality.in.title.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Качество в названии",
+    "originalname": "x quality in title",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "size": 2018634629,
+    "sizeName": "1.88 GB",
+    "title": "Качество в названии (2024) [1080P]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2022-x-quality-in-title.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2022-x-quality-in-title.html#h=00020000": {
+    "_sn": "качествовназвании",
+    "_so": "xqualityintitle",
+    "createTime": "2026-03-03T09:11:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007e6\u0026xl=14154\u0026dn=x.quality.in.title.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Качество в названии",
+    "originalname": "x quality in title",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "sizeName": "13.82 KB",
+    "title": "Качество в названии (2024) [1080P] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2022-x-quality-in-title.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "крошечный:tiny": {
+   "https://ultradox.onl/hd/2017-x-tiny.html#h=01234567": {
+    "_sn": "крошечный",
+    "_so": "tiny",
+    "createTime": "2026-03-03T09:06:00Z",
+    "magnet": "magnet:?xt=urn:btih:0123456789\u0026xl=1288490188\u0026dn=Tiny.UK.S01E02.400p.torrent",
+    "name": "Крошечный",
+    "originalname": "Tiny",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2022,
+    "sid": 1,
+    "size": 1288490188,
+    "sizeName": "1.20 GB",
+    "title": "Крошечный (2022) [WEB-DL] [400p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2017-x-tiny.html#h=01234567",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2017-x-tiny.html#h=abc": {
+    "_sn": "крошечный",
+    "_so": "tiny",
+    "createTime": "2026-03-03T09:06:00Z",
+    "magnet": "magnet:?xt=urn:btih:abc\u0026xl=0\u0026dn=Tiny.2022.WEB-DL.avi.torrent",
+    "name": "Крошечный",
+    "originalname": "Tiny",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2022,
+    "sid": 1,
+    "title": "Крошечный (2022) [WEB-DL]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2017-x-tiny.html#h=abc",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2017-x-tiny.html#h=abcdef01": {
+    "_sn": "крошечный",
+    "_so": "tiny",
+    "createTime": "2026-03-03T09:06:00Z",
+    "magnet": "magnet:?xt=urn:btih:ABCDEF0123\u0026xl=512\u0026dn=Tiny.2022.WEB-DL.1O8Op.mkv.torrent",
+    "name": "Крошечный",
+    "originalname": "Tiny",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "512 B",
+    "title": "Крошечный (2022) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2017-x-tiny.html#h=abcdef01",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2017-x-tiny.html#h=fedcba98": {
+    "_sn": "крошечный",
+    "_so": "tiny",
+    "createTime": "2026-03-03T09:06:00Z",
+    "magnet": "magnet:?xt=urn:btih:fedcba98\u0026xl=1536\u0026dn=Tiny.US.S01.720p.torrent",
+    "name": "Крошечный",
+    "originalname": "Tiny",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "1.50 KB",
+    "title": "Крошечный (2022) [WEB-DL] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2017-x-tiny.html#h=fedcba98",
+    "videotype": "sdr"
+   }
+  },
+  "лето1985свартан:leto": {
+   "https://ultradox.onl/serial-hd/56705-leto-1985-svartan-1-sezon.html#h=00010000": {
+    "_sn": "лето1985свартан",
+    "_so": "leto",
+    "createTime": "\u003cyesterday 09:33\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd81\u0026xl=56705170115\u0026dn=leto.1985.svartan.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Лето 1985 (Свартан)",
+    "originalname": "leto",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56704305725,
+    "sizeName": "52.81 GB",
+    "title": "Лето 1985 (Свартан) (1 сезон) [+3 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56705-leto-1985-svartan-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56705-leto-1985-svartan-1-sezon.html#h=00020000": {
+    "_sn": "лето1985свартан",
+    "_so": "leto",
+    "createTime": "\u003cyesterday 09:33\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd81\u0026xl=396935\u0026dn=leto.1985.svartan.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Лето 1985 (Свартан)",
+    "originalname": "leto",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.63 KB",
+    "title": "Лето 1985 (Свартан) (1 сезон) [+3 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56705-leto-1985-svartan-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "моторситиавтомобильныйгород:motorsiti": {
+   "https://ultradox.onl/hd/2004-motor-siti.html#h=00010000": {
+    "_sn": "моторситиавтомобильныйгород",
+    "_so": "motorsiti",
+    "createTime": "2025-11-15T05:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007d4\u0026xl=2004006012\u0026dn=motor.siti.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Мотор Сити (Автомобильный город)",
+    "originalname": "motor siti",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "sid": 1,
+    "size": 2007897210,
+    "sizeName": "1.87 GB",
+    "title": "Мотор Сити (Автомобильный город) (2025) (Дубляж) [Telecine] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2004-motor-siti.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2004-motor-siti.html#h=00020000": {
+    "_sn": "моторситиавтомобильныйгород",
+    "_so": "motorsiti",
+    "createTime": "2025-11-15T05:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007d4\u0026xl=14028\u0026dn=motor.siti.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Мотор Сити (Автомобильный город)",
+    "originalname": "motor siti",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2025,
+    "sid": 1,
+    "sizeName": "13.70 KB",
+    "title": "Мотор Сити (Автомобильный город) (2025) (Дубляж) [Telecine] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2004-motor-siti.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "мысстраха:mysstraha1sezon": {
+   "https://ultradox.onl/serial-hd/55773-mys-straha-1-sezon.html#h=00010000": {
+    "_sn": "мысстраха",
+    "_so": "mysstraha1sezon",
+    "createTime": "\u003cyesterday 07:31\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000d9dd\u0026xl=55773167319\u0026dn=mys.straha.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Мыс страха",
+    "originalname": "mys straha 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 55770150338,
+    "sizeName": "51.94 GB",
+    "title": "Мыс страха (1 сезон) [+9 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55773-mys-straha-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/55773-mys-straha-1-sezon.html#h=00020000": {
+    "_sn": "мысстраха",
+    "_so": "mysstraha1sezon",
+    "createTime": "\u003cyesterday 07:31\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000d9dd\u0026xl=390411\u0026dn=mys.straha.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Мыс страха",
+    "originalname": "mys straha 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "381.26 KB",
+    "title": "Мыс страха (1 сезон) [+9 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/55773-mys-straha-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "некийсериал:некийсериал": {
+   "https://ultradox.onl/anime/4003-x-noorig.html#h=00010000": {
+    "_sn": "некийсериал",
+    "_so": "некийсериал",
+    "createTime": "2025-10-10T07:11:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000fa3\u0026xl=1181116006\u0026dn=S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Некий сериал",
+    "originalname": "Некий сериал",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "sid": 1,
+    "size": 1181116006,
+    "sizeName": "1.10 GB",
+    "title": "Некий сериал [+5 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4003-x-noorig.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/anime/4003-x-noorig.html#h=00020000": {
+    "_sn": "некийсериал",
+    "_so": "некийсериал",
+    "createTime": "2025-10-10T07:11:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000fa3\u0026xl=1207959552\u0026dn=S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Некий сериал",
+    "originalname": "Некий сериал",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "sid": 1,
+    "size": 1202590842,
+    "sizeName": "1.12 GB",
+    "title": "Некий сериал [+5 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4003-x-noorig.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "новыйсериал:novyj": {
+   "https://ultradox.onl/serial-hd/5001-novyj.html#h=00010000": {
+    "_sn": "новыйсериал",
+    "_so": "novyj",
+    "createTime": "2025-12-12T09:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000001389\u0026xl=5001015003\u0026dn=novyj.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Новый сериал",
+    "originalname": "novyj",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 5003636899,
+    "sizeName": "4.66 GB",
+    "title": "Новый сериал (1 сезон) [+1 серия] [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/5001-novyj.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/serial-hd/5001-novyj.html#h=00020000": {
+    "_sn": "новыйсериал",
+    "_so": "novyj",
+    "createTime": "2025-12-12T09:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000001389\u0026xl=35007\u0026dn=novyj.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Новый сериал",
+    "originalname": "novyj",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "34.19 KB",
+    "title": "Новый сериал (1 сезон) [+1 серия] [WEB-DL] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/5001-novyj.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "обрезанный:cutfilm": {
+   "https://ultradox.onl/hd/2016-x-cut.html#h=00010000": {
+    "_sn": "обрезанный",
+    "_so": "cutfilm",
+    "createTime": "2026-03-03T09:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e0\u0026xl=5\u0026dn=Cut.Film.2023.WEB-DL.avi.torrent",
+    "name": "Обрезанный",
+    "originalname": "Cut Film",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2023,
+    "sid": 1,
+    "sizeName": "5 B",
+    "title": "Обрезанный (2023) [WEB-DL]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2016-x-cut.html#h=00010000",
+    "videotype": "sdr"
+   }
+  },
+  "обшественныеработы:obschestvennyeraboty1sezon": {
+   "https://ultradox.onl/serial-hd/56716-obschestvennye-raboty-1-sezon.html#h=00010000": {
+    "_sn": "обшественныеработы",
+    "_so": "obschestvennyeraboty1sezon",
+    "createTime": "\u003ctoday 09:39\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd8c\u0026xl=56716170148\u0026dn=obschestvennye.raboty.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Общественные работы",
+    "originalname": "obschestvennye raboty 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56715043143,
+    "sizeName": "52.82 GB",
+    "title": "Общественные работы (1 сезон) [+10 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56716-obschestvennye-raboty-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56716-obschestvennye-raboty-1-sezon.html#h=00020000": {
+    "_sn": "обшественныеработы",
+    "_so": "obschestvennyeraboty1sezon",
+    "createTime": "\u003ctoday 09:39\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd8c\u0026xl=397012\u0026dn=obschestvennye.raboty.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Общественные работы",
+    "originalname": "obschestvennye raboty 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.71 KB",
+    "title": "Общественные работы (1 сезон) [+10 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56716-obschestvennye-raboty-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "однацифра:odnacifra": {
+   "https://ultradox.onl/hd/2024-odna-cifra.html#h=00010000": {
+    "_sn": "однацифра",
+    "_so": "odnacifra",
+    "createTime": "2025-04-02T06:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e8\u0026xl=2024006072\u0026dn=odna.cifra.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Одна цифра",
+    "originalname": "odna cifra",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 1,
+    "size": 2029372047,
+    "sizeName": "1.89 GB",
+    "title": "Одна цифра (2024) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2024-odna-cifra.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2024-odna-cifra.html#h=00020000": {
+    "_sn": "однацифра",
+    "_so": "odnacifra",
+    "createTime": "2025-04-02T06:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007e8\u0026xl=14168\u0026dn=odna.cifra.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Одна цифра",
+    "originalname": "odna cifra",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "sizeName": "13.84 KB",
+    "title": "Одна цифра (2024) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2024-odna-cifra.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "пробелы:probely": {
+   "https://ultradox.onl/hd/2025-probely.html#h=00010000": {
+    "_sn": "пробелы",
+    "_so": "probely",
+    "createTime": "2025-04-02T06:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e9\u0026xl=2025006075\u0026dn=probely.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Пробелы",
+    "originalname": "probely",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 1,
+    "size": 2029372047,
+    "sizeName": "1.89 GB",
+    "title": "Пробелы (2024) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2025-probely.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2025-probely.html#h=00020000": {
+    "_sn": "пробелы",
+    "_so": "probely",
+    "createTime": "2025-04-02T06:05:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007e9\u0026xl=14175\u0026dn=probely.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Пробелы",
+    "originalname": "probely",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "sizeName": "13.84 KB",
+    "title": "Пробелы (2024) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2025-probely.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "проектпуляпуля:xnoyearpulja": {
+   "https://ultradox.onl/anime/4002-x-noyear-pulja.html#h=00010000": {
+    "_sn": "проектпуляпуля",
+    "_so": "xnoyearpulja",
+    "createTime": "2025-10-10T07:10:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000fa2\u0026xl=4002012006\u0026dn=x.noyear.pulja.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Проект Пуля/Пуля",
+    "originalname": "x noyear pulja",
+    "pir": 1,
+    "quality": 1080,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 4005057003,
+    "sizeName": "3.73 GB",
+    "title": "Проект Пуля/Пуля (1 сезон) [+12 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4002-x-noyear-pulja.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/anime/4002-x-noyear-pulja.html#h=00020000": {
+    "_sn": "проектпуляпуля",
+    "_so": "xnoyearpulja",
+    "createTime": "2025-10-10T07:10:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000fa2\u0026xl=28014\u0026dn=x.noyear.pulja.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Проект Пуля/Пуля",
+    "originalname": "x noyear pulja",
+    "pir": 1,
+    "quality": 720,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "27.36 KB",
+    "title": "Проект Пуля/Пуля (1 сезон) [+12 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4002-x-noyear-pulja.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "рассекреченныетайнысдэвидомдуховны:rassekrechennyetajnysdjevidomduhovny2sezon": {
+   "https://ultradox.onl/serial-hd/54190-rassekrechennye-tajny-s-djevidom-duhovny-2-sezon.html#h=00010000": {
+    "_sn": "рассекреченныетайнысдэвидомдуховны",
+    "_so": "rassekrechennyetajnysdjevidomduhovny2sezon",
+    "createTime": "\u003cyesterday 16:41\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000d3ae\u0026xl=54190162570\u0026dn=rassekrechennye.tajny.s.djevidom.duhovny.2.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Рассекреченные тайны с Дэвидом Духовны",
+    "originalname": "rassekrechennye tajny s djevidom duhovny 2 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "size": 54191749857,
+    "sizeName": "50.47 GB",
+    "title": "Рассекреченные тайны с Дэвидом Духовны (2 сезон) [+16 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/54190-rassekrechennye-tajny-s-djevidom-duhovny-2-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/54190-rassekrechennye-tajny-s-djevidom-duhovny-2-sezon.html#h=00020000": {
+    "_sn": "рассекреченныетайнысдэвидомдуховны",
+    "_so": "rassekrechennyetajnysdjevidomduhovny2sezon",
+    "createTime": "\u003cyesterday 16:41\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000d3ae\u0026xl=379330\u0026dn=rassekrechennye.tajny.s.djevidom.duhovny.2.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Рассекреченные тайны с Дэвидом Духовны",
+    "originalname": "rassekrechennye tajny s djevidom duhovny 2 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "370.44 KB",
+    "title": "Рассекреченные тайны с Дэвидом Духовны (2 сезон) [+16 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/54190-rassekrechennye-tajny-s-djevidom-duhovny-2-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "своявдоску:своявдоску": {
+   "https://ultradox.onl/rufilm/3001-svoja-v-dosku.html#h=00010000": {
+    "_sn": "своявдоску",
+    "_so": "своявдоску",
+    "createTime": "2026-05-05T07:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000bb9\u0026xl=3001009003\u0026dn=svoja.v.dosku.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Своя в доску",
+    "originalname": "Своя в доску",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 1,
+    "size": 2995739688,
+    "sizeName": "2.79 GB",
+    "title": "Своя в доску (2026) (Оригинал) [WEB-DL] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/rufilm/3001-svoja-v-dosku.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/rufilm/3001-svoja-v-dosku.html#h=00020000": {
+    "_sn": "своявдоску",
+    "_so": "своявдоску",
+    "createTime": "2026-05-05T07:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000bb9\u0026xl=21007\u0026dn=svoja.v.dosku.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Своя в доску",
+    "originalname": "Своя в доску",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2026,
+    "sid": 1,
+    "sizeName": "20.51 KB",
+    "title": "Своя в доску (2026) (Оригинал) [WEB-DL] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/rufilm/3001-svoja-v-dosku.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "сериал:probelyvsezone": {
+   "https://ultradox.onl/anime/4005-probely-v-sezone.html#h=00010000": {
+    "_sn": "сериал",
+    "_so": "probelyvsezone",
+    "createTime": "2025-10-10T07:13:00Z",
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000fa5\u0026xl=4005012015\u0026dn=probely.v.sezone.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Сериал",
+    "originalname": "probely v sezone",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 4005057003,
+    "sizeName": "3.73 GB",
+    "title": "Сериал ( 3 сезон ) [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4005-probely-v-sezone.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/anime/4005-probely-v-sezone.html#h=00020000": {
+    "_sn": "сериал",
+    "_so": "probelyvsezone",
+    "createTime": "2025-10-10T07:13:00Z",
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000fa5\u0026xl=28035\u0026dn=probely.v.sezone.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Сериал",
+    "originalname": "probely v sezone",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "sizeName": "27.38 KB",
+    "title": "Сериал ( 3 сезон ) [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4005-probely-v-sezone.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "сноваповтор:trassamoremore": {
+   "https://ultradox.onl/hd/2023-x-dup-again.html#h=00010000": {
+    "_sn": "сноваповтор",
+    "_so": "trassamoremore",
+    "createTime": "2026-03-03T09:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007E7\u0026xl=21648023723\u0026dn=Trassa.more.more.2026O.TELECINE.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce",
+    "name": "Снова повтор",
+    "originalname": "Trassa more more",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 1,
+    "size": 21646635171,
+    "sizeName": "20.16 GB",
+    "title": "Снова повтор (2026) [Telecine] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2023-x-dup-again.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2023-x-dup-again.html#h=00020000": {
+    "_sn": "сноваповтор",
+    "_so": "trassamoremore",
+    "createTime": "2026-03-03T09:12:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007e7\u0026xl=1079110533\u0026dn=Trassa.more.more.2026O.TELECINE.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Снова повтор",
+    "originalname": "Trassa more more",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2026,
+    "sid": 1,
+    "size": 1073741824,
+    "sizeName": "1.00 GB",
+    "title": "Снова повтор (2026) [Telecine]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2023-x-dup-again.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "странноеисториидзюндзиитодлябессонныхночей:strannoeistoriidzjundziitodljabessonnyhnochej1sezon": {
+   "https://ultradox.onl/serial-hd/56324-strannoe-istorii-dzjundzi-ito-dlja-bessonnyh-nochej-1-sezon.html#h=00010000": {
+    "_sn": "странноеисториидзюндзиитодлябессонныхночей",
+    "_so": "strannoeistoriidzjundziitodljabessonnyhnochej1sezon",
+    "createTime": "\u003cyesterday 21:44\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dc04\u0026xl=56324168972\u0026dn=strannoe.istorii.dzjundzi.ito.dlja.bessonnyh.nochej.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Странное: Истории Дзюндзи Ито для бессонных ночей",
+    "originalname": "strannoe istorii dzjundzi ito dlja bessonnyh nochej 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56328496087,
+    "sizeName": "52.46 GB",
+    "title": "Странное: Истории Дзюндзи Ито для бессонных ночей (1 сезон) [+4 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56324-strannoe-istorii-dzjundzi-ito-dlja-bessonnyh-nochej-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56324-strannoe-istorii-dzjundzi-ito-dlja-bessonnyh-nochej-1-sezon.html#h=00020000": {
+    "_sn": "странноеисториидзюндзиитодлябессонныхночей",
+    "_so": "strannoeistoriidzjundziitodljabessonnyhnochej1sezon",
+    "createTime": "\u003cyesterday 21:44\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dc04\u0026xl=394268\u0026dn=strannoe.istorii.dzjundzi.ito.dlja.bessonnyh.nochej.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Странное: Истории Дзюндзи Ито для бессонных ночей",
+    "originalname": "strannoe istorii dzjundzi ito dlja bessonnyh nochej 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "385.03 KB",
+    "title": "Странное: Истории Дзюндзи Ито для бессонных ночей (1 сезон) [+4 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56324-strannoe-istorii-dzjundzi-ito-dlja-bessonnyh-nochej-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "стюартблумнесмогспастивселенную:stjuartblumnesmogspastivselennuju1sezon": {
+   "https://ultradox.onl/serial-hd/56708-stjuart-blum-ne-smog-spasti-vselennuju-1-sezon.html#h=00010000": {
+    "_sn": "стюартблумнесмогспастивселенную",
+    "_so": "stjuartblumnesmogspastivselennuju1sezon",
+    "createTime": "\u003cyesterday 08:00\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd84\u0026xl=56708170124\u0026dn=stjuart.blum.ne.smog.spasti.vselennuju.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Стюарт Блум не смог спасти вселенную",
+    "originalname": "stjuart blum ne smog spasti vselennuju 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56704305725,
+    "sizeName": "52.81 GB",
+    "title": "Стюарт Блум не смог спасти вселенную (1 сезон) [+1 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56708-stjuart-blum-ne-smog-spasti-vselennuju-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56708-stjuart-blum-ne-smog-spasti-vselennuju-1-sezon.html#h=00020000": {
+    "_sn": "стюартблумнесмогспастивселенную",
+    "_so": "stjuartblumnesmogspastivselennuju1sezon",
+    "createTime": "\u003cyesterday 08:00\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd84\u0026xl=396956\u0026dn=stjuart.blum.ne.smog.spasti.vselennuju.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Стюарт Блум не смог спасти вселенную",
+    "originalname": "stjuart blum ne smog spasti vselennuju 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.65 KB",
+    "title": "Стюарт Блум не смог спасти вселенную (1 сезон) [+1 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56708-stjuart-blum-ne-smog-spasti-vselennuju-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "трассамореморе:trassamoremore": {
+   "https://ultradox.onl/hd/2002-x-dup-trassa.html#h=00010000": {
+    "_sn": "трассамореморе",
+    "_so": "trassamoremore",
+    "createTime": "\u003ctoday 10:06\u003e",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007D2\u0026xl=21648023723\u0026dn=Trassa.more.more.2026O.TELECINE.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce",
+    "name": "\"Трасса «Море - море»\"",
+    "originalname": "Trassa more more",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 1,
+    "size": 21646635171,
+    "sizeName": "20.16 GB",
+    "title": "\"Трасса «Море - море»\" (2026) (Оригинал) [Telecine] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2002-x-dup-trassa.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2002-x-dup-trassa.html#h=00020000": {
+    "_sn": "трассамореморе",
+    "_so": "trassamoremore",
+    "createTime": "\u003ctoday 10:06\u003e",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007d2\u0026xl=1079110533\u0026dn=Trassa.more.more.2026O.TELECINE.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "\"Трасса «Море - море»\"",
+    "originalname": "Trassa more more",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2026,
+    "sid": 1,
+    "size": 1073741824,
+    "sizeName": "1.00 GB",
+    "title": "\"Трасса «Море - море»\" (2026) (Оригинал) [Telecine]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2002-x-dup-trassa.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "триганнаблюдаязазвездами:trigun": {
+   "https://ultradox.onl/anime/4001-trigun.html#h=00010000": {
+    "_sn": "триганнаблюдаязазвездами",
+    "_so": "trigun",
+    "createTime": "\u003cyesterday 06:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0001000000000000000000000000000000000fa1\u0026xl=4001012003\u0026dn=trigun.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Триган: Наблюдая за звёздами",
+    "originalname": "trigun",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "size": 4005057003,
+    "sizeName": "3.73 GB",
+    "title": "Триган: Наблюдая за звёздами (2 сезон) [+12 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4001-trigun.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/anime/4001-trigun.html#h=00020000": {
+    "_sn": "триганнаблюдаязазвездами",
+    "_so": "trigun",
+    "createTime": "\u003cyesterday 06:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0002000000000000000000000000000000000fa1\u0026xl=28007\u0026dn=trigun.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Триган: Наблюдая за звёздами",
+    "originalname": "trigun",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "27.35 KB",
+    "title": "Триган: Наблюдая за звёздами (2 сезон) [+12 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/anime/4001-trigun.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "укрытие:ukrytie3sezon": {
+   "https://ultradox.onl/serial-hd/56307-ukrytie-3-sezon.html#h=00010000": {
+    "_sn": "укрытие",
+    "_so": "ukrytie3sezon",
+    "createTime": "\u003cyesterday 06:47\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dbf3\u0026xl=56307168921\u0026dn=ukrytie.3.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Укрытие",
+    "originalname": "ukrytie 3 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 56307021250,
+    "sizeName": "52.44 GB",
+    "title": "Укрытие (3 сезон) [+4 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56307-ukrytie-3-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56307-ukrytie-3-sezon.html#h=00020000": {
+    "_sn": "укрытие",
+    "_so": "ukrytie3sezon",
+    "createTime": "\u003cyesterday 06:47\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dbf3\u0026xl=394149\u0026dn=ukrytie.3.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Укрытие",
+    "originalname": "ukrytie 3 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "sizeName": "384.91 KB",
+    "title": "Укрытие (3 сезон) [+4 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56307-ukrytie-3-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "умница:umnica1sezon": {
+   "https://ultradox.onl/serial-hd/56706-umnica-1-sezon.html#h=00010000": {
+    "_sn": "умница",
+    "_so": "umnica1sezon",
+    "createTime": "\u003cyesterday 10:23\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd82\u0026xl=56706170118\u0026dn=umnica.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Умница",
+    "originalname": "umnica 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56704305725,
+    "sizeName": "52.81 GB",
+    "title": "Умница (1 сезон) [+2 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56706-umnica-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56706-umnica-1-sezon.html#h=00020000": {
+    "_sn": "умница",
+    "_so": "umnica1sezon",
+    "createTime": "\u003cyesterday 10:23\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd82\u0026xl=396942\u0026dn=umnica.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Умница",
+    "originalname": "umnica 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.64 KB",
+    "title": "Умница (1 сезон) [+2 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56706-umnica-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "фильмсжирнымсловомamp:nbsp": {
+   "https://ultradox.onl/hd/2021-nbsp.html#h=00010000": {
+    "_sn": "фильмсжирнымсловомamp",
+    "_so": "nbsp",
+    "createTime": "2026-03-03T09:10:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e5\u0026xl=2021006063\u0026dn=nbsp.2025.D.BDRip.1O8Op.mkv.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Фильм с жирным словом \u0026amp;",
+    "originalname": "nbsp",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2021,
+    "sid": 1,
+    "size": 2018634629,
+    "sizeName": "1.88 GB",
+    "title": "Фильм с жирным словом \u0026amp; (2021) [HDRip] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2021-nbsp.html#h=00010000",
+    "videotype": "sdr"
+   },
+   "https://ultradox.onl/hd/2021-nbsp.html#h=00020000": {
+    "_sn": "фильмсжирнымсловомamp",
+    "_so": "nbsp",
+    "createTime": "2026-03-03T09:10:00Z",
+    "magnet": "magnet:?xt=urn:btih:00020000000000000000000000000000000007e5\u0026xl=14147\u0026dn=nbsp.2025.D.BDRip.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Фильм с жирным словом \u0026amp;",
+    "originalname": "nbsp",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2021,
+    "sid": 1,
+    "sizeName": "13.82 KB",
+    "title": "Фильм с жирным словом \u0026amp; (2021) [HDRip] [BDRip]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2021-nbsp.html#h=00020000",
+    "videotype": "sdr"
+   }
+  },
+  "частитела:bodyparts": {
+   "https://ultradox.onl/hd/2018-x-ts-chasti.html#h=00010000": {
+    "_sn": "частитела",
+    "_so": "bodyparts",
+    "createTime": "2026-03-03T09:07:00Z",
+    "magnet": "magnet:?xt=urn:btih:00010000000000000000000000000000000007e2\u0026xl=734003200\u0026dn=Body.PARTS.2024.avi.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Части тела",
+    "originalname": "Body PARTS",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "size": 734003200,
+    "sizeName": "700.00 MB",
+    "title": "Части тела (2024) [TS]",
+    "trackerName": "ultradox",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/hd/2018-x-ts-chasti.html#h=00010000",
+    "videotype": "sdr"
+   }
+  },
+  "шугар:shugar2sezon": {
+   "https://ultradox.onl/serial-hd/56046-shugar-2-sezon.html#h=00010000": {
+    "_sn": "шугар",
+    "_so": "shugar2sezon",
+    "createTime": "\u003cyesterday 06:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000daee\u0026xl=56046168138\u0026dn=shugar.2.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Шугар",
+    "originalname": "shugar 2 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "size": 56049323212,
+    "sizeName": "52.20 GB",
+    "title": "Шугар (2 сезон) [+6 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56046-shugar-2-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56046-shugar-2-sezon.html#h=00020000": {
+    "_sn": "шугар",
+    "_so": "shugar2sezon",
+    "createTime": "\u003cyesterday 06:29\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000daee\u0026xl=392322\u0026dn=shugar.2.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Шугар",
+    "originalname": "shugar 2 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "383.13 KB",
+    "title": "Шугар (2 сезон) [+6 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56046-shugar-2-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "эйфория:euphoria": {
+   "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=0474f44b": {
+    "_sn": "эйфория",
+    "_so": "euphoria",
+    "createTime": "\u003ctoday 10:06\u003e",
+    "ffprobe_tryingdata": 0,
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:0474F44B58FBEC31EC145D610A74488A8231F214\u0026xl=21648023723\u0026dn=Euphoria.US.S03.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce\u0026tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+    "name": "Эйфория",
+    "originalname": "Euphoria",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 21646635171,
+    "sizeName": "20.16 GB",
+    "title": "Эйфория (3 сезон) [+10 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=0474f44b",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=19ca78e9": {
+    "_sn": "эйфория",
+    "_so": "euphoria",
+    "createTime": "\u003ctoday 10:06\u003e",
+    "ffprobe_tryingdata": 0,
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:19CA78E954B198C8C86D5B7F76CF1AA625514E3E\u0026xl=8619991040\u0026dn=Euphoria.US.S03.400p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce\u0026tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+    "name": "Эйфория",
+    "originalname": "Euphoria",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2026,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 8622146846,
+    "sizeName": "8.03 GB",
+    "title": "Эйфория (3 сезон) [+10 серия] [Ultradox] [400p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=19ca78e9",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=e8946656": {
+    "_sn": "эйфория",
+    "_so": "euphoria",
+    "createTime": "\u003ctoday 10:06\u003e",
+    "ffprobe_tryingdata": 0,
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:E89466561ABC2312894F75D39E6783D4712FA0E4\u0026xl=13940626498\u0026dn=Euphoria.US.S03.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce\u0026tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+    "name": "Эйфория",
+    "originalname": "Euphoria",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2026,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 13937168875,
+    "sizeName": "12.98 GB",
+    "title": "Эйфория (3 сезон) [+10 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/54741-jejforija-3-sezon.html#h=e8946656",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  },
+  "ягамиэйкоотделпоборьбесорганизованнойпреступностью:jagamijejkootdelpoborbesorganizovannojprestupnostju1sezon": {
+   "https://ultradox.onl/serial-hd/56686-jagami-jejko-otdel-po-borbe-s-organizovannoj-prestupnostju-1-sezon.html#h=00010000": {
+    "_sn": "ягамиэйкоотделпоборьбесорганизованнойпреступностью",
+    "_so": "jagamijejkootdelpoborbesorganizovannojprestupnostju1sezon",
+    "createTime": "2026-07-23T18:40:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000100000000000000000000000000000000dd6e\u0026xl=56686170058\u0026dn=jagami.jejko.otdel.po.borbe.s.organizovannoj.prestupnostju.1.sezon.S01.1080p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Ягами Эйко: Отдел по борьбе с организованной преступностью",
+    "originalname": "jagami jejko otdel po borbe s organizovannoj prestupnostju 1 sezon",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "size": 56682830888,
+    "sizeName": "52.79 GB",
+    "title": "Ягами Эйко: Отдел по борьбе с организованной преступностью (1 сезон) [+2 серия] [Ultradox] [1080p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56686-jagami-jejko-otdel-po-borbe-s-organizovannoj-prestupnostju-1-sezon.html#h=00010000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   },
+   "https://ultradox.onl/serial-hd/56686-jagami-jejko-otdel-po-borbe-s-organizovannoj-prestupnostju-1-sezon.html#h=00020000": {
+    "_sn": "ягамиэйкоотделпоборьбесорганизованнойпреступностью",
+    "_so": "jagamijejkootdelpoborbesorganizovannojprestupnostju1sezon",
+    "createTime": "2026-07-23T18:40:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:000200000000000000000000000000000000dd6e\u0026xl=396802\u0026dn=jagami.jejko.otdel.po.borbe.s.organizovannoj.prestupnostju.1.sezon.S01.720p.Ru.Ultradox.torrent\u0026tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce",
+    "name": "Ягами Эйко: Отдел по борьбе с организованной преступностью",
+    "originalname": "jagami jejko otdel po borbe s organizovannoj prestupnostju 1 sezon",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2025,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "387.50 KB",
+    "title": "Ягами Эйко: Отдел по борьбе с организованной преступностью (1 сезон) [+2 серия] [Ultradox] [720p]",
+    "trackerName": "ultradox",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://ultradox.onl/serial-hd/56686-jagami-jejko-otdel-po-borbe-s-organizovannoj-prestupnostju-1-sezon.html#h=00020000",
+    "videotype": "sdr",
+    "voices": [
+     "Ultradox"
+    ]
+   }
+  }
+ },
+ "first": {
+  "added": 79,
+  "by_category": {
+   "anime": 10,
+   "hd": 28,
+   "rufilm": 4,
+   "serial-hd": 37,
+   "webrips": 0
+  },
+  "failed": 0,
+  "fetched": 79,
+  "skipped": 0,
+  "status": "ok",
+  "updated": 0
+ },
+ "firstLog": [
+  "/serial-hd/",
+  "/serial-hd/54741-jejforija-3-sezon.html",
+  "/serial-hd/56716-obschestvennye-raboty-1-sezon.html",
+  "/serial-hd/55681-gubka-bob-kvadratnye-shtany-17-sezon.html",
+  "/serial-hd/56213-zhizn-larri-i-stremlenie-k-neschastju-pochti-istorija-ameriki-1-sezon.html",
+  "/serial-hd/56324-strannoe-istorii-dzjundzi-ito-dlja-bessonnyh-nochej-1-sezon.html",
+  "/serial-hd/56206-agent-kim-snova-v-dele-menedzher-kim-1-sezon.html",
+  "/serial-hd/54190-rassekrechennye-tajny-s-djevidom-duhovny-2-sezon.html",
+  "/serial-hd/55902-zemlja-bitva-za-zhizn-1-sezon.html",
+  "/serial-hd/56709-vo-vse-tjazhkie-medvedi-1-sezon.html",
+  "/serial-hd/55900-vlast-v-nochnom-gorode-kniga-tretja-junost-kjenena-5-sezon.html",
+  "/serial-hd/56706-umnica-1-sezon.html",
+  "/serial-hd/56705-leto-1985-svartan-1-sezon.html",
+  "/serial-hd/56708-stjuart-blum-ne-smog-spasti-vselennuju-1-sezon.html",
+  "/serial-hd/55773-mys-straha-1-sezon.html",
+  "/serial-hd/56307-ukrytie-3-sezon.html",
+  "/serial-hd/56046-shugar-2-sezon.html",
+  "/serial-hd/56686-jagami-jejko-otdel-po-borbe-s-organizovannoj-prestupnostju-1-sezon.html",
+  "/serial-hd/56685-igra-na-vylet-1-sezon.html",
+  "/hd/",
+  "/hd/2001-ip-man.html",
+  "/hd/2002-x-dup-trassa.html",
+  "/hd/2003-astrid.html",
+  "/hd/2004-motor-siti.html",
+  "/hd/2007-x-noyear-bez-zapjatoj.html",
+  "/hd/2024-odna-cifra.html",
+  "/hd/2025-probely.html",
+  "/hd/2011-absolute.html",
+  "/hd/2012-x-404.html",
+  "/hd/2013-x-503.html",
+  "/hd/2014-x-nomagnet.html",
+  "/hd/2015-x-escaped.html",
+  "/hd/2016-x-cut.html",
+  "/hd/2017-x-tiny.html",
+  "/hd/2018-x-ts-chasti.html",
+  "/hd/2020-only-span.html",
+  "/hd/2021-nbsp.html",
+  "/hd/2022-x-quality-in-title.html",
+  "/hd/2023-x-dup-again.html",
+  "/rufilm/",
+  "/rufilm/3001-svoja-v-dosku.html",
+  "/rufilm/3002-brat.html",
+  "/camrip/",
+  "/webrips/",
+  "/anime/",
+  "/anime/4001-trigun.html",
+  "/anime/4002-x-noyear-pulja.html",
+  "/anime/4003-x-noorig.html",
+  "/anime/4004-dva-sezona.html",
+  "/anime/4005-probely-v-sezone.html"
+ ],
+ "forced": "ok",
+ "freshAll": "ok",
+ "freshLatest": "anime - 1\nhd - 1\nrufilm - 1\nserial-hd - 1\nserial-hd - 2\n",
+ "freshTasks": {
+  "anime": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "hd": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "rufilm": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "serial-hd": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 3,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "webrips": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 3,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 4,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 5,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 6,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 7,
+    "parseAllFailCount": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ]
+ },
+ "headers": {
+  "front": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+   "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+   "Cache-Control": "no-cache",
+   "Pragma": "no-cache",
+   "Referer": "https://www.google.com/",
+   "Sec-Fetch-Dest": "document",
+   "Sec-Fetch-Mode": "navigate",
+   "Sec-Fetch-Site": "cross-site",
+   "Sec-Fetch-User": "?1",
+   "Upgrade-Insecure-Requests": "1",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0"
+  },
+  "mirror": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+   "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+   "Cache-Control": "no-cache",
+   "Pragma": "no-cache",
+   "Referer": "https://www.google.com/",
+   "Sec-Fetch-Dest": "document",
+   "Sec-Fetch-Mode": "navigate",
+   "Sec-Fetch-Site": "cross-site",
+   "Sec-Fetch-User": "?1",
+   "Upgrade-Insecure-Requests": "1",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0"
+  }
+ },
+ "missing": {
+  "added": 0,
+  "by_category": null,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "config missing",
+  "updated": 0
+ },
+ "page2": {
+  "added": 2,
+  "by_category": {
+   "anime": 0,
+   "serial-hd": 5
+  },
+  "failed": 0,
+  "fetched": 5,
+  "skipped": 0,
+  "status": "ok",
+  "updated": 3
+ },
+ "parsealltask": "ok",
+ "parselatest": "anime - 1\nhd - 1\nrufilm - 1\nserial-hd - 1\nserial-hd - 2\n",
+ "requests": {
+  "first": {
+   "detail": 44,
+   "front": 49,
+   "listing": 6
+  },
+  "forced": {
+   "detail": 46,
+   "front": 61,
+   "listing": 16
+  },
+  "freshAll": {
+   "detail": 46,
+   "front": 66,
+   "listing": 21
+  },
+  "freshLatest": {
+   "detail": 46,
+   "front": 64,
+   "listing": 19
+  },
+  "page2": {
+   "detail": 2,
+   "front": 8,
+   "listing": 6
+  },
+  "parsealltask": {
+   "detail": 0,
+   "front": 9,
+   "listing": 9
+  },
+  "parselatest": {
+   "detail": 46,
+   "front": 54,
+   "listing": 9
+  },
+  "second": {
+   "detail": 44,
+   "front": 49,
+   "listing": 6
+  },
+  "updatetasksparse": {
+   "detail": 0,
+   "front": 6,
+   "listing": 6
+  }
+ },
+ "second": {
+  "added": 0,
+  "by_category": {
+   "anime": 10,
+   "hd": 28,
+   "rufilm": 4,
+   "serial-hd": 37,
+   "webrips": 0
+  },
+  "failed": 0,
+  "fetched": 79,
+  "skipped": 79,
+  "status": "ok",
+  "updated": 0
+ },
+ "tasks": {
+  "anime": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "hd": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "nerufilm": [
+   {
+    "page": 1,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ],
+  "rufilm": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "serial-hd": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 3,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   }
+  ],
+  "webrips": [
+   {
+    "page": 1,
+    "parseAllCycleId": "\u003ccycle\u003e",
+    "updateTime": "\u003ctoday\u003e"
+   },
+   {
+    "page": 2,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 3,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 4,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 5,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 6,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 7,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   },
+   {
+    "page": 9,
+    "parseAllFailCount": 2,
+    "updateTime": "0001-01-01T00:00:00"
+   }
+  ]
+ },
+ "updatetasksparse": "{\"status\":\"ok\",\"tasks\":{\"anime\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":2}],\"hd\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":2}],\"nerufilm\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1}],\"rufilm\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1}],\"serial-hd\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":2},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":3}],\"webrips\":[{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":1},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":2},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":3},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":4},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":5},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":6},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":7},{\"updateTime\":\"0001-01-01T00:00:00\",\"page\":9}]}}\n"
+}

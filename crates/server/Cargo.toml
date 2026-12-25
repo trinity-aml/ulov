@@ -1,0 +1,40 @@
+[package]
+name = "ulov-server"
+description = "HTTP-сервер Ulov: Jackett JSON, Torznab XML, Prowlarr REST и /api/v1.0 — совместимо с jacred-go"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "ulov"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+flate2 = "1.1.11"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+ulov-config = { path = "../config" }
+ulov-cron = { path = "../cron" }
+ulov-fetch = { path = "../fetch" }
+ulov-filedb = { path = "../filedb" }
+ulov-tracks = { path = "../tracks" }
+jiff = "1.1.1"
+md-5 = "0.11.0"
+regex = "1.13.2"
+serde.workspace = true
+serde_json.workspace = true
+socket2 = "0.6.7"
+tar = "0.4"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "signal", "time", "fs"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+wreq = { version = "0.16.5", features = ["gzip", "stream"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+mimalloc = { version = "0.1.52", default-features = false }
+
+[dev-dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio", "query"] }
+sha2 = "0.10"
+tempfile = "3.27.0"

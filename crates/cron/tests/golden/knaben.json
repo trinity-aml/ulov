@@ -1,0 +1,3753 @@
+{
+ "array": {
+  "code": 500,
+  "error": "json: cannot unmarshal array into Go value of type knaben.apiResponse",
+  "status": "error"
+ },
+ "badjson": {
+  "code": 500,
+  "error": "unexpected end of JSON input",
+  "status": "error"
+ },
+ "bigint": {
+  "code": 500,
+  "error": "json: cannot unmarshal number 9223372036854775808 into Go struct field hit.hits.bytes of type int64",
+  "status": "error"
+ },
+ "bom": {
+  "code": 500,
+  "error": "invalid character 'ï' looking for beginning of value",
+  "status": "error"
+ },
+ "buckets": {
+  "1080p:1080p": {
+   "https://knaben.example/d/k34": {
+    "_sn": "1080p",
+    "_so": "1080p",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:3d86e318e0cb5aaf3c9a677df119f46bc975cc2b\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "1080p",
+    "originalname": "1080p",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "1080p - (2019) Remux | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k34"
+   },
+   "https://knaben.example/d/k40": {
+    "_sn": "1080p",
+    "_so": "1080p",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b9ec91934258b22f0f4f864984a5e80fc9c4fcd1\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "1080p",
+    "originalname": "1080p",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "1080p 2020 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k40"
+   }
+  },
+  "1080pwebdl:1080pwebdl": {
+   "https://knaben.example/d/k08": {
+    "_sn": "1080pwebdl",
+    "_so": "1080pwebdl",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:54211d1ecfff724f85d577ed48d7677d1eddd331\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "1080p WEB-DL",
+    "originalname": "1080p WEB-DL",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "1080p WEB-DL | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k08"
+   }
+  },
+  "2020:2020": {
+   "https://knaben.example/d/k36": {
+    "_sn": "2020",
+    "_so": "2020",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b4b79310f476ababb0f0c2e11df046a64229b16e\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "2020",
+    "originalname": "2020",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "2020 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k36"
+   }
+  },
+  "2020началосгода:2020началосгода": {
+   "https://knaben.example/d/k05": {
+    "_sn": "2020началосгода",
+    "_so": "2020началосгода",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c6d45509e9998538936d212778795f1b393a9e0f\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "(2020) Начало с года",
+    "originalname": "(2020) Начало с года",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "(2020) Начало с года 1080p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k05"
+   }
+  },
+  "ab:ab": {
+   "https://knaben.example/d/k28": {
+    "_sn": "ab",
+    "_so": "ab",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:02afd3d989a7bdb1c6a6c9bc875df7c0ffdb22cb\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "A B",
+    "originalname": "A B",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "A|B 2020 x264 aac | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k28"
+   }
+  },
+  "anime:anime": {
+   "https://knaben.example/d/k16": {
+    "_sn": "anime",
+    "_so": "anime",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:9ad3b27c39aa9b449afb1eadfc29f0ad292446c9\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Anime ()",
+    "originalname": "Anime ()",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Anime E05 [SubsPlease] (1080p) | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k16"
+   }
+  },
+  "bladerunner:bladerunner": {
+   "https://knaben.example/d/k35": {
+    "_sn": "bladerunner",
+    "_so": "bladerunner",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:061a7176f7590f4c534cecf9d4ee8752869ec057\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Blade Runner",
+    "originalname": "Blade Runner",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2049,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Blade Runner 2049 2017 1080p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k35"
+   }
+  },
+  "casefoldfields:casefoldfields": {
+   "https://knaben.example/d/x01": {
+    "_sn": "casefoldfields",
+    "_so": "casefoldfields",
+    "createTime": "2022-02-02T02:02:02Z",
+    "magnet": "magnet:?xt=urn:btih:12fa1a97f2ad211ac9562df2cd54f4d9d4b4c12d",
+    "name": "Case Fold Fields",
+    "originalname": "Case Fold Fields",
+    "quality": 1080,
+    "sid": -1,
+    "size": 2048,
+    "sizeName": "0.00 Mb",
+    "title": "Case Fold Fields | Nyaa",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-02-02T02:02:02Z",
+    "url": "https://knaben.example/d/x01"
+   }
+  },
+  "catempty:catempty": {
+   "https://knaben.example/d/c01": {
+    "_sn": "catempty",
+    "_so": "catempty",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:64ca51e479a19a4b2a1c218a83ab45d9886aa845\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Empty",
+    "originalname": "Cat Empty",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Empty | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie",
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c01"
+   }
+  },
+  "catmoviefirst:catmoviefirst": {
+   "https://knaben.example/d/c05": {
+    "_sn": "catmoviefirst",
+    "_so": "catmoviefirst",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:fea469996add1fb28d7d5505a97b946cd8bdb0af\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Movie First",
+    "originalname": "Cat Movie First",
+    "pir": 3,
+    "quality": 720,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Movie First | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c05"
+   }
+  },
+  "catnull:catnull": {
+   "https://knaben.example/d/c02": {
+    "_sn": "catnull",
+    "_so": "catnull",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:73be28f313c9ae72ac2377e4b206d51f3b00c1e5\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Null",
+    "originalname": "Cat Null",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Null | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie",
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c02"
+   }
+  },
+  "catother:catother": {
+   "https://knaben.example/d/c04": {
+    "_sn": "catother",
+    "_so": "catother",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:f75af5631a1a27adb831d18da133a5226ec2019e\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Other",
+    "originalname": "Cat Other",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Other | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie",
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c04"
+   }
+  },
+  "catserial4k:catserial4k": {
+   "https://knaben.example/d/c06": {
+    "_sn": "catserial4k",
+    "_so": "catserial4k",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:3da5d9235596bd27eaa6e5a3d68bcb7a5947f735\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Serial 4K",
+    "originalname": "Cat Serial 4K",
+    "pir": 3,
+    "quality": 2160,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Serial 4K | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c06"
+   }
+  },
+  "catskipunknown:catskipunknown": {
+   "https://knaben.example/d/c03": {
+    "_sn": "catskipunknown",
+    "_so": "catskipunknown",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6ee838c8bde913ae61f3ba436a116f5430989bf3\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Cat Skip Unknown",
+    "originalname": "Cat Skip Unknown",
+    "pir": 3,
+    "quality": 720,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Cat Skip Unknown | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/c03"
+   }
+  },
+  "datecomma:datecomma": {
+   "https://knaben.example/d/d09": {
+    "_sn": "datecomma",
+    "_so": "datecomma",
+    "createTime": "2024-05-01T10:00:00.5Z",
+    "magnet": "magnet:?xt=urn:btih:5b12c4089b31a197961bffec55580904a6b148a6\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Comma",
+    "originalname": "Date Comma",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Comma | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-05-01T10:00:00.25Z",
+    "url": "https://knaben.example/d/d09"
+   }
+  },
+  "datefeb30:datefeb30": {
+   "https://knaben.example/d/d05": {
+    "_sn": "datefeb30",
+    "_so": "datefeb30",
+    "createTime": "2024-02-29T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5ddb7e52fcc761037916cd506dffef60b1207f30\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Feb30",
+    "originalname": "Date Feb30",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Feb30 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-02-29T00:00:00Z",
+    "url": "https://knaben.example/d/d05"
+   }
+  },
+  "datefromlastseen:datefromlastseen": {
+   "https://knaben.example/d/d02": {
+    "_sn": "datefromlastseen",
+    "_so": "datefromlastseen",
+    "createTime": "2024-03-02T11:00:00.123456789Z",
+    "magnet": "magnet:?xt=urn:btih:989a92e2c1d861eda8d0f12bb37fa8f569ffc0be\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date From LastSeen",
+    "originalname": "Date From LastSeen",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date From LastSeen | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00.123456789Z",
+    "url": "https://knaben.example/d/d02"
+   }
+  },
+  "datehour24:datehour24": {
+   "https://knaben.example/d/d07": {
+    "_sn": "datehour24",
+    "_so": "datehour24",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:1c2062f6a772c086b7cfad1c65c5ca0949c8a74c\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Hour24",
+    "originalname": "Date Hour24",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Hour24 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/d07"
+   }
+  },
+  "datejunk:datejunk": {
+   "https://knaben.example/d/d11": {
+    "_sn": "datejunk",
+    "_so": "datejunk",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:4b545c999c3351c2daeb425c67555b2e3a381323\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Junk",
+    "originalname": "Date Junk",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Junk | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/d11"
+   }
+  },
+  "datenolastseen:datenolastseen": {
+   "https://knaben.example/d/d10": {
+    "_sn": "datenolastseen",
+    "_so": "datenolastseen",
+    "createTime": "2023-07-07T07:07:07Z",
+    "magnet": "magnet:?xt=urn:btih:6abde3b42ab3528d664a6f34d76fd0ac32bbc786\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date No LastSeen",
+    "originalname": "Date No LastSeen",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date No LastSeen | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2023-07-07T07:07:07Z",
+    "url": "https://knaben.example/d/d10"
+   }
+  },
+  "datenone:datenone": {
+   "https://knaben.example/d/d03": {
+    "_sn": "datenone",
+    "_so": "datenone",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:20a473cdfcf90ce9758cf8811daf97d201904c5c\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date None",
+    "originalname": "Date None",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date None | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/d03"
+   }
+  },
+  "dateoffset:dateoffset": {
+   "https://knaben.example/d/d01": {
+    "_sn": "dateoffset",
+    "_so": "dateoffset",
+    "createTime": "2024-03-01T07:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2fab3f1c4a222fadefe6a84b57288bd3e45af98d\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Offset",
+    "originalname": "Date Offset",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Offset | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/d01"
+   }
+  },
+  "dateonedigithour:dateonedigithour": {
+   "https://knaben.example/d/d06": {
+    "_sn": "dateonedigithour",
+    "_so": "dateonedigithour",
+    "createTime": "2024-05-01T01:02:03Z",
+    "magnet": "magnet:?xt=urn:btih:1d9020e9448b998bb4f364694e5537f52886d654\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date One Digit Hour",
+    "originalname": "Date One Digit Hour",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date One Digit Hour | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-05-02T07:08:09Z",
+    "url": "https://knaben.example/d/d06"
+   }
+  },
+  "dateonly:dateonly": {
+   "https://knaben.example/d/d04": {
+    "_sn": "dateonly",
+    "_so": "dateonly",
+    "createTime": "2024-01-02T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6048096e9f269b4791e5c84ddac99546126910f7\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Only",
+    "originalname": "Date Only",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Only | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-01-03T04:05:06Z",
+    "url": "https://knaben.example/d/d04"
+   }
+  },
+  "dateyearzero:dateyearzero": {
+   "https://knaben.example/d/d08": {
+    "_sn": "dateyearzero",
+    "_so": "dateyearzero",
+    "createTime": "-0001-12-31T23:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0254d44639a5dcfa8a427ad0c8160dc639efba56\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Date Year Zero",
+    "originalname": "Date Year Zero",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Date Year Zero | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2023-01-01T00:00:00Z",
+    "url": "https://knaben.example/d/d08"
+   }
+  },
+  "doctorwho:doctorwho": {
+   "https://knaben.example/d/k32": {
+    "_sn": "doctorwho",
+    "_so": "doctorwho",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:45ef47910de1174a72e7f187783fcf2daf512307\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Doctor Who",
+    "originalname": "Doctor Who",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2005,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Doctor Who (2005) Season 13 Flux 1080p | TPB",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k32"
+   }
+  },
+  "duneparttwouhdhdma71fgt:duneparttwouhdhdma71fgt": {
+   "https://knaben.example/d/k02": {
+    "_sn": "duneparttwouhdhdma71fgt",
+    "_so": "duneparttwouhdhdma71fgt",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:eeb1906cb4f5e5f99182299b1521c41b68466625\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Dune Part Two UHD -HD MA 7 1-FGT",
+    "originalname": "Dune Part Two UHD -HD MA 7 1-FGT",
+    "pir": 3,
+    "quality": 2160,
+    "relased": 2024,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Dune.Part.Two.2024.2160p.UHD.BluRay.x265.10bit.HDR.DTS-HD.MA.7.1-FGT | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k02"
+   }
+  },
+  "dupfirst:dupfirst": {
+   "https://knaben.example/d/y01": {
+    "_sn": "dupfirst",
+    "_so": "dupfirst",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:584479e55e539ffbd08f6a69c0d944022acc8683\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Dup First",
+    "originalname": "Dup First",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 77,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Dup First | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/y01"
+   }
+  },
+  "dupsecondrenamed:dupsecondrenamed": {
+   "https://knaben.example/d/y02": {
+    "_sn": "dupsecondrenamed",
+    "_so": "dupsecondrenamed",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5f20fc2a7c150b6d52c190067801b910f0fec513\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Dup Second Renamed",
+    "originalname": "Dup Second Renamed",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Dup Second Renamed | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/y02"
+   }
+  },
+  "film:film": {
+   "https://knaben.example/d/k37": {
+    "_sn": "film",
+    "_so": "film",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6b8abeac8ca141ea29633e4020c9f53dff9601f1\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Film",
+    "originalname": "Film",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2015,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Film Sub ESub (2015) | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k37"
+   },
+   "https://knaben.example/d/k42": {
+    "_sn": "film",
+    "_so": "film",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:02d9614f876c8a0351313ddae4e025e8c071e6ce\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Film",
+    "originalname": "Film",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2016,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Film 10bit-HDR 2016 HDR | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k42"
+   }
+  },
+  "full0a:full0a": {
+   "https://knaben.example/full/0/A": {
+    "_sn": "full0a",
+    "_so": "full0a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4130",
+    "name": "Full 0 A",
+    "originalname": "Full 0 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 0 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/0/A"
+   }
+  },
+  "full0b:full0b": {
+   "https://knaben.example/full/0/B": {
+    "_sn": "full0b",
+    "_so": "full0b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4230",
+    "name": "Full 0 B",
+    "originalname": "Full 0 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 0 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/0/B"
+   }
+  },
+  "full11a:full11a": {
+   "https://knaben.example/full/11/A": {
+    "_sn": "full11a",
+    "_so": "full11a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413131",
+    "name": "Full 11 A",
+    "originalname": "Full 11 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 11 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/11/A"
+   }
+  },
+  "full11b:full11b": {
+   "https://knaben.example/full/11/B": {
+    "_sn": "full11b",
+    "_so": "full11b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423131",
+    "name": "Full 11 B",
+    "originalname": "Full 11 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 11 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/11/B"
+   }
+  },
+  "full13a:full13a": {
+   "https://knaben.example/full/13/A": {
+    "_sn": "full13a",
+    "_so": "full13a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413133",
+    "name": "Full 13 A",
+    "originalname": "Full 13 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 13 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/13/A"
+   }
+  },
+  "full13b:full13b": {
+   "https://knaben.example/full/13/B": {
+    "_sn": "full13b",
+    "_so": "full13b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423133",
+    "name": "Full 13 B",
+    "originalname": "Full 13 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 13 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/13/B"
+   }
+  },
+  "full15a:full15a": {
+   "https://knaben.example/full/15/A": {
+    "_sn": "full15a",
+    "_so": "full15a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413135",
+    "name": "Full 15 A",
+    "originalname": "Full 15 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 15 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/15/A"
+   }
+  },
+  "full15b:full15b": {
+   "https://knaben.example/full/15/B": {
+    "_sn": "full15b",
+    "_so": "full15b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423135",
+    "name": "Full 15 B",
+    "originalname": "Full 15 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 15 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/15/B"
+   }
+  },
+  "full17a:full17a": {
+   "https://knaben.example/full/17/A": {
+    "_sn": "full17a",
+    "_so": "full17a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413137",
+    "name": "Full 17 A",
+    "originalname": "Full 17 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 17 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/17/A"
+   }
+  },
+  "full17b:full17b": {
+   "https://knaben.example/full/17/B": {
+    "_sn": "full17b",
+    "_so": "full17b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423137",
+    "name": "Full 17 B",
+    "originalname": "Full 17 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 17 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/17/B"
+   }
+  },
+  "full19a:full19a": {
+   "https://knaben.example/full/19/A": {
+    "_sn": "full19a",
+    "_so": "full19a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413139",
+    "name": "Full 19 A",
+    "originalname": "Full 19 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 19 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/19/A"
+   }
+  },
+  "full19b:full19b": {
+   "https://knaben.example/full/19/B": {
+    "_sn": "full19b",
+    "_so": "full19b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423139",
+    "name": "Full 19 B",
+    "originalname": "Full 19 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 19 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/19/B"
+   }
+  },
+  "full21a:full21a": {
+   "https://knaben.example/full/21/A": {
+    "_sn": "full21a",
+    "_so": "full21a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413231",
+    "name": "Full 21 A",
+    "originalname": "Full 21 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 21 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/21/A"
+   }
+  },
+  "full21b:full21b": {
+   "https://knaben.example/full/21/B": {
+    "_sn": "full21b",
+    "_so": "full21b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423231",
+    "name": "Full 21 B",
+    "originalname": "Full 21 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 21 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/21/B"
+   }
+  },
+  "full23a:full23a": {
+   "https://knaben.example/full/23/A": {
+    "_sn": "full23a",
+    "_so": "full23a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:413233",
+    "name": "Full 23 A",
+    "originalname": "Full 23 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 23 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/23/A"
+   }
+  },
+  "full23b:full23b": {
+   "https://knaben.example/full/23/B": {
+    "_sn": "full23b",
+    "_so": "full23b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:423233",
+    "name": "Full 23 B",
+    "originalname": "Full 23 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 23 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/23/B"
+   }
+  },
+  "full3a:full3a": {
+   "https://knaben.example/full/-3/A": {
+    "_sn": "full3a",
+    "_so": "full3a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:412d33",
+    "name": "Full -3 A",
+    "originalname": "Full -3 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full -3 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/-3/A"
+   }
+  },
+  "full3b:full3b": {
+   "https://knaben.example/full/-3/B": {
+    "_sn": "full3b",
+    "_so": "full3b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:422d33",
+    "name": "Full -3 B",
+    "originalname": "Full -3 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full -3 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/-3/B"
+   }
+  },
+  "full5a:full5a": {
+   "https://knaben.example/full/5/A": {
+    "_sn": "full5a",
+    "_so": "full5a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4135",
+    "name": "Full 5 A",
+    "originalname": "Full 5 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 5 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/5/A"
+   }
+  },
+  "full5b:full5b": {
+   "https://knaben.example/full/5/B": {
+    "_sn": "full5b",
+    "_so": "full5b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4235",
+    "name": "Full 5 B",
+    "originalname": "Full 5 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 5 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/5/B"
+   }
+  },
+  "full7a:full7a": {
+   "https://knaben.example/full/7/A": {
+    "_sn": "full7a",
+    "_so": "full7a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4137",
+    "name": "Full 7 A",
+    "originalname": "Full 7 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 7 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/7/A"
+   }
+  },
+  "full7b:full7b": {
+   "https://knaben.example/full/7/B": {
+    "_sn": "full7b",
+    "_so": "full7b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4237",
+    "name": "Full 7 B",
+    "originalname": "Full 7 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 7 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/7/B"
+   }
+  },
+  "full9223372036854775806a:full9223372036854775806a": {
+   "https://knaben.example/full/9223372036854775806/A": {
+    "_sn": "full9223372036854775806a",
+    "_so": "full9223372036854775806a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4139323233333732303336383534373735383036",
+    "name": "Full 9223372036854775806 A",
+    "originalname": "Full 9223372036854775806 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 9223372036854775806 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/9223372036854775806/A"
+   }
+  },
+  "full9223372036854775806b:full9223372036854775806b": {
+   "https://knaben.example/full/9223372036854775806/B": {
+    "_sn": "full9223372036854775806b",
+    "_so": "full9223372036854775806b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4239323233333732303336383534373735383036",
+    "name": "Full 9223372036854775806 B",
+    "originalname": "Full 9223372036854775806 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 9223372036854775806 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/9223372036854775806/B"
+   }
+  },
+  "full9223372036854775808a:full9223372036854775808a": {
+   "https://knaben.example/full/-9223372036854775808/A": {
+    "_sn": "full9223372036854775808a",
+    "_so": "full9223372036854775808a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:412d39323233333732303336383534373735383038",
+    "name": "Full -9223372036854775808 A",
+    "originalname": "Full -9223372036854775808 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full -9223372036854775808 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/-9223372036854775808/A"
+   }
+  },
+  "full9223372036854775808b:full9223372036854775808b": {
+   "https://knaben.example/full/-9223372036854775808/B": {
+    "_sn": "full9223372036854775808b",
+    "_so": "full9223372036854775808b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:422d39323233333732303336383534373735383038",
+    "name": "Full -9223372036854775808 B",
+    "originalname": "Full -9223372036854775808 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full -9223372036854775808 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/-9223372036854775808/B"
+   }
+  },
+  "full9a:full9a": {
+   "https://knaben.example/full/9/A": {
+    "_sn": "full9a",
+    "_so": "full9a",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4139",
+    "name": "Full 9 A",
+    "originalname": "Full 9 A",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 9 A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/9/A"
+   }
+  },
+  "full9b:full9b": {
+   "https://knaben.example/full/9/B": {
+    "_sn": "full9b",
+    "_so": "full9b",
+    "createTime": "2022-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4239",
+    "name": "Full 9 B",
+    "originalname": "Full 9 B",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Full 9 B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-01-01T00:00:00Z",
+    "url": "https://knaben.example/full/9/B"
+   }
+  },
+  "matrix:matrix": {
+   "https://knaben.example/d/k33": {
+    "_sn": "matrix",
+    "_so": "matrix",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:3b54664fe4c5ef2e01d3c2d7825cf42f407da4fd\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Matrix",
+    "originalname": "Matrix",
+    "pir": 3,
+    "quality": 480,
+    "relased": 1999,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Matrix | 1999 | x | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k33"
+   }
+  },
+  "movie10bit:movie10bit": {
+   "https://knaben.example/d/k12": {
+    "_sn": "movie10bit",
+    "_so": "movie10bit",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b7070201b82c329c8fb3abb45d3636fb794141c7\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Movie 10-bit",
+    "originalname": "Movie 10-bit",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2017,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Movie 10-bit [HDR] 2017 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k12"
+   }
+  },
+  "movie:movie": {
+   "https://knaben.example/d/k11": {
+    "_sn": "movie",
+    "_so": "movie",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5dca0c996846a50b0a5f86e32985f039e14bc772\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Movie",
+    "originalname": "Movie",
+    "pir": 3,
+    "quality": 2160,
+    "relased": 2022,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Movie.2022 HDR10.2160p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k11"
+   }
+  },
+  "movieaac51:movieaac51": {
+   "https://knaben.example/d/k30": {
+    "_sn": "movieaac51",
+    "_so": "movieaac51",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:04726876c37cd7d87c0efa8343f5d3982ec61e02\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Movie AAC5 1",
+    "originalname": "Movie AAC5 1",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2019,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Movie.2019.1080p.WEBRip.x264.AAC5.1-[YTS.MX] | YTS",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k30"
+   }
+  },
+  "moviedolbyvision:moviedolbyvision": {
+   "https://knaben.example/d/k10": {
+    "_sn": "moviedolbyvision",
+    "_so": "moviedolbyvision",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:f527c79294c5f400c126142caade8c021f67da88\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Movie Dolby Vision",
+    "originalname": "Movie Dolby Vision",
+    "pir": 3,
+    "quality": 2160,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Movie Dolby Vision 2160p HDR | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k10"
+   }
+  },
+  "moviename:moviename": {
+   "https://knaben.example/d/k19": {
+    "_sn": "moviename",
+    "_so": "moviename",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b0c93e4d26b9684911e7642e6eeb63df85a56b31\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Movie Name",
+    "originalname": "Movie Name",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2018,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Movie Name 2018-GROUP | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k19"
+   }
+  },
+  "multispaceline:multispaceline": {
+   "https://knaben.example/d/k25": {
+    "_sn": "multispaceline",
+    "_so": "multispaceline",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:22859da6fa1fc9ce9827e5de23dea1bbc07108b9\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Multi Space\nLine",
+    "originalname": "Multi Space\nLine",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Multi\t\tSpace\nLine S01 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k25"
+   }
+  },
+  "name:name": {
+   "https://knaben.example/d/k38": {
+    "_sn": "name",
+    "_so": "name",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:aaf629d9a991011b64b22340064cb8dfd05a8161\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Name",
+    "originalname": "Name",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Name / 1080p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k38"
+   },
+   "https://knaben.example/d/k39": {
+    "_sn": "name",
+    "_so": "name",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:a63dad4a54841497984d1165ddc0c3c491cc5eaf\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Name",
+    "originalname": "Name",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Name- -GRP 2020 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k39"
+   }
+  },
+  "negzero:negzero": {
+   "https://knaben.example/d/x04": {
+    "_sn": "negzero",
+    "_so": "negzero",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:d330a09e6da4768e55dd67f00dea5b8d80fc32fc",
+    "name": "Neg Zero",
+    "originalname": "Neg Zero",
+    "quality": 480,
+    "sizeName": "0.00 Mb",
+    "title": "Neg Zero",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/x04"
+   }
+  },
+  "nineteen1899film:nineteen1899film": {
+   "https://knaben.example/d/k23": {
+    "_sn": "nineteen1899film",
+    "_so": "nineteen1899film",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1f9275b05d3dbbdf87a17cfa991d43bc0963fed6\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Nineteen 1899 Film",
+    "originalname": "Nineteen 1899 Film",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Nineteen 1899 Film | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k23"
+   }
+  },
+  "onlysuffix:onlysuffix": {
+   "https://knaben.example/d/k09": {
+    "_sn": "onlysuffix",
+    "_so": "onlysuffix",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4c49aeb72948e904608a70e6f352f53cb7303aba\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "| only suffix",
+    "originalname": "| only suffix",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "| only suffix | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k09"
+   }
+  },
+  "oppenheimer:oppenheimer": {
+   "https://knaben.example/d/k03": {
+    "_sn": "oppenheimer",
+    "_so": "oppenheimer",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:bb9e2dad7ff5a175e3d624ae970376923e1e2208\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Oppenheimer",
+    "originalname": "Oppenheimer",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2023,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Oppenheimer (2023) [1080p] [YTS.MX]",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k03"
+   }
+  },
+  "paddedmagnet:paddedmagnet": {
+   "https://knaben.example/d/m01": {
+    "_sn": "paddedmagnet",
+    "_so": "paddedmagnet",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0f44ab69b155adcb1e70d04cb915f3be932c2329",
+    "name": "Padded Magnet",
+    "originalname": "Padded Magnet",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Padded Magnet | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/m01"
+   }
+  },
+  "pagesa:pagesa": {
+   "https://knaben.example/d/q01": {
+    "_sn": "pagesa",
+    "_so": "pagesa",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:e5a7be39721c20e985c20a41ef3fcbfcc2a6642a\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages A",
+    "originalname": "Pages A",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q01"
+   }
+  },
+  "pagesb:pagesb": {
+   "https://knaben.example/d/q02": {
+    "_sn": "pagesb",
+    "_so": "pagesb",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:87a167074ea2204717be33b6d5bfd82b16916f93\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages B",
+    "originalname": "Pages B",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages B | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q02"
+   }
+  },
+  "pagesc:pagesc": {
+   "https://knaben.example/d/q03": {
+    "_sn": "pagesc",
+    "_so": "pagesc",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0778acd6aab0bfa3183312a397eff691e5b1e16b\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages C",
+    "originalname": "Pages C",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages C | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q03"
+   }
+  },
+  "pagesd:pagesd": {
+   "https://knaben.example/d/q04": {
+    "_sn": "pagesd",
+    "_so": "pagesd",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:eb52c1b1fc63b43d9de97a40da38e4b75e1461d2\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages D",
+    "originalname": "Pages D",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages D | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q04"
+   }
+  },
+  "pagese:pagese": {
+   "https://knaben.example/d/q05": {
+    "_sn": "pagese",
+    "_so": "pagese",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2c88cb03f85d252842735005dcc9c281bab3f419\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages E",
+    "originalname": "Pages E",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages E | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q05"
+   }
+  },
+  "pagesf:pagesf": {
+   "https://knaben.example/d/q06": {
+    "_sn": "pagesf",
+    "_so": "pagesf",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:9daa2a770d01cd6eaa8dac48c56637fb065c1d1a\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Pages F",
+    "originalname": "Pages F",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Pages F | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/q06"
+   }
+  },
+  "pagingone:pagingone": {
+   "https://knaben.example/d/p01": {
+    "_sn": "pagingone",
+    "_so": "pagingone",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:093394bf709d9c3e23cee70b52dee9ebab5919e6\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Paging One",
+    "originalname": "Paging One",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2001,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Paging One 2001 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/p01"
+   }
+  },
+  "pagingthree:pagingthree": {
+   "https://knaben.example/d/p03": {
+    "_sn": "pagingthree",
+    "_so": "pagingthree",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4eb5f2625918ea9a71676a36f0c17d8b5606f4b5\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Paging Three",
+    "originalname": "Paging Three",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2003,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Paging Three 2003 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/p03"
+   }
+  },
+  "pagingtwo:pagingtwo": {
+   "https://knaben.example/d/p02": {
+    "_sn": "pagingtwo",
+    "_so": "pagingtwo",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5a50fd65b0d65bdb59f99c85d3039b5103d7493d\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Paging Two",
+    "originalname": "Paging Two",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2002,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Paging Two 2002 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/p02"
+   }
+  },
+  "repeatme:repeatme": {
+   "https://knaben.example/d/r01": {
+    "_sn": "repeatme",
+    "_so": "repeatme",
+    "createTime": "2024-03-01T10:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:e134c08e690765d3d1c13eb086e9248340401e28\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Repeat Me",
+    "originalname": "Repeat Me",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 2,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Repeat Me | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/r01"
+   },
+   "https://knaben.example/d/r03": {
+    "_sn": "repeatme",
+    "_so": "repeatme",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:caf941631795a5dfe2b6d3fc299a3c906a8c1adc\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Repeat Me",
+    "originalname": "Repeat Me",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 30,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Repeat Me | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/r03"
+   }
+  },
+  "season1:season1": {
+   "https://knaben.example/d/k27": {
+    "_sn": "season1",
+    "_so": "season1",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:10626366a489fed023a8573fa0180fc9d3047173\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Season 1",
+    "originalname": "Season 1",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Season 1 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k27"
+   }
+  },
+  "shorta:shorta": {
+   "https://knaben.example/d/h01": {
+    "_sn": "shorta",
+    "_so": "shorta",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6b3d6a7c0184a51ff1655c793c2ab91907c2271c\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Short A",
+    "originalname": "Short A",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Short A | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/h01"
+   }
+  },
+  "shortc:shortc": {
+   "https://knaben.example/d/h03": {
+    "_sn": "shortc",
+    "_so": "shortc",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b70516a1a220dc5e65254505ca24288c34ba8cee\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Short C",
+    "originalname": "Short C",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Short C | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/h03"
+   }
+  },
+  "show:show": {
+   "https://knaben.example/d/k21": {
+    "_sn": "show",
+    "_so": "show",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:00905fc1728579b9f52bc543c5d58627f2d2f38c\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Show",
+    "originalname": "Show",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "AMZN NF Show S02E10 DD 5 1 ESub | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k21"
+   },
+   "https://knaben.example/d/k29": {
+    "_sn": "show",
+    "_so": "show",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:3b87def993790a7b48b83c664ab2af215ee43240\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Show",
+    "originalname": "Show",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Show.S03E04.720p.HDTV.x264-KILLERS | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k29"
+   }
+  },
+  "shownameseason3complete:shownameseason3complete": {
+   "https://knaben.example/d/k07": {
+    "_sn": "shownameseason3complete",
+    "_so": "shownameseason3complete",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:e6583810c7b49a4a8ba2a45b289142f97c849841\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Show Name Season 3 Complete",
+    "originalname": "Show Name Season 3 Complete",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Show.Name.Season.3.Complete.720p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k07"
+   }
+  },
+  "sizebelowgb:sizebelowgb": {
+   "https://knaben.example/d/s02": {
+    "_sn": "sizebelowgb",
+    "_so": "sizebelowgb",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:d6b06d4c52e679a37a514b837cbc4df670a7b5a0\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Size Below GB",
+    "originalname": "Size Below GB",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 1073741824,
+    "sizeName": "1024.00 Mb",
+    "title": "Size Below GB | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/s02"
+   }
+  },
+  "sizegb:sizegb": {
+   "https://knaben.example/d/s03": {
+    "_sn": "sizegb",
+    "_so": "sizegb",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1d347e57f7b68200a44be69b1f7f98df26baaeaf\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Size GB",
+    "originalname": "Size GB",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 1073741824,
+    "sizeName": "1.00 GB",
+    "title": "Size GB | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/s03"
+   }
+  },
+  "sizenegative:sizenegative": {
+   "https://knaben.example/d/s05": {
+    "_sn": "sizenegative",
+    "_so": "sizenegative",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:3e487cdc06a26ec4f47f872dee05235a01e60a80\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Size Negative",
+    "originalname": "Size Negative",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": -5,
+    "sizeName": "-0.00 Mb",
+    "title": "Size Negative | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/s05"
+   }
+  },
+  "sizetb:sizetb": {
+   "https://knaben.example/d/s04": {
+    "_sn": "sizetb",
+    "_so": "sizetb",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:bb7833be129a2aed3af30e21177e1671df956c66\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Size TB",
+    "originalname": "Size TB",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 1099511627776,
+    "sizeName": "1.00 TB",
+    "title": "Size TB | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/s04"
+   }
+  },
+  "sizezero:sizezero": {
+   "https://knaben.example/d/s01": {
+    "_sn": "sizezero",
+    "_so": "sizezero",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:df8539e2ad6a30763981a500a41daca7097ee02a\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Size Zero",
+    "originalname": "Size Zero",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "sizeName": "0.00 Mb",
+    "title": "Size Zero | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/s01"
+   }
+  },
+  "spidermannowayhome:spidermannowayhome": {
+   "https://knaben.example/d/k18": {
+    "_sn": "spidermannowayhome",
+    "_so": "spidermannowayhome",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4048b7e8048bc375d6c9ccfe0b3e15780a0cc88e\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Spider-Man - No Way Home",
+    "originalname": "Spider-Man - No Way Home",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2021,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Spider-Man - No Way Home 2021 1080p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k18"
+   }
+  },
+  "thelastofus:thelastofus": {
+   "https://knaben.example/d/k01": {
+    "_sn": "thelastofus",
+    "_so": "thelastofus",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1cd81e894ac9306c4c44a759cd9118f465fdddc1\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "The Last of Us",
+    "originalname": "The Last of Us",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 99,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "The Last of Us S01E02 1080p WEB-DL DDP5.1 Atmos H.264-FLUX | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k01"
+   }
+  },
+  "theofficeus:theofficeus": {
+   "https://knaben.example/d/k31": {
+    "_sn": "theofficeus",
+    "_so": "theofficeus",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:518083f649be1657158dc341bdb50835f623d7af\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "The Office (US)",
+    "originalname": "The Office (US)",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "The Office (US) S01-S09 Complete",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k31"
+   }
+  },
+  "tomampjerryclassicb:tomampjerryclassicb": {
+   "https://knaben.example/d/k13": {
+    "_sn": "tomampjerryclassicb",
+    "_so": "tomampjerryclassicb",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:fe655fc29367d4365a19b19f60386d3b6818b121\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Tom \u0026amp; Jerry 'Classic' \u003cb\u003e \"\"",
+    "originalname": "Tom \u0026amp; Jerry 'Classic' \u003cb\u003e \"\"",
+    "pir": 3,
+    "quality": 480,
+    "relased": 1999,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Tom \u0026amp; Jerry 'Classic' \u003cb\u003e \"1999\" | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k13"
+   }
+  },
+  "torrentblankmagnet:torrentblankmagnet": {
+   "https://knaben.example/d/t07": {
+    "_sn": "torrentblankmagnet",
+    "_so": "torrentblankmagnet",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:bae7691308c8bd02043cc4d2845b58016c02ee03\u0026dn=knaben-blank.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Torrent Blank Magnet",
+    "originalname": "Torrent Blank Magnet",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Torrent Blank Magnet | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/t07"
+   }
+  },
+  "torrentok:torrentok": {
+   "http://HOST/dl/ok1": {
+    "_sn": "torrentok",
+    "_so": "torrentok",
+    "createTime": "2024-03-01T10:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:163ba55262d9ec5c58f486fb45c167abade1d930\u0026dn=knaben-ok1.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Torrent Ok",
+    "originalname": "Torrent Ok",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2021,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Torrent Ok 2021 [PROPER] | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/dl/ok1",
+    "videotype": "sdr"
+   }
+  },
+  "torrentupperscheme:torrentupperscheme": {
+   "https://knaben.example/d/t06": {
+    "_sn": "torrentupperscheme",
+    "_so": "torrentupperscheme",
+    "createTime": "2024-03-01T10:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:ca43dab5836d0b982de4721b496c546bd1688168\u0026dn=knaben-upper.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Torrent Upper Scheme",
+    "originalname": "Torrent Upper Scheme",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Torrent Upper Scheme | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "https://knaben.example/d/t06"
+   }
+  },
+  "upperand:upperand": {
+   "https://knaben.example/d/k41": {
+    "_sn": "upperand",
+    "_so": "upperand",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2c154f66587b97b226eca2a72f427dfcb7b8cf5b\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Upper And",
+    "originalname": "Upper And",
+    "pir": 3,
+    "quality": 480,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Upper 1080p And 720p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k41"
+   }
+  },
+  "urlfromid:urlfromid": {
+   "https://knaben.xyz/?id=42+a%26b%2F%D0%96": {
+    "_sn": "urlfromid",
+    "_so": "urlfromid",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:cf89e12bb5d5cf4b990baab2fcc5ce0d59f2a7c2\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Url From Id",
+    "originalname": "Url From Id",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Url From Id | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.xyz/?id=42+a%26b%2F%D0%96"
+   }
+  },
+  "urlfromlink:urlfromlink": {
+   "https://knaben.example/link/u01": {
+    "_sn": "urlfromlink",
+    "_so": "urlfromlink",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:fa6619c63a295b1648aeb35ad30495ba0e3a98ca\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Url From Link",
+    "originalname": "Url From Link",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Url From Link | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/link/u01"
+   }
+  },
+  "yearbracket:yearbracket": {
+   "https://knaben.example/d/k22": {
+    "_sn": "yearbracket",
+    "_so": "yearbracket",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:ed468d71541ab93e3c9c60ff13741011601122f8\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Year Bracket",
+    "originalname": "Year Bracket",
+    "pir": 3,
+    "quality": 480,
+    "relased": 1999,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Year Bracket [1999] Later (2005) | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k22"
+   }
+  },
+  "названиесnbsp:названиесnbsp": {
+   "https://knaben.example/d/k17": {
+    "_sn": "названиесnbsp",
+    "_so": "названиесnbsp",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b18c976d133f4c719d0e3c40691d971077b87702\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Название с NBSP",
+    "originalname": "Название с NBSP",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2019,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Название с NBSP 2019 1080p | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k17"
+   }
+  },
+  "плохойбайт:плохойбайт": {
+   "https://knaben.example/d/k26": {
+    "_sn": "плохойбайт",
+    "_so": "плохойбайт",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:7621af26203637a4f17454dec83f52c0884d093b\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Плохой ��� байт",
+    "originalname": "Плохой ��� байт",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Плохой ��� байт 2020 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k26"
+   }
+  },
+  "сериалпилот:сериалпилот": {
+   "https://knaben.example/d/k15": {
+    "_sn": "сериалпилот",
+    "_so": "сериалпилот",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0b6b9dfc14e362fc9f46036c0f2229d89979a68c\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Сериал Пилот",
+    "originalname": "Сериал Пилот",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Сериал 1x05 Пилот | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k15"
+   }
+  },
+  "фильм:фильм": {
+   "https://knaben.example/d/k04": {
+    "_sn": "фильм",
+    "_so": "фильм",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:a9a31a04cc60fed6fe3c4bdd6744b83876b6c27d\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Фильм",
+    "originalname": "Фильм",
+    "pir": 3,
+    "quality": 720,
+    "relased": 2021,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Фильм (2021) [720p] | rutracker | RuTracker",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k04"
+   }
+  },
+  "фильмрежиссерская:фильмрежиссерская": {
+   "https://knaben.example/d/k14": {
+    "_sn": "фильмрежиссерская",
+    "_so": "фильмрежиссерская",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:46c33180ead412d3783d40ad091b217dc9f39852\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Фильм Режиссёрская",
+    "originalname": "Фильм Режиссёрская",
+    "pir": 3,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Фильм2020 Режиссёрская | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k14"
+   }
+  },
+  "шоу:шоу": {
+   "https://knaben.example/d/k06": {
+    "_sn": "шоу",
+    "_so": "шоу",
+    "createTime": "2024-03-01T10:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b7e4d15f2d34c198143d76ad5c40bdf9aa67b197\u0026dn=x\u0026tr=udp%3A%2F%2Ftracker.example%3A1337",
+    "name": "Шоу",
+    "originalname": "Шоу",
+    "pir": 3,
+    "quality": 1080,
+    "sid": 12,
+    "size": 734003200,
+    "sizeName": "700.00 Mb",
+    "title": "Шоу Сезон 2 Серии 1-8 | 1337x",
+    "trackerName": "knaben",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2024-03-02T11:00:00Z",
+    "url": "https://knaben.example/d/k06"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "changed": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 6,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=6 +0 ~4 =2 failed=0",
+  "updated": 4
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "config missing",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "duphitsnull": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "dupkeys": {
+  "added": 2,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=2 +2 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "empty": {
+  "code": 500,
+  "error": "unexpected end of JSON input",
+  "status": "error"
+ },
+ "emptyhits": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "fail2": {
+  "code": 500,
+  "error": "knaben api status 503",
+  "status": "error"
+ },
+ "first": {
+  "added": 72,
+  "code": 200,
+  "failed": 8,
+  "fetched": 82,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=82 +72 ~1 =1 failed=8",
+  "updated": 1
+ },
+ "floatint": {
+  "code": 500,
+  "error": "json: cannot unmarshal number 1.0 into Go struct field hit.hits.bytes of type int64",
+  "status": "error"
+ },
+ "from_wrap": {
+  "added": 4,
+  "code": 200,
+  "failed": 0,
+  "fetched": 4,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=4 +4 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "hours_max": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "hours_negwrap": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "hours_wrap": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "html": {
+  "code": 500,
+  "error": "invalid character '\u003c' looking for beginning of value",
+  "status": "error"
+ },
+ "index": {
+  "1080p:1080p": "2024-03-02T11:00:00Z",
+  "1080pwebdl:1080pwebdl": "2024-03-02T11:00:00Z",
+  "2020:2020": "2024-03-02T11:00:00Z",
+  "2020началосгода:2020началосгода": "2024-03-02T11:00:00Z",
+  "ab:ab": "2024-03-02T11:00:00Z",
+  "anime:anime": "2024-03-02T11:00:00Z",
+  "bladerunner:bladerunner": "2024-03-02T11:00:00Z",
+  "casefoldfields:casefoldfields": "2022-02-02T02:02:02Z",
+  "catempty:catempty": "2024-03-02T11:00:00Z",
+  "catmoviefirst:catmoviefirst": "2024-03-02T11:00:00Z",
+  "catnull:catnull": "2024-03-02T11:00:00Z",
+  "catother:catother": "2024-03-02T11:00:00Z",
+  "catserial4k:catserial4k": "2024-03-02T11:00:00Z",
+  "catskipunknown:catskipunknown": "2024-03-02T11:00:00Z",
+  "datecomma:datecomma": "2024-05-01T10:00:00.25Z",
+  "datefeb30:datefeb30": "2024-02-29T00:00:00Z",
+  "datefromlastseen:datefromlastseen": "2024-03-02T11:00:00.123456789Z",
+  "datehour24:datehour24": "\u003cnow\u003e",
+  "datejunk:datejunk": "\u003cnow\u003e",
+  "datenolastseen:datenolastseen": "2023-07-07T07:07:07Z",
+  "datenone:datenone": "\u003cnow\u003e",
+  "dateoffset:dateoffset": "2024-03-02T11:00:00Z",
+  "dateonedigithour:dateonedigithour": "2024-05-02T07:08:09Z",
+  "dateonly:dateonly": "2024-01-03T04:05:06Z",
+  "dateyearzero:dateyearzero": "2023-01-01T00:00:00Z",
+  "doctorwho:doctorwho": "2024-03-02T11:00:00Z",
+  "duneparttwouhdhdma71fgt:duneparttwouhdhdma71fgt": "2024-03-02T11:00:00Z",
+  "dupfirst:dupfirst": "2024-03-02T11:00:00Z",
+  "dupsecondrenamed:dupsecondrenamed": "2024-03-02T11:00:00Z",
+  "film:film": "2024-03-02T11:00:00Z",
+  "full0a:full0a": "2022-01-01T00:00:00Z",
+  "full0b:full0b": "2022-01-01T00:00:00Z",
+  "full11a:full11a": "2022-01-01T00:00:00Z",
+  "full11b:full11b": "2022-01-01T00:00:00Z",
+  "full13a:full13a": "2022-01-01T00:00:00Z",
+  "full13b:full13b": "2022-01-01T00:00:00Z",
+  "full15a:full15a": "2022-01-01T00:00:00Z",
+  "full15b:full15b": "2022-01-01T00:00:00Z",
+  "full17a:full17a": "2022-01-01T00:00:00Z",
+  "full17b:full17b": "2022-01-01T00:00:00Z",
+  "full19a:full19a": "2022-01-01T00:00:00Z",
+  "full19b:full19b": "2022-01-01T00:00:00Z",
+  "full21a:full21a": "2022-01-01T00:00:00Z",
+  "full21b:full21b": "2022-01-01T00:00:00Z",
+  "full23a:full23a": "2022-01-01T00:00:00Z",
+  "full23b:full23b": "2022-01-01T00:00:00Z",
+  "full3a:full3a": "2022-01-01T00:00:00Z",
+  "full3b:full3b": "2022-01-01T00:00:00Z",
+  "full5a:full5a": "2022-01-01T00:00:00Z",
+  "full5b:full5b": "2022-01-01T00:00:00Z",
+  "full7a:full7a": "2022-01-01T00:00:00Z",
+  "full7b:full7b": "2022-01-01T00:00:00Z",
+  "full9223372036854775806a:full9223372036854775806a": "2022-01-01T00:00:00Z",
+  "full9223372036854775806b:full9223372036854775806b": "2022-01-01T00:00:00Z",
+  "full9223372036854775808a:full9223372036854775808a": "2022-01-01T00:00:00Z",
+  "full9223372036854775808b:full9223372036854775808b": "2022-01-01T00:00:00Z",
+  "full9a:full9a": "2022-01-01T00:00:00Z",
+  "full9b:full9b": "2022-01-01T00:00:00Z",
+  "matrix:matrix": "2024-03-02T11:00:00Z",
+  "movie10bit:movie10bit": "2024-03-02T11:00:00Z",
+  "movie:movie": "2024-03-02T11:00:00Z",
+  "movieaac51:movieaac51": "2024-03-02T11:00:00Z",
+  "moviedolbyvision:moviedolbyvision": "2024-03-02T11:00:00Z",
+  "moviename:moviename": "2024-03-02T11:00:00Z",
+  "multispaceline:multispaceline": "2024-03-02T11:00:00Z",
+  "name:name": "2024-03-02T11:00:00Z",
+  "negzero:negzero": "\u003cnow\u003e",
+  "nineteen1899film:nineteen1899film": "2024-03-02T11:00:00Z",
+  "onlysuffix:onlysuffix": "2024-03-02T11:00:00Z",
+  "oppenheimer:oppenheimer": "2024-03-02T11:00:00Z",
+  "paddedmagnet:paddedmagnet": "2024-03-02T11:00:00Z",
+  "pagesa:pagesa": "2024-03-02T11:00:00Z",
+  "pagesb:pagesb": "2024-03-02T11:00:00Z",
+  "pagesc:pagesc": "2024-03-02T11:00:00Z",
+  "pagesd:pagesd": "2024-03-02T11:00:00Z",
+  "pagese:pagese": "2024-03-02T11:00:00Z",
+  "pagesf:pagesf": "2024-03-02T11:00:00Z",
+  "pagingone:pagingone": "2024-03-02T11:00:00Z",
+  "pagingthree:pagingthree": "2024-03-02T11:00:00Z",
+  "pagingtwo:pagingtwo": "2024-03-02T11:00:00Z",
+  "repeatme:repeatme": "2024-03-02T11:00:00Z",
+  "season1:season1": "2024-03-02T11:00:00Z",
+  "shorta:shorta": "2024-03-02T11:00:00Z",
+  "shortc:shortc": "2024-03-02T11:00:00Z",
+  "show:show": "2024-03-02T11:00:00Z",
+  "shownameseason3complete:shownameseason3complete": "2024-03-02T11:00:00Z",
+  "sizebelowgb:sizebelowgb": "2024-03-02T11:00:00Z",
+  "sizegb:sizegb": "2024-03-02T11:00:00Z",
+  "sizenegative:sizenegative": "2024-03-02T11:00:00Z",
+  "sizetb:sizetb": "2024-03-02T11:00:00Z",
+  "sizezero:sizezero": "2024-03-02T11:00:00Z",
+  "spidermannowayhome:spidermannowayhome": "2024-03-02T11:00:00Z",
+  "thelastofus:thelastofus": "2024-03-02T11:00:00Z",
+  "theofficeus:theofficeus": "2024-03-02T11:00:00Z",
+  "tomampjerryclassicb:tomampjerryclassicb": "2024-03-02T11:00:00Z",
+  "torrentblankmagnet:torrentblankmagnet": "2024-03-02T11:00:00Z",
+  "torrentok:torrentok": "\u003cnow\u003e",
+  "torrentupperscheme:torrentupperscheme": "\u003cnow\u003e",
+  "upperand:upperand": "2024-03-02T11:00:00Z",
+  "urlfromid:urlfromid": "2024-03-02T11:00:00Z",
+  "urlfromlink:urlfromlink": "2024-03-02T11:00:00Z",
+  "yearbracket:yearbracket": "2024-03-02T11:00:00Z",
+  "названиесnbsp:названиесnbsp": "2024-03-02T11:00:00Z",
+  "плохойбайт:плохойбайт": "2024-03-02T11:00:00Z",
+  "сериалпилот:сериалпилот": "2024-03-02T11:00:00Z",
+  "фильм:фильм": "2024-03-02T11:00:00Z",
+  "фильмрежиссерская:фильмрежиссерская": "2024-03-02T11:00:00Z",
+  "шоу:шоу": "2024-03-02T11:00:00Z"
+ },
+ "log": [
+  "1337x",
+  "added   | http://HOST/dl/ok1 | Torrent Ok 2021 | 1337x",
+  "added   | https://knaben.example/d/c01 | Cat Empty | 1337x",
+  "added   | https://knaben.example/d/c02 | Cat Null | 1337x",
+  "added   | https://knaben.example/d/c03 | Cat Skip Unknown | 1337x",
+  "added   | https://knaben.example/d/c04 | Cat Other | 1337x",
+  "added   | https://knaben.example/d/c05 | Cat Movie First | 1337x",
+  "added   | https://knaben.example/d/c06 | Cat Serial 4K | 1337x",
+  "added   | https://knaben.example/d/d01 | Date Offset | 1337x",
+  "added   | https://knaben.example/d/d02 | Date From LastSeen | 1337x",
+  "added   | https://knaben.example/d/d03 | Date None | 1337x",
+  "added   | https://knaben.example/d/d04 | Date Only | 1337x",
+  "added   | https://knaben.example/d/d05 | Date Feb30 | 1337x",
+  "added   | https://knaben.example/d/d06 | Date One Digit Hour | 1337x",
+  "added   | https://knaben.example/d/d07 | Date Hour24 | 1337x",
+  "added   | https://knaben.example/d/d08 | Date Year Zero | 1337x",
+  "added   | https://knaben.example/d/d09 | Date Comma | 1337x",
+  "added   | https://knaben.example/d/d10 | Date No LastSeen | 1337x",
+  "added   | https://knaben.example/d/d11 | Date Junk | 1337x",
+  "added   | https://knaben.example/d/h01 | Short A | 1337x",
+  "added   | https://knaben.example/d/h03 | Short C | 1337x",
+  "added   | https://knaben.example/d/k01 | The Last of Us S01E02 1080p WEB-DL DDP5.1 Atmos H.264-FLUX | 1337x",
+  "added   | https://knaben.example/d/k02 | Dune.Part.Two.2024.2160p.UHD.BluRay.x265.10bit.HDR.DTS-HD.MA.7.1-FGT | 1337x",
+  "added   | https://knaben.example/d/k03 | Oppenheimer (2023) [1080p] [YTS.MX]",
+  "added   | https://knaben.example/d/k04 | Фильм (2021) [720p] | rutracker | RuTracker",
+  "added   | https://knaben.example/d/k05 | (2020) Начало с года 1080p | 1337x",
+  "added   | https://knaben.example/d/k06 | Шоу Сезон 2 Серии 1-8 | 1337x",
+  "added   | https://knaben.example/d/k07 | Show.Name.Season.3.Complete.720p | 1337x",
+  "added   | https://knaben.example/d/k08 | 1080p WEB-DL | 1337x",
+  "added   | https://knaben.example/d/k09 | | only suffix | 1337x",
+  "added   | https://knaben.example/d/k10 | Movie Dolby Vision 2160p HDR | 1337x",
+  "added   | https://knaben.example/d/k11 | Movie.2022 HDR10.2160p | 1337x",
+  "added   | https://knaben.example/d/k12 | Movie 10-bit [HDR] 2017 | 1337x",
+  "added   | https://knaben.example/d/k13 | Tom \u0026amp; Jerry 'Classic' \u003cb\u003e \"1999\" | 1337x",
+  "added   | https://knaben.example/d/k14 | Фильм2020 Режиссёрская | 1337x",
+  "added   | https://knaben.example/d/k15 | Сериал 1x05 Пилот | 1337x",
+  "added   | https://knaben.example/d/k16 | Anime E05 [SubsPlease] (1080p) | 1337x",
+  "added   | https://knaben.example/d/k17 | Название с NBSP 2019 1080p | 1337x",
+  "added   | https://knaben.example/d/k18 | Spider-Man - No Way Home 2021 1080p | 1337x",
+  "added   | https://knaben.example/d/k19 | Movie Name 2018-GROUP | 1337x",
+  "added   | https://knaben.example/d/k21 | AMZN NF Show S02E10 DD 5 1 ESub | 1337x",
+  "added   | https://knaben.example/d/k22 | Year Bracket [1999] Later (2005) | 1337x",
+  "added   | https://knaben.example/d/k23 | Nineteen 1899 Film | 1337x",
+  "added   | https://knaben.example/d/k25 | Multi\t\tSpace",
+  "added   | https://knaben.example/d/k26 | Плохой ��� байт 2020 | 1337x",
+  "added   | https://knaben.example/d/k27 | Season 1 | 1337x",
+  "added   | https://knaben.example/d/k28 | A|B 2020 x264 aac | 1337x",
+  "added   | https://knaben.example/d/k29 | Show.S03E04.720p.HDTV.x264-KILLERS | 1337x",
+  "added   | https://knaben.example/d/k30 | Movie.2019.1080p.WEBRip.x264.AAC5.1-[YTS.MX] | YTS",
+  "added   | https://knaben.example/d/k31 | The Office (US) S01-S09 Complete",
+  "added   | https://knaben.example/d/k32 | Doctor Who (2005) Season 13 Flux 1080p | TPB",
+  "added   | https://knaben.example/d/k33 | Matrix | 1999 | x | 1337x",
+  "added   | https://knaben.example/d/k34 | 1080p - (2019) Remux | 1337x",
+  "added   | https://knaben.example/d/k35 | Blade Runner 2049 2017 1080p | 1337x",
+  "added   | https://knaben.example/d/k36 | 2020 | 1337x",
+  "added   | https://knaben.example/d/k37 | Film Sub ESub (2015) | 1337x",
+  "added   | https://knaben.example/d/k38 | Name / 1080p | 1337x",
+  "added   | https://knaben.example/d/k39 | Name- -GRP 2020 | 1337x",
+  "added   | https://knaben.example/d/k40 | 1080p 2020 | 1337x",
+  "added   | https://knaben.example/d/k41 | Upper 1080p And 720p | 1337x",
+  "added   | https://knaben.example/d/k42 | Film 10bit-HDR 2016 HDR | 1337x",
+  "added   | https://knaben.example/d/m01 | Padded Magnet | 1337x",
+  "added   | https://knaben.example/d/p01 | Paging One 2001 | 1337x",
+  "added   | https://knaben.example/d/p02 | Paging Two 2002 | 1337x",
+  "added   | https://knaben.example/d/p03 | Paging Three 2003 | 1337x",
+  "added   | https://knaben.example/d/q01 | Pages A | 1337x",
+  "added   | https://knaben.example/d/q02 | Pages B | 1337x",
+  "added   | https://knaben.example/d/q03 | Pages C | 1337x",
+  "added   | https://knaben.example/d/q04 | Pages D | 1337x",
+  "added   | https://knaben.example/d/q05 | Pages E | 1337x",
+  "added   | https://knaben.example/d/q06 | Pages F | 1337x",
+  "added   | https://knaben.example/d/r01 | Repeat Me | 1337x",
+  "added   | https://knaben.example/d/r03 | Repeat Me | 1337x",
+  "added   | https://knaben.example/d/s01 | Size Zero | 1337x",
+  "added   | https://knaben.example/d/s02 | Size Below GB | 1337x",
+  "added   | https://knaben.example/d/s03 | Size GB | 1337x",
+  "added   | https://knaben.example/d/s04 | Size TB | 1337x",
+  "added   | https://knaben.example/d/s05 | Size Negative | 1337x",
+  "added   | https://knaben.example/d/t06 | Torrent Upper Scheme | 1337x",
+  "added   | https://knaben.example/d/t07 | Torrent Blank Magnet | 1337x",
+  "added   | https://knaben.example/d/x01 | Case Fold Fields | Nyaa",
+  "added   | https://knaben.example/d/x04 | Neg Zero",
+  "added   | https://knaben.example/d/y01 | Dup First | 1337x",
+  "added   | https://knaben.example/d/y02 | Dup Second Renamed | 1337x",
+  "added   | https://knaben.example/full/-3/A | Full -3 A | 1337x",
+  "added   | https://knaben.example/full/-3/B | Full -3 B | 1337x",
+  "added   | https://knaben.example/full/-9223372036854775808/A | Full -9223372036854775808 A | 1337x",
+  "added   | https://knaben.example/full/-9223372036854775808/B | Full -9223372036854775808 B | 1337x",
+  "added   | https://knaben.example/full/0/A | Full 0 A | 1337x",
+  "added   | https://knaben.example/full/0/B | Full 0 B | 1337x",
+  "added   | https://knaben.example/full/11/A | Full 11 A | 1337x",
+  "added   | https://knaben.example/full/11/B | Full 11 B | 1337x",
+  "added   | https://knaben.example/full/13/A | Full 13 A | 1337x",
+  "added   | https://knaben.example/full/13/B | Full 13 B | 1337x",
+  "added   | https://knaben.example/full/15/A | Full 15 A | 1337x",
+  "added   | https://knaben.example/full/15/B | Full 15 B | 1337x",
+  "added   | https://knaben.example/full/17/A | Full 17 A | 1337x",
+  "added   | https://knaben.example/full/17/B | Full 17 B | 1337x",
+  "added   | https://knaben.example/full/19/A | Full 19 A | 1337x",
+  "added   | https://knaben.example/full/19/B | Full 19 B | 1337x",
+  "added   | https://knaben.example/full/21/A | Full 21 A | 1337x",
+  "added   | https://knaben.example/full/21/B | Full 21 B | 1337x",
+  "added   | https://knaben.example/full/23/A | Full 23 A | 1337x",
+  "added   | https://knaben.example/full/23/B | Full 23 B | 1337x",
+  "added   | https://knaben.example/full/5/A | Full 5 A | 1337x",
+  "added   | https://knaben.example/full/5/B | Full 5 B | 1337x",
+  "added   | https://knaben.example/full/7/A | Full 7 A | 1337x",
+  "added   | https://knaben.example/full/7/B | Full 7 B | 1337x",
+  "added   | https://knaben.example/full/9/A | Full 9 A | 1337x",
+  "added   | https://knaben.example/full/9/B | Full 9 B | 1337x",
+  "added   | https://knaben.example/full/9223372036854775806/A | Full 9223372036854775806 A | 1337x",
+  "added   | https://knaben.example/full/9223372036854775806/B | Full 9223372036854775806 B | 1337x",
+  "added   | https://knaben.example/link/u01 | Url From Link | 1337x",
+  "added   | https://knaben.xyz/?id=42+a%26b%2F%D0%96 | Url From Id | 1337x",
+  "updated | http://HOST/dl/ok1 | Torrent Ok 2021 [PROPER] | 1337x",
+  "updated | https://knaben.example/d/d03 | Date None | 1337x",
+  "updated | https://knaben.example/d/d07 | Date Hour24 | 1337x",
+  "updated | https://knaben.example/d/d11 | Date Junk | 1337x",
+  "updated | https://knaben.example/d/k01 | The Last of Us S01E02 1080p WEB-DL DDP5.1 Atmos H.264-FLUX | 1337x",
+  "updated | https://knaben.example/d/r01 | Repeat Me | 1337x",
+  "updated | https://knaben.example/d/r01 | Repeat Me | 1337x",
+  "updated | https://knaben.example/d/r01 | Repeat Me | 1337x",
+  "updated | https://knaben.example/d/r03 | Repeat Me | 1337x",
+  "updated | https://knaben.example/d/t06 | Torrent Upper Scheme | 1337x",
+  "updated | https://knaben.example/d/x04 | Neg Zero"
+ ],
+ "nullhits": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "nulljson": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "pages": {
+  "added": 6,
+  "code": 200,
+  "failed": 0,
+  "fetched": 6,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=6 +6 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "pages_cap": {
+  "added": 20,
+  "code": 200,
+  "failed": 0,
+  "fetched": 20,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=20 +20 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "pages_default": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=2 +0 ~0 =2 failed=0",
+  "updated": 0
+ },
+ "paging": {
+  "added": 3,
+  "code": 200,
+  "failed": 0,
+  "fetched": 3,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=3 +3 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "query_bytes": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "refused": {
+  "code": 500,
+  "error": "Post \"http://127.0.0.1:1/v1\": dial tcp 127.0.0.1:1: connect: connection refused",
+  "status": "error"
+ },
+ "repeat": {
+  "added": 0,
+  "code": 200,
+  "failed": 8,
+  "fetched": 82,
+  "skipped": 68,
+  "status": "ok",
+  "text": "fetched=82 +0 ~6 =68 failed=8",
+  "updated": 6
+ },
+ "requests": {
+  "array": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "badjson": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "bigint": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "bom": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "changed": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/ok1"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/upper"
+    }
+   ]
+  },
+  "duphitsnull": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "dupkeys": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "empty": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "emptyhits": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "fail2": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":2,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "first": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/ok1"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/404"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/noinfo"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/upper"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/blank"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/503"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/t404"
+    }
+   ]
+  },
+  "floatint": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "from_wrap": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":9223372036854775806,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":-9223372036854775808,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "held": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "hours_max": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true,\"seconds_since_last_seen\":9223372036854774000}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "hours_negwrap": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "hours_wrap": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "html": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "nullhits": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "nulljson": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "pages": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"peers\",\"order_direction\":\"desc\",\"from\":0,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"peers\",\"order_direction\":\"desc\",\"from\":2,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"peers\",\"order_direction\":\"desc\",\"from\":4,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "pages_cap": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":5,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":7,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":9,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":11,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":13,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":15,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":17,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":19,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":21,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":23,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "pages_default": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "paging": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"query\":\"Матрица \\u003c\\u0026\\u003e\",\"search_field\":\"title\",\"categories\":[2001000,3001000],\"order_by\":\"seeders\",\"order_direction\":\"desc\",\"from\":10,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true,\"seconds_since_last_seen\":7200}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"query\":\"Матрица \\u003c\\u0026\\u003e\",\"search_field\":\"title\",\"categories\":[2001000,3001000],\"order_by\":\"seeders\",\"order_direction\":\"desc\",\"from\":12,\"size\":2,\"hide_unsafe\":true,\"hide_xxx\":true,\"seconds_since_last_seen\":7200}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "query_bytes": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"query\":\"\\ufffd a\\ufffd\\ufffd\\ufffd b�\\u0000\\\"\\\\\",\"search_field\":\"title\",\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "repeat": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/404"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/noinfo"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/503"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "method": "GET",
+     "uri": "/dl/t404"
+    }
+   ]
+  },
+  "short": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":3,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "size_max": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2003000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":-3,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "size_min": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[5,-7,9],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":1,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "slash": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "status429": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "status503": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "trailing": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "typeerr": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "typeerr_deep": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  },
+  "ws": {
+   "api": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "accept_language": "en-US,en;q=0.9",
+     "body": "{\"categories\":[2000000,2001000,2002000,2003000,2004000,2005000,2006000,2007000,2008000,3000000,3001000,3002000,3003000,3004000,3005000,3006000,3007000,3008000],\"order_by\":\"date\",\"order_direction\":\"desc\",\"from\":0,\"size\":300,\"hide_unsafe\":true,\"hide_xxx\":true}",
+     "content_type": "application/json",
+     "cookie": "",
+     "method": "POST",
+     "uri": "/v1",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+    }
+   ],
+   "downloads": []
+  }
+ },
+ "short": {
+  "added": 2,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=2 +2 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "size_max": {
+  "added": 2,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=2 +2 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "size_min": {
+  "added": 2,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=2 +2 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "slash": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "status429": {
+  "code": 500,
+  "error": "knaben api status 429",
+  "status": "error"
+ },
+ "status503": {
+  "code": 500,
+  "error": "knaben api status 503",
+  "status": "error"
+ },
+ "trailing": {
+  "code": 500,
+  "error": "invalid character 'x' after top-level value",
+  "status": "error"
+ },
+ "typeerr": {
+  "code": 500,
+  "error": "json: cannot unmarshal object into Go struct field apiResponse.hits of type []knaben.hit",
+  "status": "error"
+ },
+ "typeerr_deep": {
+  "code": 500,
+  "error": "json: cannot unmarshal string into Go struct field hit.hits.seeders of type int",
+  "status": "error"
+ },
+ "ws": {
+  "code": 500,
+  "error": "unexpected end of JSON input",
+  "status": "error"
+ }
+}

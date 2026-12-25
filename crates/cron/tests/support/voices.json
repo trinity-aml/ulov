@@ -1,0 +1,641 @@
+{
+ "anibelka": [
+  {"go": [["МИР"], []], "now": [[], []], "titles": [
+   "[rus] Фермерская жизнь в ином мире / Isekai Nonbiri Nouka [2TV][2023-2026, повседневность, фэнтези]"
+  ]},
+  {"go": [["Первый канал"], ["rus"]], "now": [[], []], "titles": [
+   "[rus] Канал А / Первый канал / A Channel: The Animation [TV+OVA][2011-2012, комедия, повседневность, школа]"
+  ]}
+ ],
+ "anidub": [
+  {"go": [[], []], "now": [["AniDUB"], ["rus"]], "titles": [
+   "Без даты / No Date",
+   "Без слеша / No Slash",
+   "Вторая / Second",
+   "Вчера / Yesterday",
+   "Год ноль / Year Zero",
+   "Два года / Two Years",
+   "Двойной / Double Nbsp",
+   "Дефис / Hyphen",
+   "Дорама & Ко / Drama & Co [01-16]",
+   "Дубль / Double [OVA]",
+   "Дубль / Double [TV]",
+   "Заглавная схема / Upper Scheme",
+   "Заглавные / Capitals",
+   "Имя / [x]",
+   "Наруто / Naruto [01-220 из 220]",
+   "Неразрывный / Nbsp",
+   "Ова / OVA [OVA 1-2]",
+   "Плохие ��� байты / Bad Bytes",
+   "Пробелы / Spaces [TV]",
+   "Пробелы в ссылке / Spaced Link",
+   "Пустой размер / Empty Size",
+   "Строчный / Inline",
+   "Схема / Scheme",
+   "Теги / Tags",
+   "Только имя [TV-1]",
+   "Фильм / The Movie [2019]"
+  ]}
+ ],
+ "aniliberty": [
+  {"go": [[], []], "now": [["AniLiberty"], ["rus"]], "titles": [
+   "Наруто / Naruto / 2002 / [1080p] [HEVC] [Ru]"
+  ]}
+ ],
+ "animelayer": [
+  {"go": [["МИР"], []], "now": [[], []], "titles": [
+   "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [1080p]",
+   "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [720p]"
+  ]},
+  {"go": [["НСТ"], ["rus"]], "now": [[], []], "titles": [
+   "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [1080p]",
+   "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [720p]"
+  ]}
+ ],
+ "anistar": [
+  {"go": [[], []], "now": [["AniStar"], ["rus"]], "titles": [
+   "<b>Жирный</b> / Bold / Ещё — Серия 5",
+   "Граница / Border — Серия 7",
+   "Граница / Border — Серия 8",
+   "Даты / Dates — Серия 1",
+   "Даты / Dates — Серия 2",
+   "Даты / Dates — Серия 3",
+   "Даты / Dates — Серия 4",
+   "Дорама / Drama — Серии 01-02",
+   "Дорама / Drama — Серии 03-04",
+   "Наруто & друзья / Naruto — Серии 1-13",
+   "Наруто & друзья / Naruto — Серия 13",
+   "Пробелы / Spaces — Серия 1",
+   "Только имя — Серии 1-2",
+   "Хентай / Hentai — Серия 7"
+  ]}
+ ],
+ "kinozal": [
+  {"go": [["ColdFilm", "Яроцкий"], ["rus"]], "now": [["ColdFilm", "М. Яроцкий"], ["rus"]], "titles": [
+   "Укрытие (Бункер) (3 сезон: 1-4 серии из 10) / Silo / 2026 / 4 x ПМ, АП (Яроцкий), ЛМ (ColdFilm), СТ / WEB-DLRip (AVC)"
+  ]},
+  {"go": [["HDRezka", "Дубляж"], []], "now": [["HDRezka", "RuDub", "Дубляж"], ["rus"]], "titles": [
+   "Лаки (1 сезон: 1-3 серии из 7) / Lucky / 2026 / 2 x ДБ (HDRezka, RuDub), 4 x ПМ, СТ / 4K, HEVC, HDR10+ / WEB-DL (2160p)"
+  ]}
+ ],
+ "leproduction": [
+  {"go": [[], []], "now": [["LE-Production"], []], "titles": [
+   "Далёкие / Far Away [1 из 2] 2010 [2160p]",
+   "Далёкие / Far Away [2 из 2] 2010",
+   "Дорама��� / Drama 2015 [1080p]",
+   "Заглавная / Upper [480p]",
+   "Заголовок & Ко [480p]",
+   "Заголовок три / Header Three [480p]",
+   "Кельвин / Kelvin [720p]",
+   "Мульт / Cartoon [1 из 26]",
+   "Мульт два / Cartoon Two [1080p]",
+   "Наруто / Naruto 2002 [1080p]",
+   "Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+   "Нехватка / Shortage 2020",
+   "Порядок / Order [720p]",
+   "Пятьсот / Five Hundred 2019",
+   "Пятьсот / Five Hundred [1-2, 5 из 12] 2019 [720P]",
+   "Сериал \"Тест\"",
+   "Строка / Line\nвторая"
+  ]}
+ ],
+ "nnmclub": [
+  {"go": [["ТВ-3"], ["rus"]], "now": [[], []], "titles": [
+   "A16 | Русское шестнадцать [ТВ-3] [2009, JPN]"
+  ]}
+ ],
+ "rutor": [
+  {"go": [["Дубляж"], []], "now": [["Videofilm International", "Дубляж"], ["rus"]], "titles": [
+   "Гордость и предубеждение / Pride and Prejudice [S01] (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Videofilm Int.",
+   "Не жалей сахара / Give Me Some Sugah (2026) UHD WEB-DL 2160p | 4K | HDR | Dolby Vision P8 | D | Videofilm Int.",
+   "Не жалей сахара / Give Me Some Sugah (2026) WEB-DL 1080p | D | Videofilm Int.",
+   "Не жалей сахара / Give Me Some Sugah (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Videofilm Int.",
+   "От чужого имени / En nombre de otro / Proxies (2026) UHD WEB-DL 2160p | 4K | Dolby Vision TV | D | Videofilm Int.",
+   "Тринити / Trinity [S01] (2026) WEB-DL 720p от New-Team | D | Videofilm Int.",
+   "Тринити / Trinity [S01] (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Videofilm Int.",
+   "Уоллес и Громит: Самая дикая месть / Wallace & Gromit: Vengeance Most Fowl (2024) BDRip 1080p от MegaPeer | D | Videofilm Int.",
+   "Уоллес и Громит: Самая дикая месть / Wallace & Gromit: Vengeance Most Fowl (2024) BDRip от MegaPeer | D | Videofilm Int.",
+   "Черепашки-ниндзя: Погром мутантов / Teenage Mutant Ninja Turtles: Mutant Mayhem (2023) BDRip-AVC от DoMiNo & селезень | D | Videofilm Ltd.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRemux 1080p | D | Videofilm Int.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRip 1080p от MegaPeer | D | Videofilm Int.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRip 720p | D | Videofilm Int.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRip 720p от DoMiNo & селезень | D | Videofilm Int.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRip от MegaPeer | D | Videofilm Int.",
+   "Щенячий патруль: Динофильм / PAW Patrol: The Dino Movie (2026) BDRip-HEVC 1080p | D | Videofilm Int."
+  ]},
+  {"go": [["МИР"], []], "now": [[], []], "titles": [
+   "Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Гонка преследования. 10 км. Женщины [12.12] (2026) WEBRip 1080p | 50 fps",
+   "Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Женщины. Спринт, 7.5 км + цветочная церемония [10.12] (2026) IPTV 720p | 50 fps",
+   "Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Спринт. 10 км. Мужчины + Подкаст [10.12] (2026) IPTV 1080p | 50 fps",
+   "Бокс. Albert Ramirez vs. Sharabutdin Ataev / Альберт Рамирес - Шарабутдин Атаев [12.12] (2026) WEBRip 1080р | 50 fps | RU",
+   "Вторая мировая: В тылу врага / World War II: Behind Enemy Lines [S01] (2026) WEB-DL 1080p | P",
+   "Мир танцует / The World Is Dancing [S01] (2026) WEB-DL 1080p | D",
+   "Сладкий мир с Ренатом Агзамовым: Газиантеп. Турция [1х03] (2026) WEBRip 1080p",
+   "Сладкий мир с Ренатом Агзамовым: Киото. Япония [1х05] (2026) WEBRip 1080p",
+   "Сладкий мир с Ренатом Агзамовым: Куала-Лумпур. Малайзия [1х01] (2026) WEBRip 1080p",
+   "Сладкий мир с Ренатом Агзамовым: Осака. Япония [1х02] (2026) WEBRip 1080p",
+   "Сладкий мир с Ренатом Агзамовым: Остров Борнео [1х04] (2026) WEBRip 1080p",
+   "Футбол. Чемпионат Мира 2026 (U17). 1/2 финала. Испания - Сенегал [10.12] (2025) HDTVRip 720p | 50fps",
+   "Футбол. Чемпионат Мира 2026 (U17). 1/2 финала. Франция - Италия [10.12] (2025) HDTV 1080p | 50fps",
+   "Футбол. Чемпионат Мира 2026 (U17). Финал. Испания - Италия [13.12] (2025) HDTVRip 720p | 50fps"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Movie Dubbing", "Дубляж"], []], "titles": [
+   "Люби снова / Love Again (2023) BDRip 720p от селезень | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DL 1080p | Dolby Vision TV | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DL 1080p | HDR | Dolby Vision P8 | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DL 1080p от EniaHD | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DL 720p от New-Team | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DLRip 720p от DoMiNo & селезень | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Movie Dubbing",
+   "Рэй Ганн / Ray Gunn (2026) WEB-DLRip-AVC от New-Team | D | Movie Dubbing",
+   "Сводные сёстры / Steps (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Movie Dubbing",
+   "Сводные сёстры / Шаги / Steps (2026) WEB-DL 1080p от EniaHD | D | Movie Dubbing",
+   "Сводные сёстры / Шаги / Steps (2026) WEB-DL 720p | D | Movie Dubbing",
+   "Шаги / Steps (2026) WEB-DLRip | D | Movie Dubbing"
+  ]},
+  {"go": [["ТНТ"], ["rus"]], "now": [[], []], "titles": [
+   "Хочу на ТНТ [01-13] (2026) WEB-DL 1080p от Files-x",
+   "Хочу на ТНТ [01-13] (2026) WEB-DL 720p от Files-x",
+   "Хочу на ТНТ [01-13] (2026) WEB-DLRip от Files-x",
+   "Хочу на ТНТ [01x07 из 14] [Эфир от 31.10] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x08 из 14] [Эфир от 07.11] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x09 из 14] [Эфир от 14.11] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x10 из 14] [Эфир от 21.11] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x11 из 14] [Эфир от 28.11] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x12 из 14] [Эфир от 05.12] (2026) HDTV 1080р от Files-x",
+   "Хочу на ТНТ [01x13 из 14] [Эфир от 12.12] (2026) HDTV 1080р от Files-x"
+  ]},
+  {"go": [["Viasat History"], []], "now": [[], []], "titles": [
+   "Viasat History: Cмертоносная охота на ведьм / The Deadliest Witch Hunt (2025) HDTVRip 1080p | P1",
+   "Viasat History: Анатомия распятого / Anatomy of a Crucifixion (2023) HDTVRip 720p | Р1",
+   "Viasat History: Затерянные города инков / The Lost Cities of the Incas [01-02 из 02] (2026) HDTVRip 1080p | P1",
+   "Viasat History: Искатели утраченных фараонов / Raiders of the Lost Pharaohs [01-06 из 06] (2026) HDTVRip 1080p | P1",
+   "Viasat History: Леди Свобода - тайны символа / Lady Liberty: Secrets of an Icon (2026) HDTVRip 720p | Р1",
+   "Viasat History: Майя: война царств / The Maya: The War of Five Kingdoms [01-04 из 04] (2025) HDTVRip 1080p | P1",
+   "Viasat History: Настоящая история Дракулы / Dracula's True Story (2026) HDTVRip 1080p | P1",
+   "Viasat History: Потерянный замок Адзути / Azuchi, lost castle of the samurai (2025) HDTVRip 1080p | P1",
+   "Viasat History: Удивительная история римлян / L'histoire étonnante des Romains [01-04 из 04] (2025) HDTV 1080p | P1"
+  ]},
+  {"go": [["ELEKTRI4KA"], []], "now": [[], []], "titles": [
+   "Барашек Шон и Чудище Лохматое / Shaun the Sheep: The Beast of Mossy Bottom (2026) WEB-DL 1080p от ELEKTRI4KA | Локализованная версия",
+   "Вывоз (2026) WEB-DL 1080p от ELEKTRI4KA",
+   "Навар (2025) WEB-DL 1080p от ELEKTRI4KA",
+   "Навар (2025) WEB-DLRip от ELEKTRI4KA",
+   "Охота на императора (2026) WEB-DL 1080p от ELEKTRI4KA",
+   "Пранкер (2026) WEB-DL 2160p от ELEKTRI4KA | 4K | SDR",
+   "Сказка о потерянном времени (2026) WEB-DL 1080p от ELEKTRI4KA",
+   "Сказка о потерянном времени (2026) WEB-DLRip от ELEKTRI4KA"
+  ]},
+  {"go": [["AniPLague"], ["rus"]], "now": [["AniPlague"], ["rus"]], "titles": [
+   "Блич: Тысячелетняя кровавая война / Bleach: Sennen Kessen-hen [04x01-03 из 10] (2026) WEBRip 1080p | AniPlague",
+   "Власть книжного червя / Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen [04x01-10 из 24] (2026) WEBRip 1080p | AniPlague",
+   "Выдающиеся звери / Beastars [03x13-24 из 24] (2026) WEBRip 1080p | AniPlague",
+   "Искры завтрашнего дня / История электричества в двадцатом веке / Nijuuseiki Denki Mokuroku: Eureka Evrika / Sparks of Tomorrow [01x01-03 из 13] (2026) WEBRip 1080p | AniPlague",
+   "Магическая битва / Jujutsu Kaisen [S03] (2026) WEBRip 1080p | AniPlague"
+  ]},
+  {"go": [[], []], "now": [["RuDub"], ["rus"]], "titles": [
+   "Криминальный кодекс / Криминальная ДНК / DNA do Crime / Criminal Code [S01] (2023) WEB-DLRip-AVC от DoMiNo & селезень | RuDub",
+   "Криминальный кодекс / Криминальная ДНК / DNA do Crime / Criminal Code [S02] (2025) WEB-DLRip-AVC от DoMiNo & селезень | RuDub",
+   "Линия огня / Line of Fire [01x01-09 из 18] (2026) WEB-DL 1080p | RuDub",
+   "Наследие: Правдивая история \"Лос-Анджелес Лейкерс\" / Legacy: The True Story of the LA Lakers [S01] (2022) WEBRip | RuDub",
+   "Ферма / Homestead: The Series [S02] (2026) WEB-DL 1080p | RuDub"
+  ]},
+  {"go": [["DreamCast", "Дубляж"], []], "now": [["AniBaza", "Dream Cast", "JAM", "Дубляж", "Дубляжная"], ["rus"]], "titles": [
+   "Даже у студсовета есть косяки! / Seitokai ni mo Ana wa Aru! [01x01-08 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, AniBaza, JAMClub, DreamCast",
+   "История о перекуре за супермаркетом / Super no Ura de Yani Suu Futari [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, AniBaza, JAMClub, DreamCast",
+   "История электричества в 20 веке / Nijuuseiki Denki Mokuroku: Eureka Evrika [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, AniBaza, Youkai Studio, JAMClub, DreamCast"
+  ]},
+  {"go": [["DreamCast", "Дубляж"], []], "now": [["Dream Cast", "Дубляж", "Дубляжная"], []], "titles": [
+   "Ночь дурака / Fool Night [01x01-04 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, Студийный Огурчик, DreamCast",
+   "Операция: Семейка Ёдзакура / Yozakura-san Chi no Daisakusen [02x01-21 из 24] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, DreamCast",
+   "Ты и я — полные противоположности / Seihantai na Kimi to Boku [S02] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, DreamCast"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["AniLiberty", "Dream Cast"], ["rus"]], "titles": [
+   "О моём перерождении в меч / Tensei shitara Ken Deshita [02x01-10 из 12] (2026) WEBRip 1080p от MoscowGolem | L | DreamCast, AniLiberty",
+   "Шaльнoй пoслeдний бoсс явился! / Yasei no Last Boss ga Arawareta! [02x01-11 из 12] (2026) WEBRip 1080p | L | DreamCast, AniLiberty",
+   "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником / Mezametara Saikyou Soubi to Uchuusenmochi Datta node [01x01-10 из 12] (2026) WEBRip 1080p | L | DreamCast, AniLiberty"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["WinMedia", "Дубляж"], ["rus"]], "titles": [
+   "Остров забвения / Forgotten Island (2026) BDRemux 1080p | D | WinMedia",
+   "Остров забвения / Forgotten Island (2026) BDRip 1080p от New-Team | D | WinMedia",
+   "Остров забвения / Forgotten Island (2026) UHD BDRemux 2160p | 4K | HDR10+ | Dolby Vision P7 | D | WinMedia"
+  ]},
+  {"go": [["НСТ"], ["rus"]], "now": [[], []], "titles": [
+   "Nat Geo Wild: Змеи-монстры / Monster Snakes (2019) HDTV 1080p | P1",
+   "Главный конструктор (1980) WEBRip от New-Team",
+   "Таинственный лес Германии / Germany's Mystic Forest (2020) HDTV 1080i | P1"
+  ]},
+  {"go": [["AniLibria", "AniStar", "Дубляж"], ["rus"]], "now": [["AniLibria", "AniStar", "DEEP", "Дубляж"], ["rus"]], "titles": [
+   "О моём перерождении в слизь / Tensei Shitara Slime Datta Ken [S04] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | L, D | AniLibria, AniStar, DEEP",
+   "О моём перерождении в слизь / Tensei shitara Slime Datta Ken [S04] (2026) WEBRip 1080p от KORSARS | D, L | DEEP, AniStar, AniLibria"
+  ]},
+  {"go": [["AniLibria", "DreamCast", "Red Head Sound"], ["rus"]], "now": [["AniLibria", "Dream Cast", "Red Head Sound"], ["rus"]], "titles": [
+   "Дара из Рэйвы / Reiwa no Dara-san [S01] (2026) WEBRip 1080p | L, P | DreamCast, AniLibria, Red Head Sound",
+   "Тайная битва за престол сильнейшего принца-дуралея / Saikyou Degarashi Ouji no Anyaku Teii Arasoi [S01] (2026) WEBRip 1080p | L, P | DreamCast, AniLibria, Red Head Sound"
+  ]},
+  {"go": [["AniPLague", "МИР"], ["rus"]], "now": [["AniPlague"], ["rus"]], "titles": [
+   "Реинкарнация безработного: История о приключениях в другом мире / Mushoku Tensei: Isekai Ittara Honki Dasu [S03] (2026) WEBRip 1080p | AniPlague",
+   "Рыцарь-скелет в ином мире / Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chuu [02x01-02 из 12] (2026) WEBRip 1080p | AniPlague"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["Dream Cast"], []], "titles": [
+   "Магический исследователь: Переродившись в друга главного героя эроге, я буду жить свободно, используя мои знания эроге / Magical Explorer [01x01-12 из 13] (2026) WEBRip 1080p | L | DreamCast, Flowers Media",
+   "Одолженная мной магия будет принудительно изъята посредством возобновляемого кредита / Kashita Maryoku wa Revo Barai de Kyousei Choushuu [01x01-11 из 12] (2026) WEBRip 1080p | L | DreamCast, Flowers Media"
+  ]},
+  {"go": [["HDRezka", "Дубляж"], []], "now": [["CPI Films", "HDRezka", "Дубляж"], []], "titles": [
+   "Плетёный муж / Wicker (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | CPI Films, HDRezka Studio",
+   "Плетёный муж / Wicker (2026) WEB-DL 720p от New-Team | D, P | CPI Films, HDRezka Studio"
+  ]},
+  {"go": [["Viasat History", "МИР"], []], "now": [[], []], "titles": [
+   "Viasat History: Византия: тысячелетие изменившее мир / Byzantium: A Thousand Years That Changed the World (2026) HDTVRip 720p | Р1",
+   "Viasat History: Затерянный мир висячих садов / Lost World of the Hanging Gardens (2024) HDTVRip 1080p | P1"
+  ]},
+  {"go": [["Дубляж", "МИР"], []], "now": [["Дубляж"], []], "titles": [
+   "Мир отомэ-игр - это тяжёлый мир для мобов / Otomege Sekai wa Mob ni Kibishii Sekai Desu [S02] (2026) WEBRip 1080p | D | ИВИ",
+   "Сильнейшая ведьма в мире стартовала / Sekai Saikyou no Majo, Hajimemashit [01x01-11 из 12] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | D | NDA Studio"
+  ]},
+  {"go": [["Дубляж", "Мосфильм"], ["rus"]], "now": [["Дубляж", "Мосфильм-Мастер"], ["rus"]], "titles": [
+   "Жизнь Чака / The Life of Chuck (2024) BDRip 720p от DoMiNo & селезень | D | Мосфильм-Мастер",
+   "Тайная жизнь вещей / I, Object (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Мосфильм-Мастер"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["AniBaza", "Дубляж", "Дубляжная"], []], "titles": [
+   "Маска вермильона / Shuiro no Kamen [01x01-09 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, AniBaza, Youkai Studio, Drea",
+   "Сасаки и Пи / Sasaki to P-chan [S01] (2024) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, AniBaza"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["CPI Films", "Дубляж"], []], "titles": [
+   "Плетёный муж / Wicker (2026) WEB-DL 1080p от New-Team | D | CPI Films",
+   "Плетёный муж / Wicker (2026) WEB-DLRip от DoMiNo & селезень | D | CPI Films"
+  ]},
+  {"go": [[], []], "now": [["AniLiberty"], ["rus"]], "titles": [
+   "Голубая шкатулка / Ao no Hako / Blue Box [02x10 из 12] (2026) WEBRip 1080p by ZaLmanVsk | L | AniLiberty",
+   "Я подружился со второй самой симпатичной девушкой в классе / Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta [S01] (2026) BDRip 1080p | AniLiberty"
+  ]},
+  {"go": [[], []], "now": [["Kazoku Project"], ["rus"]], "titles": [
+   "Невероятные приключения ДжоДжо: Гонка «Стальной шар» / Steel Ball Run: JoJo no Kimyou na [01-12 из XX] (2026) WEB-DL 1080p | Kazoku Project",
+   "Шоу для взрослых: Цирк «Подсолнух» / Grow Up Show - Himawari no Circus-dan [01-13 из 13] (2026) WEB-DL 1080p | Kazoku Project"
+  ]},
+  {"go": [["Amazing Dubbing", "Levelin", "Дубляж"], ["rus"]], "now": [["Amazing Dubbing", "Дубляж"], ["rus"]], "titles": [
+   "Поднятие уровня в одиночку / Ore dake Level Up na Ken / Solo Leveling [S01] (2024) BDRip-HEVC 1080p | D | Amazing Dubbing"
+  ]},
+  {"go": [["Amazing Dubbing", "Red Head Sound", "МИР"], ["rus"]], "now": [["Amazing Dubbing", "AniLiberty", "Dream Cast", "JAM", "Red Head Sound"], ["rus"]], "titles": [
+   "Рыцарь-скелет в ином мире / Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chuu [S02] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | L, P | Dream Cast + JAM CLUB, AniLiberty, Red Head Sound, Amazing Dubbing"
+  ]},
+  {"go": [["Amazing Dubbing", "SHIZA", "SHIZA Project", "МИР"], ["rus"]], "now": [["Amazing Dubbing", "Dream Cast", "SHIZA Project"], ["rus"]], "titles": [
+   "Отверженная святая и её гастрономическое путешествие в другом мире / Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car o Shoukan Shimashita [S01] (2026) WEBRip 1080p by ZaLmanVsk | L | Dream Cast, SHIZA Project, Amazing Dubbing"
+  ]},
+  {"go": [["Amber", "AniLibria", "Flarrow Films", "TVShows", "Дубляж"], ["rus"]], "now": [["Amber", "AniBaza", "AniLibria", "Dream Cast", "Flarrow Films", "JAM", "TVShows", "Дубляж", "Дубляжная", "Студийная Банда"], ["rus"]], "titles": [
+   "Дандадан / Dandadan / Dan Da Dan [S01] (2024) BDRip-HEVC 1080p | D, P, L | Студийная Банда, Flarrow Films, Дубляжная, AniBaza, Amber, TVShows, AniLibria, Dream Cast, JAM CLUB"
+  ]},
+  {"go": [["Amber", "DreamCast", "StudioBand", "Дубляж", "МИР"], ["rus"]], "now": [["Amber", "AniBaza", "Dream Cast", "JAM", "Дубляж", "Дубляжная", "Студийная Банда"], ["rus"]], "titles": [
+   "Цугаи загробного мира / Yomi no Tsugai [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | D, P, L | ТО Дубляжная, StudioBand, Amber, AniBaza, JAMClub, DreamCast"
+  ]},
+  {"go": [["AniDUB", "AniFilm", "AniLibria", "AniMedia", "Kansai", "Reanimedia", "SHIZA", "SHIZA Project"], ["rus"]], "now": [["AniBaza", "AniDUB", "AniFilm", "AniLibria", "Kansai", "Reanimedia", "SHIZA Project", "Дубляжная"], ["rus"]], "titles": [
+   "Вайолет Эвергарден / Violet Evergarden [S01 + Special + Movies] (2018-2020) BDRip-HEVC 1080p | Reanimedia, Дубляжная, Kansai, AniLibria, AniBaza, SHIZA Project, AniDUB, AniFilm"
+  ]},
+  {"go": [["AniDUB", "AniLibria", "AniMedia", "Kansai", "Onibaku", "SHIZA", "SHIZA Project"], ["rus"]], "now": [["AniDUB", "AniLibria", "AniMedia", "Anything-group", "Kansai", "Onibaku", "SHIZA Project"], ["rus"]], "titles": [
+   "Город, в котором меня нет / Boku Dake ga Inai Machi [S01] (2016) BDRip-HEVC 1080p | AniDUB, Kansai, AniMedia, Onibaku Group, AniLibria, SHIZA Project, Anything Group"
+  ]},
+  {"go": [["AniDUB", "AniLibria", "AniMedia", "Reanimedia", "SHIZA", "SHIZA Project", "StudioBand", "Дубляж"], ["rus"]], "now": [["AniBaza", "AniDUB", "AniLibria", "Reanimedia", "SHIZA Project", "Дубляж", "Студийная Банда"], ["rus"]], "titles": [
+   "Звёздное дитя / Ребёнок идола / Ребёнок айдола / Oshi no Ko [S01-03] (2023-2026) BDRip-HEVC 1080p | D, L | Reanimedia, CalliopeHouse, StudioBand, AniLibria, AniBaza, SHIZA Project, AniDUB Online"
+  ]},
+  {"go": [["AniLibria", "AniStar", "Дубляж"], ["rus"]], "now": [["AniLibria", "AniStar", "DEEP", "Dream Cast", "Дубляж"], ["rus"]], "titles": [
+   "Монолог фармацевта / Записки аптекаря / Kusuriya no Hitorigoto [03x01-11 из 24] (2026) WEBRip 1080p by ZaLmanVsk | L, D | AniLibria, Dream Cast, DEEP, AniStar"
+  ]},
+  {"go": [["AniLibria", "DreamCast", "Red Head Sound", "МИР"], ["rus"]], "now": [["AniLibria", "Dream Cast", "Red Head Sound"], ["rus"]], "titles": [
+   "Рыцарь-скелет в ином мире / Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chuu II [S02] (2026) WEBRip 1080p | L, P | DreamCast, AniLibria, Red Head Sound"
+  ]},
+  {"go": [["AniLibria", "DreamCast", "StudioBand", "Дубляж"], ["rus"]], "now": [["AniLibria", "Dream Cast", "Дубляж", "Студийная Банда"], ["rus"]], "titles": [
+   "Клеватесс: Король демонических зверей, младенец и герой-нежить / Clevatess II: Majuu no Ou to Akago to Shikabane no Yuusha [S02] (2026) | D, L | StudioBand, DreamCast, AniLibria"
+  ]},
+  {"go": [["AniLibria", "DreamCast"], ["rus"]], "now": [["AniLibria", "Dream Cast"], ["rus"]], "titles": [
+   "Мужчинa срeдних лeт из глубинки стaнoвится мaстeрoм мeчa / Katainaka no Ossan, Kensei ni Naru / From Old Country Bumpkin to Master Swordsman [S02] (2026) WEBRip 1080p | L | DreamCast, AniLibria"
+  ]},
+  {"go": [["AniLibria", "Дубляж"], ["rus"]], "now": [["AniLibria", "Dream Cast", "Дубляж"], ["rus"]], "titles": [
+   "Не слишком ли ты сладкая, Бог соли Сато / Shiotaiou no Satou-san ga Ore ni dake Amai [01x01-11 из 12] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | D, L | AniLibria, Dream Cast"
+  ]},
+  {"go": [["AniLibria"], ["rus"]], "now": [["AniLibria", "Dream Cast"], ["rus"]], "titles": [
+   "Скaзaниe oб oбручaльных кoльцaх / Kekkon Yubiwa Monogatari [S01] (2024) BDRip-HEVC 1080p | L | Dream Cast, AniLibria"
+  ]},
+  {"go": [["AniMedia", "Reanimedia"], ["rus"]], "now": [["AniBaza", "Reanimedia"], ["rus"]], "titles": [
+   "Прощай, Лара / Sayonara Lara [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | P, L | Reanimedia, AniBaza"
+  ]},
+  {"go": [["AniStar", "DreamCast", "Дубляж", "МИР"], ["rus"]], "now": [["AniStar", "Dream Cast", "Дубляж", "Дубляжная"], ["rus"]], "titles": [
+   "Реинкарнация безработного: История о приключениях в другом мире / Mushoku Tensei: Isekai Ittara Honki Dasu [S03] (2026) WEBRip 1080p от MoscowGolem | D, L | ТО Дубляжная, DreamCast, AniStar"
+  ]},
+  {"go": [["DreamCast", "StudioBand", "Дубляж", "НСТ"], ["rus"]], "now": [["Dream Cast", "Дубляж", "Студийная Банда"], []], "titles": [
+   "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку / Kyouran Reijou Nia Liston [01x01-10 из 25] (2026) WEBRip 1080p | D, L | StudioBand, DreamCast"
+  ]},
+  {"go": [["DreamCast", "StudioBand"], []], "now": [["AniBaza", "Dream Cast", "Студийная Банда"], []], "titles": [
+   "Хоть я и бездарная злодейка / Futsutsuka na Akujo dewa Gozaimasu ga [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | P, L | StudioBand, AniBaza, DreamCast"
+  ]},
+  {"go": [["DreamCast", "Дубляж"], []], "now": [["DEEP", "Dream Cast", "Дубляж"], []], "titles": [
+   "Табакошка / Yani Neko [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | DEEP, DreamCast"
+  ]},
+  {"go": [["DreamCast", "НСТ"], ["rus"]], "now": [["Dream Cast"], []], "titles": [
+   "Монстрик Карамелька / Otome Kaijuu Caramelise [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | L | DreamCast, Youkai Studio"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["AniBaza", "Dream Cast"], []], "titles": [
+   "Магия вернувшегося должна быть особенной / Kikansha no Mahou wa Tokubetsu desu [02x01-10 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | L | AniBaza, DreamCast"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["AniLiberty", "Dream Cast", "Kazoku Project"], ["rus"]], "titles": [
+   "Я встречаюсь с тёмным призывателем / Dark Summoner to Dekiteiru [01x01-10 из 12] (2026) WEBRip 1080p by MoscowGolem | L | DreamCast, AniLiberty, Kazoku"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["Dream Cast", "JAM"], ["rus"]], "titles": [
+   "Железный котелок Жана / Tetsunabe no Jan! [S01] (2026) WEBRip-HEVC 1080p by VLDeshka | L | JAMClub, DreamCast"
+  ]},
+  {"go": [["DreamCast"], []], "now": [["Dream Cast", "Kazoku Project"], ["rus"]], "titles": [
+   "Я встречаюсь с тёмным призывателем / Dark Summoner to Dekiteiru [01x01-10 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | L | DreamCast, Kazoku"
+  ]},
+  {"go": [["ELEKTRI4KA", "Дубляж"], []], "now": [["Баритон", "Дубляж"], ["rus"]], "titles": [
+   "Лидия и Всадник Тумана / Lydia et le vaisseau des tempêtes / Lydia and the Mist Rider (2026) WEB-DL 1080p от ELEKTRI4KA | D | Баритон | Локализованная версия"
+  ]},
+  {"go": [["ELEKTRI4KA", "Дубляж"], []], "now": [["Дубляж"], []], "titles": [
+   "Новые приключения Нильса / Ni er si qi e lu xing ji / Nils: The New Adventure (2026) WEB-DL 1080p от ELEKTRI4KA | D | Official"
+  ]},
+  {"go": [["ELEKTRI4KA"], []], "now": [["Vox Records"], ["rus"]], "titles": [
+   "Идеальный шторм / Balandrau, vent salvatge (2026) BDRip 1080p от ELEKTRI4KA | P | Vox Records | Official"
+  ]},
+  {"go": [["Flarrow Films", "Red Head Sound", "Дубляж"], ["rus"]], "now": [["Flarrow Films", "MovieDalen", "Red Head Sound", "Дубляж"], ["rus"]], "titles": [
+   "Крэйвен-охотник / Kraven: The Hunter (2024) BDRip 720p от DoMiNo & селезень | D | MovieDalen, Red Head Sound, Flarrow Films"
+  ]},
+  {"go": [["Flarrow Films", "Дубляж"], ["rus"]], "now": [["Flarrow Films", "Movie Dubbing", "Дубляж", "Дубляжная", "Студийная Банда"], ["rus"]], "titles": [
+   "Истребитель демонов: Бесконечная крепость / Kimetsu no Yaiba Movie: Mugen Jou-hen (2025) BDRip 1080p от EniaHD | D | Movie Dubbing, Flarrow Films, Студийная Банда, Дубляжная"
+  ]},
+  {"go": [["HDRezka", "Jaskier", "LostFilm", "NewComers", "Red Head Sound", "TVShows", "Кубик в Кубе", "Сербин"], ["rus"]], "now": [["HDRezka", "Jaskier", "LostFilm", "NewComers", "Red Head Sound", "TVShows", "Кубик в Кубе", "Ю. Сербин"], ["rus"]], "titles": [
+   "Сёгун / Shôgun / Shogun [S01] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, Jaskier, TVShows, Кубик в Кубе, NewComers, Red Head Sound, Сербин"
+  ]},
+  {"go": [["HDRezka", "LE-Production", "Red Head Sound"], ["rus"]], "now": [["HDRezka", "LE-Production", "Red Head Sound", "Syncmer", "Дубляжная"], ["rus"]], "titles": [
+   "Рустер / Rooster [S01] (2026) WEB-DL 1080p | Syncmer, HDrezka Studio, Red Head Sound, Дубляжная, LE-Production"
+  ]},
+  {"go": [["HDRezka", "LeDoyen", "TVShows", "Дубляж", "НСТ"], ["rus", "ukr"]], "now": [["HDRezka", "LeDoyen", "TVShows", "WinMedia", "Дубляж", "Продубляж"], ["rus", "ukr"]], "titles": [
+   "Миньоны и монстры / Minions & Monsters (2026) BDRemux 1080p | D, P | ПроДубляж, HDRezka Studio, WinMedia, TVShows, LeDoyen"
+  ]},
+  {"go": [["HDRezka", "LostFilm", "NewComers", "Red Head Sound", "TVShows"], ["rus"]], "now": [["HDRezka", "LostFilm", "NewComers", "Red Head Sound", "TVShows", "WinMedia"], ["rus"]], "titles": [
+   "Бегущий по лезвию 2099 / Blade Runner 2099 [S01] (2026) WEB-DL 1080p | NewComers, HDrezka Studio, LostFilm, TVShows, Red Head Sound, WinMedia"
+  ]},
+  {"go": [["HDRezka", "LostFilm", "Red Head Sound", "TVShows"], ["rus"]], "now": [["HDRezka", "LostFilm", "Red Head Sound", "TVShows", "Дубляжная"], ["rus"]], "titles": [
+   "12 12 12 / 12 12 12 [01x01-06 из 08] (2026) WEB-DL 1080p | LostFilm, TVShows, Red Head Sound, HDrezka Studio, Дубляжная"
+  ]},
+  {"go": [["HDRezka", "TVShows", "Дубляж"], ["rus"]], "now": [["HDRezka", "TVShows", "WinMedia", "Дубляж"], ["rus"]], "titles": [
+   "Бэтмен: Падение рыцаря. Часть вторая / Batman: Knightfall, Part 2 - Knightquest (2026) BDRip 1080p от New-Team | D, P | TVShows, WinMedia, HDrezka Studio"
+  ]},
+  {"go": [["HDRezka", "Дубляж"], []], "now": [["HDRezka", "WinMedia", "Дубляж"], ["rus"]], "titles": [
+   "Бэтмен: Падение рыцаря. Часть вторая / Batman: Knightfall, Part 2 - Knightquest (2026) BDRip 720p от New-Team | D, P | WinMedia, HDrezka Studio"
+  ]},
+  {"go": [["HDRezka", "МИР"], []], "now": [["HDRezka"], []], "titles": [
+   "Вторая мировая война: в тылу врага / World War II: Behind Enemy Lines [S01] (2026) WEB-DL 720p от New-Team | P | VSI Тель-Авив, HDRezka Studio"
+  ]},
+  {"go": [["HDRezka"], []], "now": [["HDRezka", "WinMedia"], ["rus"]], "titles": [
+   "Король гольфа / Stick [01-02х01-18 из 20] (2025) WEB-DLRip-AVC от DoMiNo & селезень | WinMedia, HDrezka Studio"
+  ]},
+  {"go": [["Jaskier", "TVShows"], ["rus"]], "now": [["Jaskier", "RuDub", "TVShows"], ["rus"]], "titles": [
+   "Чёрный снег / Black Snow [S01] (2022) WEB-DL 1080p | Jaskier, TVShows, RuDub"
+  ]},
+  {"go": [["Jetix", "Shaman"], []], "now": [["Jetix"], []], "titles": [
+   "Шаман Кинг / Shaman King [01-64 из 64] (2001-2002) HDTVRip 720p от SDIncorporation | JetiX"
+  ]},
+  {"go": [["Jetvis"], ["rus"]], "now": [["Jetvis Studio"], ["rus"]], "titles": [
+   "Декстер: Воскрешение / Dexter: Resurrection [02x01-04 из 10] (2026) WEBRip 1080p | Jetvis"
+  ]},
+  {"go": [["LE-Production", "Red Head Sound", "TVShows"], ["rus"]], "now": [["LE-Production", "Red Head Sound", "TVShows", "WinMedia"], ["rus"]], "titles": [
+   "Клиника / Scrubs [S01] (2026) WEB-DL 1080p | WinMedia, TVShows, Red Head Sound, LE-Production"
+  ]},
+  {"go": [["LostFilm", "НСТ"], ["rus"]], "now": [["LostFilm"], ["rus"]], "titles": [
+   "Институт / The Institute [02х01-06 из 08] (2026) WEB-DLRip-AVC от DoMiNo & селезень | P | LostFilm"
+  ]},
+  {"go": [["NewStudio"], ["rus"]], "now": [["NewStudio", "RuDub"], ["rus"]], "titles": [
+   "Осадок / Пылепад / Dustfall [S01] (2026) WEBRip 1080p | NewStudio, RuDub"
+  ]},
+  {"go": [["Red Head Sound", "TVShows"], ["rus"]], "now": [["Red Head Sound", "TVShows", "WinMedia"], ["rus"]], "titles": [
+   "Клиника / Scrubs [S02] (2026) WEB-DL 1080p | WinMedia, TVShows, Red Head Sound"
+  ]},
+  {"go": [["Shaman"], []], "now": [[], []], "titles": [
+   "Из глубин времен. Загадка женщины-шамана / Unearthed. The Mystery of the Shaman Woman (2024) HDTVRip 1080p | P1"
+  ]},
+  {"go": [["TVShows", "Дубляж"], ["rus"]], "now": [["AniBaza", "Dream Cast", "TVShows", "Дубляж", "Студийная Банда"], ["rus"]], "titles": [
+   "Дандадан / Dandadan / Dan Da Dan [S02] (2025) BDRip-HEVC 1080p | D, P, L | Студийная Банда, AniBaza, TVShows, Dream Cast"
+  ]},
+  {"go": [["Viasat History", "Королев"], ["rus"]], "now": [[], []], "titles": [
+   "Viasat History: Королевы боя / Queens of Combat (2025) HDTVRip 1080p | P1"
+  ]},
+  {"go": [["Акира"], ["rus"]], "now": [[], []], "titles": [
+   "Маугли и Акира. Новые приключения / Adventures of Akira and Mowgli [S01-02] (2023) WEB-DL 1080p | D"
+  ]},
+  {"go": [["Гоблин", "Дубляж", "Киномания"], ["rus"]], "now": [["CPIG", "Д. Пучков", "Дубляж", "Киномания"], ["rus"]], "titles": [
+   "Хищник / Predator (1987) UHD WEB-DL 2160p | 4K | HDR | Dolby Vision P8 | D, Р, A | CPIG, Киномания, Гоблин"
+  ]},
+  {"go": [["Гоблин"], ["rus"]], "now": [["AniLiberty", "Dream Cast"], ["rus"]], "titles": [
+   "Я перевоплотился в гоблина, вопросы есть? / Tensei Goblin dakedo Shitsumon aru? [01-11 из 12] (2026) WEBRip 1080p by ZaLmanVsk | L | AniLiberty, Dream Cast, Flowers Media"
+  ]},
+  {"go": [["Дубляж", "МИР"], []], "now": [["Dream Cast", "Дубляж", "Дубляжная"], []], "titles": [
+   "Реинкарнация безработного: История о приключениях в другом мире / Mushoku Tensei: Isekai Ittara Honki Dasu [S03] (2026) WEBRip 1080p от VLDeshka | D, L | ТО Дубляжная, Dream Cast"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["AniBaza", "Дубляж"], []], "titles": [
+   "Разгневанная леди поклялась отомстить / Buchigire Reijou wa Houfuku o Chikaimashita. [S01] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | D, L | IVI, AniBaza"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["DEEP", "Дубляж"], []], "titles": [
+   "Монолог фармацевта / Kusuriya no Hitorigoto [03x01-11 из 24] (2026) WEBRip-HEVC 1080p by VLDeshka | D | DEEP"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Dream Cast", "Дубляж", "Дубляжная"], []], "titles": [
+   "Голубая шкатулка / Ao no Hako [02x01-09 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, Dream Cast"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Dream Cast", "Дубляж"], []], "titles": [
+   "Переродившаяся великая святая скрывает, что она святая / Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu [01x01-12 из 13] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | D, L | IVI, Dream Cast"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Kazoku Project", "Дубляж", "Дубляжная"], ["rus"]], "titles": [
+   "Ледяная стена / Koori no Jouheki [02x01-11 из 12] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L | ТО Дубляжная, Kazoku Project"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["MovieDalen", "Дубляж"], ["rus"]], "titles": [
+   "Муфаса: Король Лев / Mufasa: The Lion King (2024) BDRip 720p от DoMiNo & селезень | D | MovieDalen"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Red Head Sound", "Дубляж"], ["rus"]], "titles": [
+   "Властелин колец: Кольца власти / The Lord of the Rings: The Rings of Power [S03] (2026) WEB-DL 1080p | D | RHS"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Дубляж", "Дубляжная"], []], "titles": [
+   "Отель для нелюдей / Hotel Inhumans [02x01-06 из 13] (2026) WEBRip-HEVC 1080p by VLDeshka | D, L2 | ТО Дубляжная, JAMСlub"
+  ]},
+  {"go": [["Интер"], ["ukr"]], "now": [["Інтер"], ["ukr"]], "titles": [
+   "Футбол. Чемпионат Италии 2026-2027. 15-й тур. Интер М - Торино [13.12] (2026) WEBRip 720р | 50fps"
+  ]},
+  {"go": [["Колобок"], ["rus"]], "now": [[], []], "titles": [
+   "Последний богатырь. Колобок (2026) WEB-DLRip-AVC от ExKinoRay"
+  ]},
+  {"go": [["Королев"], ["rus"]], "now": [[], []], "titles": [
+   "Королева ошибок [S01-02] (2026) WEB-DLRip-AVC от ExKinoRay"
+  ]},
+  {"go": [["МИР"], []], "now": [["Kazoku Project"], ["rus"]], "titles": [
+   "Цугаи загробного мира / Yomi no Tsugai [01-24 из 24] (2026) WEB-DL 1080p | Kazoku Project"
+  ]},
+  {"go": [["Россия"], []], "now": [[], []], "titles": [
+   "Хоккей. Кубок Первого Канала 2026 / 3-й матч / Россия - Казахстан [13.12] (2026) IPTV 1080i"
+  ]},
+  {"go": [["Яроцкий"], ["rus"]], "now": [["М. Яроцкий"], ["rus"]], "titles": [
+   "Последнее искушение Бекки / The Last Temptation of Becky (2026) BDRip 1080p от New-Team | А | Яроцкий"
+  ]},
+  {"go": [[], []], "now": [["Akimbo Production"], ["rus"]], "titles": [
+   "Это не загадочное убийство / This Is Not a Murder Mystery [S01] (2025) WEB-DL 1080p | P | Akimbo Production"
+  ]},
+  {"go": [[], []], "now": [["AniLiberty", "Dream Cast"], ["rus"]], "titles": [
+   "Магический исследователь: Переродившись в друга главного героя эроге, я буду жить свободно, используя мои знания эроге / Magical Explorer [01x01-12 из 13] (2026) WEBRip-HEVC 1080p by ZaLmanVsk | L | AniLiberty, Dream Cast"
+  ]},
+  {"go": [[], []], "now": [["AniLiberty", "Дубляжная"], ["rus"]], "titles": [
+   "История о перекуре за супермаркетом / Super no Ura de Yani Suu Futari [S1] (2026) WEB-DL 1080p | ТО Дубляжная, AniLiberty"
+  ]},
+  {"go": [[], []], "now": [["Digi Media"], ["rus"]], "titles": [
+   "Хорошая дочь / The Good Daughter [S01] (2026) WEB-DLRip-AVC от DoMiNo & селезень | Digi Media"
+  ]},
+  {"go": [[], []], "now": [["Dream Cast"], []], "titles": [
+   "Перерождение в аристократа со способностью анализа / Tensei Kizoku, Kantei Skill de Nariagaru [03x01-11 из 12] (2026) WEBRip 1080p by ZaLmanVsk | L | Dream Cast, AiLiberty"
+  ]},
+  {"go": [[], []], "now": [["DubLikTV"], ["rus"]], "titles": [
+   "С девяти до шести / Nain tu sikseu / Nine to Six [01x01-06 из 12] (2026) WEB-DL 1080p | L | DubLikTV"
+  ]}
+ ],
+ "rutracker": [
+  {"go": [["Россия"], []], "now": [[], []], "titles": [
+   "Без сидов (Режиссер) [2003, Россия, драма]",
+   "Брат (Алексей Балабанов) [1997, Россия, криминал, DVDRip]",
+   "Брат 2 (Алексей Балабанов) [2000, Россия, боевик, DVDRip]",
+   "Глухарь / Сезон: 1 / Серии: 1-32 из 32 (Сергей Коротаев) [2008, Россия, детектив, DVDRip]",
+   "Дата темы (Режиссер) [2014, Россия, драма]",
+   "Дата темы 1969 (Режиссер) [2015, Россия, драма]",
+   "Дата темы 30 февраля (Режиссер) [2016, Россия, драма]",
+   "Два пробела в дате темы (Режиссер) [2018, Россия, драма]",
+   "Два тега хвост (Режиссер) [2008, Россия, драма]",
+   "Другой класс magnet (Режиссер) [2017, Россия, драма]",
+   "Елки / Yolki (Тимур Бекмамбетов) [2010, Россия, комедия, DVDRip]",
+   "Ликвидация / Серии 1-14 из 14 (Сергей Урсуляк) [2007, Россия, драма, DVDRip]",
+   "Нулевой год (Режиссер) [2006, Россия, драма]",
+   "Отдельный фильм (Режиссер) [2001, Россия, драма]",
+   "Тема со второго раза (Режиссер) [2013, Россия, драма]"
+  ]},
+  {"go": [["Володарский"], ["rus"]], "now": [["Л. Володарский"], ["rus"]], "titles": [
+   "Крепкий орешек / Умри тяжело, но достойно / Неистребимый / Die hard (Джон МакТирнан / John McTiernan) [1988, США, Боевик, BDRip] AVO (Леонид Володарский (ранний))",
+   "Над Законом / Нико-1 / Above The Law (Эндрю Дэвис / Andrew Davis) [1988, США, боевик, криминал, драма, триллер, DVDRip-AVC] [FullScreen] AVO (Леонид Володарский) + Sub Rus, Eng + Original Eng",
+   "Неглубокая могила / Shallow Grave (Ричард Стайлз / Richard Styles) [1987, США, триллер, драма, ужасы, BDRip-AVC] AVO (Леонид Володарский)"
+  ]},
+  {"go": [["5 канал", "Володарский", "Л. Володарский"], ["rus"]], "now": [["5 канал", "Л. Володарский"], ["rus"]], "titles": [
+   "Герой-любовник / Ловелас / Loverboy (Джоан Миклин Сильвер / Joan Micklin Silver) [1989, США, Комедия, WEBRip] MVO (Петербург 5 канал) + AVO (Л. Володарский) + Original Eng"
+  ]},
+  {"go": [["Алексеев"], ["rus"]], "now": [["А. Алексеев"], ["rus"]], "titles": [
+   "Распутное детство / Maladolescenza / Puppy Love / Spielen wir Liebe (Пьер Джузеппе Мургия / Pier Giuseppe Murgia) [1977, Италия, Германия, драма, эротика, DVDRip] AVO (Алексеев)"
+  ]},
+  {"go": [["Видеосервис", "Михалев", "НСТ", "Санаев"], ["rus"]], "now": [["А. Михалёв", "Видеосервис", "ОРТ", "П. Санаев"], ["rus"]], "titles": [
+   "Дорогая, я уменьшил детей / Honey, I Shrunk the Kids (Джо Джонстон / Joe Johnston) [1989, США, фантастика, комедия, приключения, семейный, DVDRemux] [Fullscreen] 3x MVO (R5, ОРТ, Видеосервис) + 2x AVO (Михалев, Санаев) + Sub (Rus, Eng) + Original Eng"
+  ]},
+  {"go": [["Володарский", "Гаврилов"], ["rus"]], "now": [["А. Гаврилов", "Л. Володарский"], ["rus"]], "titles": [
+   "Побег к победе / Победа / Escape to Victory / Victory (Джон Хьюстон / John Huston) [1981, США, военный, драма, спорт, DVDRip] 2x AVO (Гаврилов, Володарский) + Original Eng"
+  ]},
+  {"go": [["Володарский", "Горчаков", "Махонько"], ["rus"]], "now": [["В. Горчаков", "Л. Володарский", "Махонько"], ["rus"]], "titles": [
+   "Тюряга / Взаперти / Lock Up (Джон Флинн / John Flynn) [1989, США, Драма, BDRip] AVO (Василий Горчаков) + AVO (Виктор Махонько) + (Леонид Володарский)"
+  ]},
+  {"go": [["Володарский", "МИР", "НТВ", "РенТВ", "Светла"], ["rus"]], "now": [["Л. Володарский", "РенТВ"], ["rus"]], "titles": [
+   "Маска красной смерти / The Masque Of The Red Death (Алан Биркиншоу / Alan Birkinshaw) [1989, США, триллер, ужасы, BDRip] VO (Владимир Герасимов (РенТВ)) + AVO (Леонид Володарский) + VO (Светлана Видео) + Sub Rus, Eng + Original Eng"
+  ]},
+  {"go": [["Гаврилов", "МИР"], []], "now": [["А. Гаврилов"], []], "titles": [
+   "Мозг мертв (Когда умирает мозг) / Brain Dead (Адам Саймон) [1990, США, ужасы / мистика, DVDRip] (Гаврилов)"
+  ]},
+  {"go": [["Гаврилов"], []], "now": [["А. Гаврилов"], []], "titles": [
+   "Омен 2: Дэмиен / Damien: Omen II (Дон Тейлор / Don Taylor, Майк Ходжис / Mike Hodges) [1978, США, ужасы, триллер, BDRip] AVO (Гаврилов)"
+  ]},
+  {"go": [["Герусов"], ["rus"]], "now": [["А. Герусов"], ["rus"]], "titles": [
+   "Переплет / Бывает и похуже / La patata bollente (Стено / Steno) [1979, Италия, комедия, WEB-DLRip-AVC] VO (Герусов) + Sub Ita + Original Ita"
+  ]},
+  {"go": [["Горчаков", "Живов", "Немахов"], ["rus"]], "now": [["В. Горчаков", "Ю. Живов", "Ю. Немахов"], ["rus"]], "titles": [
+   "Оно / It (Томми Ли Уоллес / Tommy Lee Wallace) [1990, США, Канада, ужасы, триллер, детектив, HDRip] AVO (Василий Горчаков) + AVO (Юрий Живов) + AVO (Юрий Немахов) + Original Eng + Sub (Rus)"
+  ]},
+  {"go": [["Дубляж", "Мосфильм"], ["rus"]], "now": [["Дубляж"], ["rus"]], "titles": [
+   "Признания в любви / Declaratie de dragost (Николае Коржос / Nicolae Corjos) [1985, Румыния, Драма, мелодрама, Screener] [Советская прокатная копия] Dub (Студия Мосфильм)"
+  ]},
+  {"go": [["Дьяков", "НТВ"], ["rus"]], "now": [["НТВ+", "С. Дьяков"], ["rus"]], "titles": [
+   "Услужливые девушки / Девушки из обслуги / Valet girls (Рафал Зелински / Rafal Zielinski) [1987, США, комедия, HDTVRip] DVO (НТВ+) + AVO (Сергей Дьяков)"
+  ]},
+  {"go": [["Дьяков"], ["rus"]], "now": [["С. Дьяков"], ["rus"]], "titles": [
+   "Амазонки золотого храма / Les amazones du temple d'or / Golden Temple Amazons (Ален Пайе / Alain Payet, Хесус Франко / Jesus Franco) [1986, Франция, приключения, эротика, BDRip-AVC] AVO (Сергей Дьяков)"
+  ]},
+  {"go": [["Дьяконов", "МИР"], ["rus"]], "now": [["Дьяконов"], ["rus"]], "titles": [
+   "Миранда / Miranda (Тинто Брасс / Tinto Brass) [1985, Италия, мелодрама, комедия, DVDRip-AVC] VO (Итальянец / VHS) + AVO (Дьяконов) + Original Ita"
+  ]},
+  {"go": [["Дьяконов", "НСТ"], ["rus"]], "now": [["Дьяконов"], ["rus"]], "titles": [
+   "Ключ / La chiave / The Key (Тинто Брасс / Tinto Brass, Джованни Бертолуччи / Giovanni Bertolucci) [1983, Италия, мелодрама, BDRip-AVC] AVO (Константин Дьяконов) + DVO + 2 VO + Sub Eng + Original Ita"
+  ]},
+  {"go": [["Живов"], ["rus"]], "now": [["Ю. Живов"], ["rus"]], "titles": [
+   "Невинное убийство / Сладкое убийство / Нежное убийство / Sweet Murder (Персивэл Рубенс / Percival Rubens) [1990, ЮАР, США, Триллер, LDRip] AVO (Юрий Живов) + Original Eng"
+  ]},
+  {"go": [["Козлов"], ["rus"]], "now": [["С. Козлов"], ["rus"]], "titles": [
+   "Закусочная «Будапешт» / Бар-закусочная «Будапешт» / Snack Bar Budapest (Тинто Брасс / Tinto Brass) [1988, Италия, Эротическая мелодрама, VHSRip-AVC] AVO (Сергей Козлов)"
+  ]},
+  {"go": [["Товбин"], ["rus"]], "now": [["Ю. Товбин"], ["rus"]], "titles": [
+   "МакВикар / McVicar / Roger Daltrey / The Who (Том Клегг / Tom Clegg) [1980, Великобритания, драма, DVDRip] AVO (Товбин) + Original Eng"
+  ]}
+ ],
+ "selezen": [
+  {"go": [["TVShows", "Дубляж"], ["rus"]], "now": [["MovieDalen", "TVShows", "Дубляж"], ["rus"]], "titles": [
+   "Следствие ведут овечки / The Sheep Detectives (2026) BDRip 720p от DoMiNo & селезень | D, P | MovieDalen, TVShows"
+  ]},
+  {"go": [["Дубляж", "Мосфильм"], ["rus"]], "now": [["Дубляж", "Мосфильм-Мастер"], ["rus"]], "titles": [
+   "Давление / Pressure (2026) BDRip 720p от DoMiNo & селезень | D | Мосфильм-Мастер"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["LineFilm", "Дубляж"], []], "titles": [
+   "Мотор Сити / Motor City (2025) WEB-DLRip-AVC от DoMiNo & селезень | D | LineFilm"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Movie Dubbing", "Дубляж"], []], "titles": [
+   "Зловещие мертвецы: Пекло / Evil Dead Burn (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Movie Dubbing"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Paragraph Media", "Дубляж"], ["rus"]], "titles": [
+   "Её личный ад / Her Private Hell (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Paragraph Media"
+  ]}
+ ],
+ "torrentby": [
+  {"go": [[], []], "now": [["Dragon Money Studio"], ["rus"]], "titles": [
+   "Астрал 6: Они уже здесь / Insidious: Out of the Further [2026, Ужасы, TSRip ] [TS] Dragon Money Studio [AD]",
+   "Жертва обстоятельств / Sacrifice [2025, Боевик, комедия, приключения, TSRip ] [TS] Dragon Money Studio [AD]",
+   "Мятеж / Mutiny (2026, боевик, криминал) [WEB-DLRip] Dragon Money Studio [AD]",
+   "Придурки / Idiots [2026, Комедия, криминал, TSRip ] [TS] Dragon Money Studio [AD]",
+   "Пункт назначения: Мост №13 / Tumbal Proyek / Project Sacrifice [2026, Ужасы, триллер, TSRip ] [TS] Dragon Money Studio [AD]",
+   "Спа-уикенд / Spa Weekend [2026, Комедия, TSRip ] [TS] Dragon Money Studio [AD]"
+  ]},
+  {"go": [["ELEKTRI4KA", "Дубляж"], []], "now": [["Leff Sound", "Дубляж"], ["rus"]], "titles": [
+   "Американский маньяк / Охотник / The Huntsman (2026) WEB-DL 1080p от ELEKTRI4KA | D | Leff Sound",
+   "Американский маньяк / Охотник / The Huntsman (2026) WEB-DLRip от ELEKTRI4KA | D | Leff Sound",
+   "Катастрофа. Удар из космоса / Rage of Stars (2026) WEB-DL 1080p от ELEKTRI4KA | D | Leff Sound",
+   "Катастрофа. Удар из космоса / Rage of Stars (2026) WEB-DLRip от ELEKTRI4KA | D | Leff Sound"
+  ]},
+  {"go": [["ELEKTRI4KA", "Гризли", "Дубляж"], []], "now": [["Leff Sound", "Дубляж"], ["rus"]], "titles": [
+   "Ночь с гризли / Grizzly Night (2026) BDRip 1080p от ELEKTRI4KA | D | Leff Sound",
+   "Ночь с гризли / Grizzly Night (2026) BDRip от ELEKTRI4KA | D | Leff Sound"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Leff Sound", "Дубляж"], ["rus"]], "titles": [
+   "Американский маньяк / Охотник / The Huntsman (2026) WEB-DL 720p от New-Team | D | Leff Sound",
+   "Американский маньяк / Охотник / The Huntsman (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Leff Sound"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["Paragraph Media", "Дубляж"], ["rus"]], "titles": [
+   "Между небом и землей / L'âme idéale / You Found Me (2025) WEB-DLRip от AR-Team | D | Paragraph Media",
+   "Поезд-призрак / Ghost Train (2024) WEB-DLRip от AR-Team | D | Paragraph Media"
+  ]},
+  {"go": [[], []], "now": [["Paragraph Media"], ["rus"]], "titles": [
+   "Поезд-призрак / Ghost Train (2024) BDRip 1080p | Р | Paragraph Media",
+   "Поезд-призрак / Goegiyeolcha / Ghost Train (2024) BDRip 720p от New-Team | P | Paragraph Media"
+  ]},
+  {"go": [["DeMon", "Дубляж"], ["rus"]], "now": [["Дубляж"], []], "titles": [
+   "Мегалодон / The Black Demon (2023) BDRip-AVC от DoMiNo & селезень | D, P"
+  ]},
+  {"go": [["ELEKTRI4KA", "Дубляж"], []], "now": [["Paragraph Media", "Дубляж"], ["rus"]], "titles": [
+   "Между небом и землей / L'âme idéale / You Found Me (2025) WEB-DL 1080p от ELEKTRI4KA | D | Paragraph Media"
+  ]},
+  {"go": [["HDRezka", "LostFilm", "TVShows", "Дубляж", "Сербин"], ["rus"]], "now": [["HDRezka", "LostFilm", "MovieDalen", "TVShows", "Дубляж", "Ю. Сербин"], ["rus"]], "titles": [
+   "Мандалорец и Грогу / The Mandalorian & Grogu (2026) UHD WEB-DL 2160p | 4K | SDR | D, P, A | MovieDalen, HDrezka Studio, TVShows, LostFilm, Сербин | IMAX"
+  ]},
+  {"go": [["TVShows"], ["rus"]], "now": [["TVShows", "WinMedia"], ["rus"]], "titles": [
+   "Соулм8йт / Soulm8te (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision Profile 8 | P | WinMedia, TVShows"
+  ]},
+  {"go": [["Гризли", "Дубляж"], []], "now": [["Leff Sound", "Дубляж"], ["rus"]], "titles": [
+   "Ночь с гризли / Grizzly Night (2026) BDRip 720p от DoMiNo & селезень | D | Leff Sound"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["CPI Films", "Дубляж", "заКАДРЫ"], ["rus"]], "titles": [
+   "Бухта Бэррона / Barron's Cove (2024) BDRip 1080p от New-Team | D, L | CPI Films, заКАДРЫ"
+  ]},
+  {"go": [["Дубляж"], []], "now": [["WinMedia", "Дубляж"], ["rus"]], "titles": [
+   "Мать Мария / Mother Mary (2026) BDRemux 1080p | D | WinMedia"
+  ]}
+ ]
+}

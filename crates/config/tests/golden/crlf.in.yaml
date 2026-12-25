@@ -1,0 +1,7 @@
+﻿---
+listenport: 9200
+Rutor:
+  host: "https://xn--80a.example"
+	parseDelay: 5
+  log: true	# комментарий после табуляции
+log: true

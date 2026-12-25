@@ -1,0 +1,11 @@
+config: listenport: "91l7" is not a number — using 0
+config: log: "yes" is not true/false — using false
+config: web: "off" is not true/false — using false
+config: timeSync: "1_000" is not a number — using 0
+config: timeSyncSpidr: "99999999999999999999" is not a number — using 0
+config: evercache.validHour: "two" is not a number — using 0
+config: tracksinterval.task0: "ninety" is not a number — using 0
+config: flaresolverr_go.headless: "1" is not true/false — using false
+config: Rutor.parseDelay: "700O" is not a number — using 0
+config: Rutor.useproxy: "yes" is not true/false — using false
+config: Kinozal.insecureSkipVerify: "on" is not true/false — using false

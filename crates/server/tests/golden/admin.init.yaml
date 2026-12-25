@@ -1,0 +1,21 @@
+apikey: "adminkey"
+devkey: "dk-live"
+scheduler: true
+trackscategory: "a&b <c>"
+globalproxy:
+  - pattern: \.onion
+    useAuth: true
+    username: puser
+    password: ppass
+    list:
+      - socks5://127.0.0.1:9050
+Rutor:
+  cookie: "rutor_sid=live"
+Kinozal:
+  login:
+    u: kuser
+    p: kpass
+Toloka:
+  login:
+    u: tuser
+    p: tpass

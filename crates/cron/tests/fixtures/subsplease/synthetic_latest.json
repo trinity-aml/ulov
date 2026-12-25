@@ -1,0 +1,34 @@
+{
+  "Golden Stable - 01": {
+    "show": "Golden Stable",
+    "episode": "01",
+    "page": "golden-stable",
+    "release_date": "Thu, 10 Sep 2026 17:32:07 +0000",
+    "downloads": [
+      {
+        "res": "720",
+        "magnet": "magnet:?xt=urn:btih:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&dn=720p&xl=734003200"
+      },
+      {
+        "res": "1080",
+        "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111&dn=1080p&xl=2147483648"
+      }
+    ]
+  },
+  "Golden Mutable - 01": {
+    "show": "Golden Mutable",
+    "episode": "01",
+    "page": "golden-mutable",
+    "release_date": "Thu, 10 Sep 2026 17:32:07 +0000",
+    "downloads": [
+      {
+        "res": "720",
+        "magnet": "magnet:?xt=urn:btih:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&dn=720p&xl=734003200"
+      },
+      {
+        "res": "1080",
+        "magnet": "magnet:?xt=urn:btih:%MUTABLE_HASH%&dn=1080p&xl=%MUTABLE_SIZE%"
+      }
+    ]
+  }
+}

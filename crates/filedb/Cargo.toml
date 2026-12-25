@@ -1,0 +1,18 @@
+[package]
+name = "ulov-filedb"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+flate2 = "1.1.11"
+ulov-config = { path = "../config" }
+jiff = "1.1.1"
+md-5 = "0.11.0"
+regex = "1.13.2"
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+tracing = "0.1.45"
+
+[dev-dependencies]
+tempfile = "3.27.0"

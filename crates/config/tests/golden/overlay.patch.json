@@ -1,0 +1,22 @@
+{
+  "LISTENPORT": 9200,
+  "apikey": null,
+  "devkey": null,
+  "synctrackers": null,
+  "ApiKey": "k",
+  "rutor": {"HOST": "https://rutor.patched", "Login": {"U": "nu"}},
+  "Rutor": {"log": true},
+  "kinozal": {"COOKIE": "kc=1", "useragent": "UA", "UserAgent": "UA2", "insecureskipverify": true, "FetchMode": "flaresolverr"},
+  "flaresolverr_go": {"HEADLESS": false, "Max_Concurrent_Solves": 1, "chrome_version": null},
+  "FlareSolverr_Go": {"browser_backend": "chromedriver"},
+  "globalproxy": [null, {"PATTERN": "two-b", "List": [null, "http://d"], "USEAUTH": true}, null, {"pattern": "four"}],
+  "tsuri": ["http://ts1b", null, null],
+  "disable_trackers": ["a"],
+  "DISABLE_TRACKERS": ["b", null],
+  "\u017fcheduler": true,
+  "\u212aINOZAL": {"alias": "kz"},
+  "evercache": null,
+  "torznab": {"ENABLE": true, "enable": false},
+  "unknown": {"x": 1},
+  "Toloka": {"cookie": "aðŸ˜bÿc"}
+}

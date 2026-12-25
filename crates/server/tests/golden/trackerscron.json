@@ -1,0 +1,163 @@
+{
+  "buckets": [
+    {
+      "name": "Первый",
+      "orig": "First",
+      "rows": {
+        "http://rutor.test/1": {
+          "magnet": "magnet:?xt=urn:btih:A\u0026dn=x\u0026tr=http%3A%2F%2F{HP}%2Fannounce\u0026tr=http%3A%2F%2F{HP}%2Fdead\u0026tr=udp%3A%2F%2F127.0.0.1%3A6969%2Fannounce",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/2": {
+          "magnet": "magnet:?xt=urn:btih:B\u0026tr=http://{HP}/raw?passkey=1\u0026tr=HTTP%3A%2F%2F{HP}%2FUPPER",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/3": {
+          "magnet": "magnet:?xt=urn:btih:C\u0026tr=http%3A%2F%2F{HP}%2Fq%3Fpk%3D2\u0026tr=http%3A%2F%2F127.0.0.1%3A1%2Fannounce",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/4": {
+          "magnet": "magnet:?xt=urn:btih:D\u0026tr=http%3A%2F%2F{HP}%2Fredirect-refused\u0026tr=http%3A%2F%2F{HP}%2Fredirect\u0026tr=https%3A%2F%2F{HP}%2Ftls",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/5": {
+          "magnet": "  magnet:?xt=urn:btih:E\u0026tr=http%3A%2F%2Fno-port.example%2Fannounce\u0026tr=udp%3A%2F%2F%5B%3A%3A1%5D%3A80\u0026tr=http%3A%2F%2F{HP}%2Fa+b\u0026tr=%zz\u0026tr=http%3A%2F%2Ftorrentsmd.eu%3A80%2Fannounce\u0026tr=http%3A%2F%2F{HP}%2Fx%2Fannounce  ",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/6": {
+          "magnet": "magnet:?tr=http%3A%2F%2F{HP}%2Fnoamp",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/7": {
+          "magnet": "   ",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/8": {
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        }
+      }
+    },
+    {
+      "name": "Второй",
+      "orig": "Second",
+      "rows": {
+        "http://rutor.test/10": {
+          "magnet": [
+            "magnet:?xt=urn:btih:F\u0026tr=http%3A%2F%2F{HP}%2Ffromarray"
+          ],
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/11": {
+          "magnet": "magnet:?xt=urn:btih:G\u0026tr=udp%3A%2F%2Flocalhost%2Fannounce\u0026tr=udp%3A%2F%2F127.0.0.1%3A99999\u0026tr=udp%3A%2F%2F127.0.0.1%3Aabc\u0026tr=udp%3A%2F%2F127.0.0.1%3A0",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/12": {
+          "magnet": "magnet:?xt=urn:btih:H\u0026tr=udp%3A%2F%2F127.0.0.1%3A6969%2F%FF\u0026tr=wss%3A%2F%2F{HP}%2Fws\u0026tr=+http%3A%2F%2F{HP}%2Ftrim+",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/13": {
+          "magnet": "magnet:?xt=urn:btih:I\u0026tr=http%3A%2F%2F{HP}%2Fannounce\u0026xtr=http%3A%2F%2F{HP}%2Fxtr\u0026amp;tr=http%3A%2F%2F{HP}%2Famp",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/14": {
+          "magnet": "magnet:?xt=urn:btih:J\u0026tr=udp%3A%2F%2F127.0.0.1%3A6969%2Fannounce%3Fa%3Db?c=d\u0026tr=udp://127.0.0.1",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/15": {
+          "magnet": {
+            "a": "x\u0026tr=http%3A%2F%2F{HP}%2Ffrommap"
+          },
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/16": {
+          "magnet": "magnet:?xt=urn:btih:L\u0026tr=udp%3A%2F%2F%3A6969%2Fempty-host\u0026tr=udp%3A%2F%2F0.0.0.0%3A6969\u0026tr=udp%3A%2F%2F127.0.0.1%3A%2B80\u0026tr=udp%3A%2F%2F127.0.0.1%3A-0\u0026tr=udp%3A%2F%2F127.0.0.1%3A-5\u0026tr=udp%3A%2F%2F127.0.0.1%3A%2Fempty-port\u0026tr=udp%3A%2F%2F127.0.0.1%3A65536\u0026tr=udp%3A%2F%2F127.0.0.1%3A000081",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        },
+        "http://rutor.test/9": {
+          "magnet": 5,
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        }
+      }
+    },
+    {
+      "name": "Сломанный",
+      "orig": "Broken",
+      "broken": true,
+      "rows": {
+        "http://rutor.test/20": {
+          "magnet": "magnet:?xt=urn:btih:K\u0026tr=http%3A%2F%2F{HP}%2Fbroken",
+          "name": "n",
+          "originalname": "o",
+          "title": "t",
+          "trackerName": "rutor"
+        }
+      }
+    }
+  ],
+  "trackersTxt": "http://{HP}/amp\nhttp://{HP}/announce\nhttp://{HP}/dead\nhttp://{HP}/fromarray]\nhttp://{HP}/frommap]\nhttp://{HP}/q?pk=2\nhttp://{HP}/raw\nhttp://{HP}/redirect\nhttp://{HP}/trim\nhttp://{HP}/upper\nhttp://{HP}/xtr\nudp://0.0.0.0:6969\nudp://127.0.0.1:+80\nudp://127.0.0.1:-0\nudp://127.0.0.1:/empty-port\nudp://127.0.0.1:0\nudp://127.0.0.1:000081\nudp://127.0.0.1:6969/announce\nudp://127.0.0.1:6969/announce?a=b\nudp://127.0.0.1:6969/�\nudp://:6969/empty-host",
+  "requests": [
+    "GET /amp",
+    "GET /announce",
+    "GET /dead",
+    "GET /fromarray]",
+    "GET /frommap]",
+    "GET /landed",
+    "GET /q?pk=2",
+    "GET /raw",
+    "GET /redirect",
+    "GET /redirect-refused",
+    "GET /trim",
+    "GET /upper",
+    "GET /xtr"
+  ],
+  "err": "",
+  "cancelledWrote": false
+}

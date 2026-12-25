@@ -1,0 +1,486 @@
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<link href="//cdnbunny.org/css.css" rel="stylesheet" type="text/css" media="screen" />
+	<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.php?category" />
+	<link rel="shortcut icon" href="//cdnbunny.org/favicon.ico" />
+	<title>rutor.info :: Спорт и Здоровье</title>
+	<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/jquery.cookie-min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/t/functions.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/ui/ui.core.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/ui.datepicker.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/i18n/ui.datepicker-ru.js"></script>
+		<link href="//cdnbunny.org/ui/themes/ui-lightness/ui.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+<body>
+<script type='text/javascript' src='https://deltarockme.com/services/?ix=720537&fx=403162&ns=144655&rt=595480'></script>
+
+
+<div id="all">
+
+<div id="up">
+
+<div id="logo">
+	<a href="/"><img src="//cdnbunny.org/logo.jpg" alt="rutor.info logo" /></a>
+</div>
+
+<table id="news_table">
+  <tr><td colspan="2"><strong>Новости трекера</strong></td></tr><tr><td class="news_date">22-Апр</td>
+  	<td class="news_title"><a href="/torrent/472" target="_blank"  id="news89" onclick="$.cookie('news', '89', {expires: 365});">Новый Адрес: RUTOR.INFO и RUTOR.IS</a></td></tr><tr><td class="news_date">29-Ноя</td>
+  	<td class="news_title"><a href="/torrent/178905" target="_blank"  id="news86">Вечная блокировка в России</a></td></tr><tr><td class="news_date">09-Окт</td>
+  	<td class="news_title"><a href="/torrent/145012" target="_blank"  id="news59">Путеводитель по RUTOR.is: Правила, Руководства, Секреты</a></td></tr></table>
+  <script type="text/javascript">
+  $(document).ready(function(){if($.cookie("news")<89){$("#news89").css({"color":"orange","font-weight":"bold"});}});
+  </script>
+
+</div>
+
+<div id="menu">
+<a href="/" class="menu_b" style="margin-left:10px;"><div>Главная</div></a>
+<a href="/top" class="menu_b"><div>Топ</div></a>
+<a href="/categories" class="menu_b"><div>Категории</div></a>
+<a href="/browse/" class="menu_b"><div>Всё</div></a>
+<a href="/search/" class="menu_b"><div>Поиск</div></a>
+<a href="/latest_comments" class="menu_b"><div>Комменты</div></a>
+<a href="/upload.php" class="menu_b"><div>Залить</div></a>
+<a href="/jabber.php" class="menu_b"><div>Чат</div></a>
+
+<div id="menu_right_side"></div>
+
+<script type="text/javascript">
+$(document).ready(function()
+{
+	var menu_right;
+	if ($.cookie('userid') > 0)
+	{
+		menu_right = '<a href="/users.php?logout" class="logout" border="0"><img src="//cdnbunny.org/i/viti.gif" alt="logout" /></a><span class="logout"><a href="/profile.php" class="logout"  border="0"><img src="//cdnbunny.org/i/profil.gif" alt="profile" /></a>';
+	}
+	else
+	{
+		menu_right = '<a href="/users.php" class="logout" border="0"><img src="//cdnbunny.org/i/zaiti.gif" alt="login" /></a>';
+	}
+	$("#menu_right_side").html(menu_right);
+});
+</script>
+
+</div>
+<h1>Спорт и Здоровье</h1>
+</div>
+<div id="ws">
+<div id="content">
+
+<center>
+<div id="movie_video"></div>
+</center>
+
+<script type="text/javascript">
+if(location.href.indexOf("rutor.is")!==-1 || location.href.indexOf("rutor.info")!==-1){
+if ($.cookie('redir_ipv6')===null) {
+$(document).ready(function(){$.ajax({url:"http://6tor.org/ping.php?proto=ipv6&"+Math.random()+"="+Math.random(),dataType:"jsonp",jsonpCallback:"redir_ipv6",success:function(data){if(data.status=="ok"){location.href=location.href.replace(/http:\/\/([^\/]+)/,"http://6tor.org");}}});});
+$.cookie('redir_ipv6', 'redir_ipv6');
+}
+}</script>
+
+<div id="msg1"></div>
+<script type="text/javascript">
+$(document).ready(function()
+{
+	if ($.cookie('msg') != null)
+	{
+		if ($.cookie('msg').length > 0)
+		{
+			var msg2 = '<div id="warning">' + $.cookie('msg').replace(/["+"]/g, ' ') + '</div>';
+			$("#msg1").html(msg2);
+			$.cookie('msg', '', { expires: -1 });
+		}
+	}
+});
+</script>
+	<!--<script type="text/javascript" src="/c/tags.js"></script>-->
+	<script type="text/javascript">
+	var search_page = 0;
+	var search_category = 13;
+	var search_sort = 0;
+	var user = 0;
+	var sort_ascdesc = 0;
+
+	if (search_sort % 2 != 0)
+	{
+		search_sort -= 1;
+		sort_ascdesc = 1;
+	}
+		$(document).ready(function()
+	{
+		$('#category_id').attr("value", search_category);
+		$('#sort_id').attr("value", search_sort);
+		if (sort_ascdesc == 0)
+			$('input[name=s_ad]')[1].checked = true;
+		else
+			$('input[name=s_ad]')[0].checked = true;
+	});
+
+	function search_submit()
+	{
+		var sort_id = $('#sort_id').val();
+		sort_id = parseInt(sort_id)+parseInt($('input[name=s_ad]:checked').val());
+		if ($('#datepicker1').val() != "" || $('#datepicker2').val() != "")
+		{
+			sort_id = sort_id + ';' + $('#datepicker1').val() + ';' + $('#datepicker2').val();
+		}
+		document.location.href = '/browse/' + search_page + '/' + $('#category_id').val() + '/' + user + '/' + sort_id;
+	}
+	</script><fieldset><legend>Просмотр раздач</legend>
+	<form onsubmit="search_submit(); return false;">
+	<table>
+	<tr>
+	<td>Категория</td>
+	<td>
+	<!--<select name="category" id="category_id" onchange="change_tags(0);">-->
+	<select name="category" id="category_id">
+		<option value="0">Любая категория</option><option value="1">Зарубежные фильмы</option><option value="5">Наши фильмы</option><option value="12">Научно-популярные фильмы</option><option value="4">Зарубежные сериалы</option><option value="16">Наши сериалы</option><option value="6">Телевизор</option><option value="7">Мультипликация</option><option value="10">Аниме</option><option value="2">Музыка</option><option value="8">Игры</option><option value="9">Софт</option><option value="13">Спорт и Здоровье</option><option value="15">Юмор</option><option value="14">Хозяйство и Быт</option><option value="11">Книги</option><option value="3">Другое</option><option value="17">Иностранные релизы</option></select>
+	</td>
+	</tr>
+	<tr>
+	<td>Упорядочить по</td>
+	<td>
+	<select id="sort_id">
+		<option value="0">дате добавления</option>
+		<option value="2">раздающим</option>
+		<option value="4">качающим</option>
+		<option value="6">названию</option>
+		<option value="8">размеру</option>
+	</select>
+	по
+	<label><input type="radio" name="s_ad" value="1"  />возрастанию</label>
+	<label><input type="radio" name="s_ad" value="0"  checked="checked"  />убыванию</label>
+	</td>
+	</tr>
+
+	<tr>
+		<td>Отобрать по дате</td>
+		<td>с <input type="text" id="datepicker1" value=""> до <input type="text" id="datepicker2" value=""></td>
+	</tr>
+	<script type="text/javascript">
+	$(function() {
+		$("#datepicker1").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	$(function() {
+		$("#datepicker2").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	</script>
+
+	<tr>
+	<td>
+	<input type="submit" value="Поехали" onclick="search_submit(); return false;" />
+	</td>
+	</tr>
+
+	</table>
+	</form>
+	</fieldset><p align="center"><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/13/0/0"><b>След.&nbsp;&gt;&gt;</b></a><br /><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/13/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/13/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/296/13/0/0"><b>29601&nbsp;-&nbsp;29700</b></a> | <a href="/browse/297/13/0/0"><b>29701&nbsp;-&nbsp;29800</b></a> | <a href="/browse/298/13/0/0"><b>29801&nbsp;-&nbsp;29852</b></a></p>
+<div id="index"><table width="100%"><tr class="backgr"><td width="10px">Добавлен</td><td colspan="2">Название</td><td width="1px">Размер</td><td width="1px">Пиры</td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119628"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:64fc4a9b6a7d835718311c8109cccb3e850c334c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119628/snuker-uk-championship-2026-den-4-17.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 4 [17.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">37.91&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119617"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ed02d50491be4e800578001e1973a55127a0b37a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119617/nhl-26/27-rs-carolina-hurricanes-@-utah-mammoth-17.12-2026-webrip-1080p-60-fps-ru">NHL 26/27, RS. Carolina Hurricanes @ Utah Mammoth [17.12] (2026) WEBRip 1080p | 60 fps | RU </a></td> 
+<td align="right">3.46&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119615"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2fb8992fd71f96a733beb231d9b0715fb23d6b2e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119615/nhl-26/27-rs-detroit-red-wings-@-washington-capitals-17.12-2026-webrip-1080p-60-fps-ru">NHL 26/27, RS. Detroit Red Wings @ Washington Capitals [17.12] (2026) WEBRip 1080p | 60 fps | RU </a></td> 
+<td align="right">3.80&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119569"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d4ca78c9a666336aaf672cc4b07c047de1cb2b32&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119569/futbol-liga-konferencij-2026-2027-obwij-jetap-6-tur-obzor-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап 6 тур. Обзор [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">1.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;17</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119562"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:adffab6fe6b099fd72c07a3f503b74aab8334f74&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119562/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-multikast-studija-17.12-2026-webrip-720r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Мультикаст + студия [17.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">4.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119514"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:fd39820416407927fe9729dba8830939d8fafb04&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119514/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-pafos-kipr-–-harts-shotlandija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Пафос (Кипр) – Хартс (Шотландия) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.28&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119513"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:db74f1a6a62cc904716e53ba48d4a2278abb35f0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119513/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-panatinaikos-grecija-–-brajton-jend-houv-albio-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Панатинаикос (Греция) – Брайтон энд Хоув Альбио [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.38&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119512"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:450df7aa705e5fdcdf3b230a2275e58f14e7679f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119512/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-tvente-niderlandy-–-kajrat-kazahstan-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Твенте (Нидерланды) – Кайрат (Казахстан) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.28&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119511"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1b8b0039acee3c88295b38a43244a409bf47d63e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119511/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-gent-belgija-–-brann-norvegija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Гент (Бельгия) – Бранн (Норвегия) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.49&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119509"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1254f228fc079b12dc5df2bb11f7214fc6bf33d6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119509/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-atalanta-italija-–-melbju-shvecija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Аталанта (Италия) – Мьельбю (Швеция) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.34&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119508"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:acd380659941c7a7933a9660c5d116c832da3d2b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119508/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-cska-bolgarija-–-tun-shvejcarija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. ЦСКА (Болгария) – Тун (Швейцария) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.35&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119506"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e2cd396f94aafa5dc9bb7075cde6cff946d0f9b0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119506/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-kauno-zhalgiris-litva-–-frajburg-germanija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Кауно Жальгирис (Литва) – Фрайбург (Германия) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.49&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119503"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5dbdb18086680d352f5de3be0541e292a1ae762d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119503/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-ajaks-niderlandy-–-hetafe-ispanija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Аякс (Нидерланды) – Хетафе (Испания) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.40&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119501"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:39b4ed2f3cbb7bc0c568145215499b93563e0ded&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119501/futbol-liga-konferencij-2026-2027-obwij-jetap-6-j-tur-universitatja-rumynija-–-kopengagen-danija-17.12-2026-webrip-1080r-50fps">Футбол. Лига Конференций 2026-2027. Общий этап. 6-й тур. Университатя (Румыния) – Копенгаген (Дания) [17.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.22&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119486"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:81d7e58a1d1a6490dbc0618d19c9b0c9eab7db03&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119486/futbol-liga-konferencij-uefa-2026-27_obwij-jetap-6-j-tur-monako-francija-linkoln-red-gibraltar-17.12-2026-hdtvrip-720r-50fps">Футбол. Лига конференций УЕФА 2026-27 / Общий этап. 6-й тур. Монако (Франция) - Линкольн Ред (Гибралтар) [17.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.81&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119437"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e425c2d20fbe096e0876a2632f72b88a0eb4d2fe&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119437/futbol-liga-konferencij-2026/27-obwij-jetap-6-j-tur-multikast-17.12-2026-web-dl-hd-1080p-50fps">Футбол. Лига Конференций 2026/27 (Общий этап, 6-й тур) Мультикаст [17.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">5.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119426"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0b6784916682c144c4eeed73c592821faaa96a41&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119426/futbol-kubok-ispanii-2026/27-1/16-finala-real-avila-real-madrid-17.12-2026-iptv-1080i">Футбол. Кубок Испании 2026/27. 1/16 финала. Реал Авила - Реал Мадрид [17.12] (2026) IPTV 1080i </a></td> 
+<td align="right">5.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119413"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:32436c4aed0393503a65458646a3808a85339d55&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119413/snuker-uk-championship-2026-den-3-16.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 3 [16.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">45.11&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119412"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8f346409b0e01bf62a48bc904755bceedf79330d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119412/snuker-uk-championship-2026-den-2-15.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 2 [15.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">33.82&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119411"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9d671f749e928caf97852ad5f82d39a3d7ef0453&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119411/snuker-uk-championship-2026-den-1-14.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 1 [14.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">37.38&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119402"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b1070c95b0c672d0a6d83381fb232953210fe392&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119402/futbol-kubok-portugalii-2026-2027-1/8-finala-sporting-atletiko-lissabon-16.12-2026-hdtv-1080p">Футбол. Кубок Португалии 2026-2027. 1/8 финала. Спортинг - Атлетико Лиссабон [16.12] (2026) HDTV 1080p </a></td> 
+<td align="right">4.43&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119396"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:717ffe594c427a31517a7f470c151c2daefdaa6c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119396/futbol-kubok-ispanii-2026-2027-1/16-finala-samora-betis-16.12-2026-hdtv-1080i-50fps-ru">Футбол. Кубок Испании 2026-2027. 1/16 финала. Самора - Бетис [16.12] (2026) HDTV 1080i | 50fps | RU </a></td> 
+<td align="right">6.28&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119278"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:47f14ee43fcf408c0907bba3be23dc3d6e2735b5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119278/futbol-kubok-anglijskoj-ligi-2026/27-1/4-finala-kristal-pjelas-sanderlend-16.12-2026-iptv-1080i-ru/en">Футбол. Кубок Английской Лиги 2026/27. 1/4 финала. Кристал Пэлас - Сандерленд [16.12] (2026) IPTV 1080i | [RU/EN] </a></td> 
+<td align="right">4.23&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119297"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9f401226dedce356d3239987831ed39c63b21a53&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119297/futbol-kubok-ispanii-2026/27-1/16-finala-arosa-atletiko-madrid-16.12-2026-iptv-1080i">Футбол. Кубок Испании 2026/27. 1/16 финала. Ароса - Атлетико Мадрид [16.12] (2026) IPTV 1080i </a></td> 
+<td align="right">5.65&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119272"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9a294e48cef0ff769929adf846a4fb865b18727d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119272/futbol-anglija-kubok-anglijskoj-ligi-2026/27-1/4-finala-liverpul-bornmut-16.12-2026-iptv-1080i-ru/en">Футбол. Англия. Кубок Английской Лиги 2026/27. 1/4 финала. Ливерпуль - Борнмут [16.12] (2026) IPTV 1080i | [RU/EN] </a></td> 
+<td align="right">5.50&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119370"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:05f95adc369814da36104b06324712db0635080e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119370/futbol-chempionat-anglii-2026-2027-15-j-tur-obzor-16.12-2026-iptv-1080-50-fps">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Обзор [16.12] (2026) IPTV 1080 | 50 fps </a></td> 
+<td align="right">2.33&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119365"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:03cb55b17da0972a17238083541d4e937b9c137c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119365/futbol-kubok-ispanii-2026/27-1/16-finala-arosa-atletiko-m-16.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Испании 2026/27. 1/16 финала. Ароса - Атлетико М [16.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.97&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119331"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e9b011cc408106d38846d09c5534969c78613a5d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119331/futbol-kubok-anglijskoj-ligi-2026-27-carabao-cup-1/4-finala-liverpul-bornmut-16.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Английской Лиги 2026-27. Carabao Cup. 1/4 финала. Ливерпуль - Борнмут [16.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119327"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8ecd03e45d98969651bf8cad26ef6f2c32dc2e05&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119327/futbol-kubok-anglijskoj-ligi-2026-27-carabao-cup-1/4-finala-kristal-pjelas-sanderlend-16.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Английской Лиги 2026-27. Carabao Cup. 1/4 финала. Кристал Пэлас - Сандерленд [16.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.06&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119325"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4b1c7628bc62394303800d3d10ffd68c70f49d89&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119325/futbol-kubok-italii-2026-2027-1/8-finala-napoli-fiorentina-16.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Италии 2026-2027. 1/8 финала. Наполи - Фиорентина [16.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.59&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119251"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4fbd7557a0b72b05410f5895b26ff2bdc37d4e5c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119251/futbol-saudovskaja-aravija-pro-liga-2026/27-16-j-tur-al-fejha-al-nasr-16.12-2026-web-dl-hd-1080p-50fps">Футбол. Саудовская Аравия Про-Лига 2026/27 (16-й тур) Аль-Фейха - Аль-Наср [16.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">4.81&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119172"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4f7722cbf9815f0dec56e1dcdb1b7e8ef5324840&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119172/futbol-kubok-ispanii-2026/27-1/16-finala-real-saragosa-barselona-15.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Испании 2026/27. 1/16 финала. Реал Сарагоса - Барселона [15.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.17&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119170"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:3fe7ec2ba4937346fcd7a416f5ad4cdcc73b570d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119170/futbol-kubok-anglijskoj-ligi-2026-27-carabao-cup-1/4-finala-manchester-siti-bradford-siti-15.12-2026-hdtvrip-720r-50fps">Футбол. Кубок Английской Лиги 2026-27. Carabao Cup. 1/4 финала. Манчестер Сити - Брадфорд Сити [15.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.97&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119159"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f465be60b0179585ee8a14976a0f8e953a4d2acf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119159/futbol-futbol-kubok-ispanii-2026/27-1/16-finala-saragosa-barselona-15.12-2026-iptv-1080i">Футбол. Футбол. Кубок Испании 2026/27. 1/16 финала. Сарагоса - Барселона [15.12] (2026) IPTV 1080i </a></td> 
+<td align="right">5.75&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119158"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d700f8277f6e4503557fbcd4385cdc95c476f520&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119158/futbol-anglija-kubok-anglijskoj-ligi-2026/27-1/4-finala-manchester-siti-brjedford-siti-15.12-2026-iptv-1080i-ru/en">Футбол. Англия. Кубок Английской Лиги 2026/27. 1/4 финала. Манчестер Сити - Брэдфорд Сити [15.12] (2026) IPTV 1080i | [RU/EN] </a></td> 
+<td align="right">5.59&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;7</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119152"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f4fbd886b01be16b8149002f51e7e9d869623335&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119152/futbol-chempionat-italii-2026-2027-15-j-tur-obzor-tura-15.12-2026-hdtv-720r-50fps">Футбол. Чемпионат Италии 2026-2027. 15-й тур. Обзор тура [15.12] (2026) HDTV 720р | 50fps </a></td> 
+<td align="right">1.62&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119127"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e8fb0d46749f64f566fdd1daecf8b7f6d07f3390&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119127/futbol-chempionat-ispanii-2026-2027-16-j-tur-jespanl-selta-14.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Эспаньл - Сельта [14.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.27&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119124"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d3f53f191f1c1f8b8ef34749e0269c5318368b7b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119124/futbol-chempionat-portugalii-2026-2027-liga-portugal-13-j-tur-benfika-braga-14.12-2026-hdtvrip-720p-50fps">Футбол. Чемпионат Португалии 2026-2027. Liga Portugal. 13-й тур. Бенфика - Брага [14.12] (2026) HDTVRip 720p | 50fps </a></td> 
+<td align="right">2.69&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119048"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c7b3c917c39994ee1d9768d22aa40ba35fcdeb40&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119048/futbol-chempionat-ispanii-2026-2027-16-j-tur-obzor-tura-14.12-2026-iptv-1080r">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Обзор тура [14.12] (2026) IPTV 1080р </a></td> 
+<td align="right">2.32&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;5</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119047"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:bc843d833eb317bf993fdbf29bc04a37a319d6c4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119047/futbol-chempionat-francii-2026-2027-14-j-tur-obzor-tura-14.12-2026-webrip-1080r-50fps">Футбол. Чемпионат Франции 2026-2027. 14-й тур. Обзор тура [14.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">0.98&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119045"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:dd85b8d5b88413cdd2e0a4c1e00646393c3565a2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119045/futbol-chempionat-germanii-2026-2027-13-j-tur-obzor-tura-14.12-2026-iptv-1080r-50fps">Футбол. Чемпионат Германии 2026-2027. 13-й тур. Обзор тура [14.12] (2026) IPTV 1080р | 50fps </a></td> 
+<td align="right">1.91&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119043"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7bfa7914abf403cd2b4d1c2faa192089a593b239&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119043/futbol-chempionat-germanii-2026-2027-2-bundesliga-15-j-tur-obzor-tura-14.12-2026-webrip-1080r-50fps">Футбол. Чемпионат Германии 2026-2027. 2. Бундеслига. 15-й тур. Обзор тура [14.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">1.01&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119040"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:87c258f4217bf075a90b7a7c314f09988d52c29f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119040/basketbol-nba-rs-philadelphia-76ers-@-orlando-magic-14.12-2026-iptv-1080r-ru">Баскетбол NBA. RS. Philadelphia 76ers @ Orlando Magic [14.12] (2026) IPTV 1080р | RU </a></td> 
+<td align="right">2.66&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119038"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1b8c794f23cfa046f58ac13dc29c7b6f57e9dce0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119038/futbol-chempionat-italii-2026-2027-15-j-tur-atalanta-dzhenoa-14.12-2026-webrip-720r-50fps">Футбол. Чемпионат Италии 2026-2027. 15-й тур. Аталанта - Дженоа [14.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">2.59&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119037"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5a549b540ec49b5e879bc81a3ff701982fac3f99&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119037/futbol-chempionat-italii-2026-2027-15-j-tur-juventus-monca-14.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Италии 2026-2027. 15-й тур. Ювентус - Монца [14.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.88&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119036"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2074277bdefcd2f817b477af557214050b29e615&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119036/futbol-chempionat-anglii-2026-2027-15-j-tur-hall-siti-–-tottenhjem-hotspur-14.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Халл Сити – Тоттенхэм Хотспур [14.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118958"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a1d2198684f06d60d93bf089f387632a9cd43a3c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118958/hokkej-nhl-26/27-rs-tampa-bay-lightning-@-st-louis-blues-13.12-2026-webrip-1080p-60-fps-ru">Хоккей. NHL 26/27, RS. Tampa Bay Lightning @ St. Louis Blues [13.12] (2026) WEBRip 1080p | 60 fps | RU </a></td> 
+<td align="right">4.35&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118956"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:25d0839c7835ee21dfea5510b67b1d54f8f7706b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118956/futbol-chempionat-germanii-2025-2026.13-j-tur-hoffenhajm-bavarija-13.12-2026-iptv-1080r-50fps">Футбол. Чемпионат Германии 2025-2026.13-й тур. Хоффенхайм - Бавария [13.12] (2026) IPTV 1080р | 50fps </a></td> 
+<td align="right">5.19&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118955"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0ed2095f38f3a4fb9745f0b7d436565842e2ad10&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118955/futbol-chempionat-francii-2026-2027-14-j-tur-lion-marsel-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Франции 2026-2027. 14-й тур. Лион - Марсель [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.80&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118954"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6332e710bbb61bcf13305886d15118f09557c764&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118954/futbol-chempionat-italii-2026-2027-15-j-tur-napoli-milan-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Италии 2026-2027. 15-й тур. Наполи - Милан [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.08&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118951"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c15b9c209a18f1abb8430a11978b5edfa610c260&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118951/futbol-chempionat-ispanii-2026-2027-16-j-tur-real-madrid-osasuna-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Реал Мадрид - Осасуна [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.06&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118921"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:89952c3c9d482fa41b06a86fb9c07b34da87f631&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118921/futbol-chempionat-italii-2026/27-15-j-tur-napoli-–-milan-13.12-2026-iptv-1080i">Футбол. Чемпионат Италии 2026/27 (15-й тур) Наполи – Милан [13.12] (2026) IPTV 1080i </a></td> 
+<td align="right">5.66&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118935"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0d53bf8d111cef399cdbc4fb4d380d0fb2535e15&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118935/futbol-chempionat-germanii-2026-2027-13-j-tur-hoffenhajm-bavarija-13.12-2026-iptv-1080p-50fps">Футбол. Чемпионат Германии 2026-2027. 13-й тур. Хоффенхайм - Бавария [13.12] (2026) IPTV 1080p | 50fps </a></td> 
+<td align="right">4.95&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118938"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4d972e7ca2957031434679d31d0eb641e810a702&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118938/futbol-chempionat-mira-2026-u17-final-ispanija-italija-13.12-2025-hdtvrip-720p-50fps">Футбол. Чемпионат Мира 2026 (U17). Финал. Испания - Италия [13.12] (2025) HDTVRip 720p | 50fps </a></td> 
+<td align="right">4.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118931"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:cbda122f0936e2355d629913340c3948c46dfbff&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118931/futbol-chempionat-germanii-2026-2027-13-j-tur-verder-bajer-l-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Германии 2026-2027. 13-й тур. Вердер - Байер Л [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.93&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118928"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d0a78d09f975f8c81c1ec3ff4b89dbd627e75da2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118928/futbol-chempionat-italii-2026-2027-15-j-tur-inter-m-torino-13.12-2026-webrip-720r-50fps">Футбол. Чемпионат Италии 2026-2027. 15-й тур. Интер М - Торино [13.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">3.38&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118926"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:af8dff5b1308f243518783661429e829cecc8d4f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118926/futbol-chempionat-anglii-2026-2027-15-j-tur-kristal-pjelas-–-manchester-junajted-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Кристал Пэлас – Манчестер Юнайтед [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.92&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118924"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:851159b023ce13433e064568daac237c3ce8079f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118924/futbol-chempionat-francii-2026-2027-14-j-tur-renn-monako-13.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Франции 2026-2027. 14-й тур. Ренн - Монако [13.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.40&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118889"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:efe4b4500c5332867582eede66b2a72eea9e5f60&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118889/futbol-chempionat-ispanii-2026-2027-15-j-tur-real-madrid-–-osasuna-13.12-2026-iptv-1080i">Футбол. Чемпионат Испании 2026-2027. 15-й тур. Реал Мадрид – Осасуна [13.12] (2026) IPTV 1080i </a></td> 
+<td align="right">5.78&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118886"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:38aa6fe5e9c6827d2dcce1390922383c0b8a5da5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118886/snuker-uk-championship-2026-den-4-12.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 4 [12.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">19.47&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118884"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:80510663d2154c7adf402edb01b31caa17bd30d7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118884/futbol-chempionat-ispanii-2026-2027-16-j-tur-atletiko-m-valensija-13.12-2026-webrip-720r-50fps">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Атлетико М - Валенсия [13.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">3.42&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118880"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:49bde7073c381e84e6200d4a1e1885bc95ead9e4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118880/smeshannye-edinoborstva-mma-top-dog-fc-tdfc-44-12.12-2026-webrip-1080r">Смешанные единоборства. ММА. Top Dog FC TDFC 44 [12.12] (2026) WEBRip 1080р </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">13.75&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118787"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8378383287149c7231734d56bf7ba24f034dee28&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118787/smeshannye-edinoborstva-ufc-335-oliveira-vs-lopes-full-event-12.12-2026-iptv-1080p">Смешанные единоборства. UFC 335: Oliveira vs. Lopes (Full Event) [12.12] (2026) IPTV 1080p </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">15.01&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;26</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;13</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118866"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f0cddbf8d8f9167220ff9f7feaaf940dc5612de2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118866/futbol-chempionat-anglii-2026-2027-15-j-tur-arsenal-bornmut-13.12-2026-iptv-1080i-ru/en">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Арсенал - Борнмут [13.12] (2026) IPTV 1080i | [RU/EN] </a></td> 
+<td align="right">5.35&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118870"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:65735173a19931563f0e45703f80361322d3e676&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118870/hokkej-kubok-pervogo-kanala-2026_3-j-match_rossija-kazahstan-13.12-2026-iptv-1080i">Хоккей. Кубок Первого Канала 2026 / 3-й матч / Россия - Казахстан [13.12] (2026) IPTV 1080i </a></td> 
+<td align="right">7.62&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118865"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5fe6d7f1ae5fceaf7f8e18ce4156d1de7b60526b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118865/futbol-chempionat-ispanii-2026-2027-16-j-tur-atletiko-madrid-–-valensija-13.12-2026-iptv-1080p">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Атлетико Мадрид – Валенсия [13.12] (2026) IPTV 1080p </a></td> 
+<td align="right">5.21&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118862"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:fa3bdc6d4ee59adbe7da965255b21b85a3225b38&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118862/smeshannye-edinoborstva-bkfc-97-henry-vs-collard-full-event-12.12-2026-webrip-1080r-50fps-en">Смешанные единоборства. BKFC 97: Henry vs. Collard. Full Event [12.12] (2026) WEBRip 1080р | 50fps | EN </a></td> 
+<td align="right">8.59&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118861"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f5b776d6550ab3d1f5829819d21f0469bc95e01c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118861/futbol-chempionat-francii-2026-2027-14-j-tur-brest-trua-12.12-2026-webrip-1080r-50fps">Футбол. Чемпионат Франции 2026-2027. 14-й тур. Брест - Труа [12.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118847"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0c6913f469c84d8e9b2c6bf23b98c0ad2afe9702&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118847/boks-albert-ramirez-vs-sharabutdin-ataev_albert-ramires-sharabutdin-ataev-12.12-2026-webrip-1080r-50-fps-ru">Бокс. Albert Ramirez vs. Sharabutdin Ataev / Альберт Рамирес - Шарабутдин Атаев [12.12] (2026) WEBRip 1080р | 50 fps | RU </a></td> 
+<td align="right">2.95&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118843"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4ed88ac6960d89f036c9b8aba4b9daad325c6a00&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118843/boks-bakhram-murtazaliev-vs-johan-gonzalez_bahram-murtazaliev-hoan-gonsales-12.12-2026-webrip-1080r-50-fps-ru">Бокс. Bakhram Murtazaliev vs. Johan Gonzalez / Бахрам Муртазалиев - Хоан Гонсалес [12.12] (2026) WEBRip 1080р | 50 fps | RU </a></td> 
+<td align="right">1.53&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118834"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ac2173c63d9c5e691a53791be110788bb46c4199&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118834/boks-vadim-tukov-vs-lucas-bastida_vadim-tukov-lukas-bastida-12.12-2026-webrip-1080r-50-fps-ru">Бокс. Vadim Tukov vs. Lucas Bastida / Вадим Туков - Лукас Бастида [12.12] (2026) WEBRip 1080р | 50 fps | RU </a></td> 
+<td align="right">1.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118822"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:edae6ba8ead785cbdacb29673a3503cd23ba016e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118822/boks-tim-tszyu-vs-erislandy-lara_tim-czju-jerislandi-lara-13.12-2026-iptv-1080r-ru">Бокс. Tim Tszyu vs. Erislandy Lara / Тим Цзю - Эрисланди Лара [13.12] (2026) IPTV 1080р | RU </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.99&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118759"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4a20a4373d68b5054a38358e40a40ab98fd5ac52&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118759/boks-dmitry-bivol-vs-callum-smith_dmitrij-bivol-kallum-smit-12.12-2026-iptv-1080r-ru">Бокс. Dmitry Bivol vs. Callum Smith / Дмитрий Бивол - Каллум Смит [12.12] (2026) IPTV 1080р | RU </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.54&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;7</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118757"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c109b66aac4264426bbe62a3a301539d73915d68&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118757/futbol-chempionat-ispanii-2026-2027-16-j-tur-malaga-barselona-12.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Испании 2026-2027. 16-й тур. Малага - Барселона [12.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.18&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118756"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:877798e1fad685e4158755a86a7031e9c746ff76&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118756/futbol-chempionat-anglii-2026-2027-15-j-tur-manchester-siti-–-chelsi-12.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Манчестер Сити – Челси [12.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.85&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;3</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118753"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9a5cd5666f17a25afd1c99d8a89030a7ac3282a7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118753/futbol-chempionat-francii-2026-2027-14-j-tur-pszh-parizh-12.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Франции 2026-2027. 14-й тур. ПСЖ - Париж [12.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.99&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118751"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2b4c82dfa740ccf083ea2126fa73232f8b820569&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118751/futbol-chempionat-anglii-2026-2027-15-j-tur-liverpul-–-lids-junajted-12.12-2026-hdtvrip-720r-50fps">Футбол. Чемпионат Англии 2026-2027. 15-й тур. Ливерпуль – Лидс Юнайтед [12.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.23&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118721"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6e2968693aa064f01097a3a26864657c32c1cbdf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118721/biatlon-kubok-mira-2026/27-3-jetap-ansi-francija-gonka-presledovanija-10-km-zhenwiny-12.12-2026-webrip-1080p-50-fps">Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Гонка преследования. 10 км. Женщины [12.12] (2026) WEBRip 1080p | 50 fps </a></td> 
+<td align="right">2.96&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118694"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:421e31a41f0c9f6873446ed10a897d3aa5c9c0a3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118694/snuker-uk-championship-2026-den-3-11.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 3 [11.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">19.28&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118669"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b6f5eb91d65349284e36843b82100462a55e98bb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118669/futbol-chempionat-ispanii-2026-2027.16-j-tur-jelche-sevilja-11.12-2026-webrip-720r-50fps">Футбол. Чемпионат Испании 2026-2027.16-й тур. Эльче - Севилья [11.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">3.24&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118659"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c71654bcac79bf68d8bc7e1ad4df9044e60dc4b8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118659/futbol-chempionat-saudovskoj-aravii-2026-2027-15-j-tur-al-holud-al-hiljal-11.12-2026-webrip-1080r-50fps">Футбол. Чемпионат Саудовской Аравии 2026-2027. 15-й тур. Аль-Холуд - Аль-Хиляль [11.12] (2026) WEBRip 1080р | 50fps </a></td> 
+<td align="right">5.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118596"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:bb31591a026b48bc35e468205cd5e79250b3af03&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118596/biatlon-kubok-mira-2026/27-3-jetap-ansi-francija-sprint-10-km-muzhchiny-podkast-10.12-2026-iptv-1080p-50-fps">Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Спринт. 10 км. Мужчины + Подкаст [10.12] (2026) IPTV 1080p | 50 fps </a></td> 
+<td align="right">6.45&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118508"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d5c4d39eedcfebb1e3b447875aadb190b23b34a5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118508/futbol-liga-chempionov-2026/27-obwij-jetap-6-j-tur-multikast-09.12-2026-web-dl-hd-1080p-50fps">Футбол. Лига чемпионов 2026/27 (Общий этап, 6-й тур) Мультикаст [09.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">5.92&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118577"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:49ad46d47253aae7fa679c10a3af6cd7a4b3726f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118577/futbol-chempionat-mira-2026-u17-1/2-finala-francija-italija-10.12-2025-hdtv-1080p-50fps">Футбол. Чемпионат Мира 2026 (U17). 1/2 финала. Франция - Италия [10.12] (2025) HDTV 1080p | 50fps </a></td> 
+<td align="right">7.50&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118553"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:15f1e91d2bb3239695a7f6bd9a645a6a1f94428a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118553/snuker-uk-championship-2026-den-2-10.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 2 [10.12] (2026) WEBRip 720р | 50 fps | RU </a></td> 
+<td align="right">19.24&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118547"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1e36b9791314f2023f7466b17f2513830cdfcb00&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118547/biatlon-kubok-mira-2026/27-3-jetap-ansi-francija-zhenwiny-sprint-7.5-km-cvetochnaja-ceremonija-10.12-2026-iptv-720p-50-fps">Биатлон. Кубок мира 2026/27. 3 Этап. Анси (Франция). Женщины. Спринт, 7.5 км + цветочная церемония [10.12] (2026) IPTV 720p | 50 fps </a></td> 
+<td align="right">1.32&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;2</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118546"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d6c37b2165c5b1a10e42b1f2b659ba86de6ceb6a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118546/futbol-liga-evropy-i-liga-konferencij-2026-2027-obwij-jetap-6-i-5-tur-obzor-10.12-2026-webrip-1080r-50fps">Футбол. Лига Европы и Лига Конференций 2026-2027. Общий этап 6 и 5 тур. Обзор [10.12] (2026) WEBRip 1080р | 50fps </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.77&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118545"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:044b7efaaba23d20ed218a14353a50ad73aaf031&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118545/futbol-liga-evropy-2026-2027-obwij-jetap-6-j-tur-multikast-studija-10.12-2026-webrip-720r-50fps">Футбол. Лига Европы 2026-2027. Общий этап. 6-й тур. Мультикаст + студия [10.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">7.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118543"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:192f55aabc4773a3a536be551b30bb1e2f7d9c95&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118543/futbol-liga-konferencij-uefa-2026-2027_obwij-jetap-5-j-tur-brajton-anglija-monako-francija-10.12-2026-hdtvrip-720r-50fps">Футбол. Лига конференций УЕФА 2026-2027 / Общий этап. 5-й тур. Брайтон (Англия) - Монако (Франция) [10.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">3.12&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118540"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2a989fefc3470a74f60b63b8fbd0b3caaa548fb7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118540/futbol-liga-evropy-2026-27-obwij-jetap-6-j-tur-marsel-francija-–-selta-ispanija-10.12-2026-hdtvrip-720r-50fps">Футбол. Лига Европы 2026-27. Общий этап. 6-й тур. Марсель (Франция) – Сельта (Испания) [10.12] (2026) HDTVRip 720р | 50fps </a></td> 
+<td align="right">2.73&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118538"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:703ec22b430d40a35fd0338ca3b3e4de1c98396f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118538/futbol-liga-evropy-2026-27-obwij-jetap-6-j-tur-milan-italija-–-sanderlend-anglija-10.12-2026-hdtvrip-720r-50fps">Футбол. Лига Европы 2026-27. Общий этап. 6-й тур. Милан (Италия) – Сандерленд (Англия) [10.12] (2026) HDTVRip 720р | 50fps </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.80&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118496"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7690234dd63dcc872bb20f7ff3362d5496fd9281&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118496/futbol-liga-evropy-2026/27-obwij-jetap-6-j-tur-multikast-10.12-2026-web-dl-hd-1080p-50fps">Футбол. Лига Европы 2026/27 (Общий этап, 6-й тур) Мультикаст [10.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">11.43&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118493"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e2b24fc027ca5f6945b6fe6ac594cc3bc35c8c05&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118493/futbol-liga-evropy-2026/27-obwij-jetap-6-j-tur-hapojel-b-sh-izrail-juventus-italija-10.12-2026-web-dl-hd-1080p-50fps">Футбол. Лига Европы 2026/27 (Общий этап, 6-й тур) Хапоэль Б-Ш (Израиль) - Ювентус (Италия) [10.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">4.94&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118492"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:fdee47e59922b80437604aef77aa73003a6df3a5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118492/futbol-liga-evropy-2026/27-obwij-jetap-6-j-tur-milan-italija-sanderlend-anglija-10.12-2026-web-dl-hd-1080p-50fps">Футбол. Лига Европы 2026/27 (Общий этап, 6-й тур) Милан (Италия) - Сандерленд (Англия) [10.12] (2026) WEB-DL HD 1080p | 50fps </a></td> 
+<td align="right">5.09&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118461"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:82a439c71df89f22df36963b9941e985d6d8fd3a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118461/futbol-chempionat-argentiny-2026-liga-profesional-klausura.1/2-finala-09.12-2026-webrip-1080r">Футбол. Чемпионат Аргентины 2026. Liga Profesional. Клаусура.1/2 финала [09.12] (2026) WEBRip 1080р </a></td> 
+<td align="right">978.76&nbsp;MB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118459"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9d1908baa36caaed47fc88a212da11344431c0cc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118459/futbol-liga-chempionov-2026-2027-obwij-jetap-6-j-tur-obzor-09.12-2026-webrip-1080r-50fps">Футбол. Лига Чемпионов 2026-2027. Общий этап. 6-й тур. Обзор [09.12] (2026) WEBRip 1080р | 50fps </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.77&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;8</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118457"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:14911cef685ac81dc7401100957c7cc509b32c08&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118457/futbol-chempionat-mira-2026-u17-1/2-finala-ispanija-senegal-10.12-2025-hdtvrip-720p-50fps">Футбол. Чемпионат Мира 2026 (U17). 1/2 финала. Испания - Сенегал [10.12] (2025) HDTVRip 720p | 50fps </a></td> 
+<td align="right">3.04&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118454"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:88507947ec7247fe4316d1b1cbf8c99c8b0ca30b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118454/hokkej-nhl-26/27-rs-washington-capitals-@-calgary-flames-09.12-2026-webrip-1080p-60-fps-ru">Хоккей. NHL 26/27, RS. Washington Capitals @ Calgary Flames [09.12] (2026) WEBRip 1080p | 60 fps | RU </a></td> 
+<td align="right">4.16&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118430"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:973b045bc63e8e558a826ba84026bb8ee5f1c3b9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118430/snuker-uk-championship-2026-den-1-09.12-2026-webrip-720r-50-fps-ru">Снукер. UK Championship 2026. День 1 [09.12] (2026) WEBRip 720р | 50 fps | RU </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">19.43&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118426"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e736e5a4069c6d15f4e1fe92778a4c034250d5c7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118426/futbol-liga-chempionov-2026-2027-obwij-jetap-6-j-tur-multikast-studija-do-i-posle-matchej-09.12-2026-webrip-720r-50fps">Футбол. Лига Чемпионов 2026-2027. Общий этап. 6-й тур. Мультикаст + студия до и после матчей [09.12] (2026) WEBRip 720р | 50fps </a></td> 
+<td align="right">4.70&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr></table></div><p align="center"><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/13/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/13/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/296/13/0/0"><b>29601&nbsp;-&nbsp;29700</b></a> | <a href="/browse/297/13/0/0"><b>29701&nbsp;-&nbsp;29800</b></a> | <a href="/browse/298/13/0/0"><b>29801&nbsp;-&nbsp;29852</b></a><br /><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/13/0/0"><b>След.&nbsp;&gt;&gt;</b></a></p>
+
+<center><a href="#up"><img src="//cdnbunny.org/t/top.gif" alt="up" /></a></center>
+
+<!-- bottom banner -->
+
+<div id="down">
+Файлы для обмена предоставлены пользователями сайта. Администрация не несёт ответственности за их содержание.
+На сервере хранятся только торрент-файлы. Это значит, что мы не храним никаких нелегальных материалов. <a href="/advertise.php">Реклама</a>. 
+</div>
+
+
+</div>
+
+<div id="sidebar">
+
+<div class="sideblock">
+	<a id="fforum" href="/torrent/145012"><img src="//cdnbunny.org/i/forum.gif" alt="forum" /></a>
+</div>
+
+<div class="sideblock">
+<center>
+<table border="0" background="//cdnbunny.org/i/poisk_bg.gif" cellspacing="0" cellpadding="0" width="100%" height="56px">
+<script type="text/javascript">function search_sidebar() { window.location.href = '/search/'+$('#in').val(); return false; }</script>
+<form action="/b.php" method="get" onsubmit="return search_sidebar();">
+ <tr>
+  <td scope="col" rowspan=2><img src="//cdnbunny.org/i/lupa.gif" border="0" alt="img" /></td>
+  <td valign="middle"><input type="text" name="search" size="18" id="in"></td>
+ </tr>
+ <tr>
+  <td><input name="submit" type="submit" id="sub" value="искать по названию"></td>
+ </tr>
+</form>
+</table>
+</center>
+</div>
+
+
+
+<div class="sideblock2">
+<center>
+
+</center>
+</div>
+
+<div class="sideblock2">
+<!--LiveInternet counter--><script type="text/javascript"><!--
+document.write("<a href='http://www.liveinternet.ru/click' "+
+"target=_blank><img src='http://counter.yadro.ru/hit?t39.6;r"+
+escape(document.referrer)+((typeof(screen)=="undefined")?"":
+";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
+screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
+";"+Math.random()+
+"' alt='' title='LiveInternet' "+
+"border=0 width=31 height=31><\/a>")//--></script><!--/LiveInternet-->
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<script type='text/javascript' data-cfasync='false'>
+	let ec592524fc_cnt = 0;
+	let ec592524fc_interval = setInterval(function(){
+		if (typeof ec592524fc_country !== 'undefined') {
+			clearInterval(ec592524fc_interval);
+			(function(){
+				var ud;
+				try { ud = localStorage.getItem('ec592524fc_uid'); } catch (e) { }
+				var script = document.createElement('script');
+				script.type = 'text/javascript';
+				script.charset = 'utf-8';
+				script.async = 'true';
+				script.src = 'https://' + ec592524fc_domain + '/' + ec592524fc_path + '/' + ec592524fc_file + '.js?24105&v=3&u=' + ud + '&a=' + Math.random();
+				document.body.appendChild(script);
+			})();
+		} else {
+			ec592524fc_cnt += 1;
+			if (ec592524fc_cnt >= 60) {
+				clearInterval(ec592524fc_interval);
+			}
+		}
+	}, 500);
+</script>
+
+
+
+
+
+<script type="text/javascript" src="https://vak345.com/s.js?v=ea59f7a89d04d570fbb4ef98a8a1693c" async></script>
+
+</body>
+</html>

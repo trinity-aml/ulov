@@ -1,0 +1,100 @@
+# Расписание Ulov. Его читает встроенный планировщик (scheduler: true в
+# init.yaml), или его строки кладутся в системный cron — что-то одно, иначе
+# каждое задание пойдёт дважды. Встроенный понимает только строки curl "<адрес>".
+#
+# parse берёт самые новые раздачи, ParseAllTask обходит весь каталог по страницам,
+# UpdateTasksParse считает эти страницы. parselatest заново читает первые страницы
+# всех разделов: у раздач на них чаще всего меняются сиды и выходят новые серии.
+# У kinozal его нет из-за дневного лимита просмотров, у ultradox — потому что
+# каждая страница списка — это ещё десятки страниц раздач.
+
+*/5 *   *   *   *    curl -s "http://127.0.0.1:9117/jsondb/save"
+*/20 *   *   *   *    curl -s "http://127.0.0.1:9117/stats/refresh"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/torrentby/parse"
+5    */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/torrentby/UpdateTasksParse"
+25   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/torrentby/parselatest?pages=3"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/torrentby/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/rutracker/parse"
+10   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/rutracker/UpdateTasksParse"
+0    1-23/6 *  *  *   curl -s "http://127.0.0.1:9117/cron/rutracker/parselatest?pages=1"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/rutracker/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/korsars/parse"
+50   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/korsars/UpdateTasksParse"
+10   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/korsars/parselatest?pages=2"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/korsars/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/rutor/parse"
+15   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/rutor/UpdateTasksParse"
+15   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/rutor/parselatest?pages=3"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/rutor/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/megapeer/parse"
+12   */8 *   *   *    curl -s "http://127.0.0.1:9117/cron/megapeer/parse?maxpage=10"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/nnmclub/parse"
+20   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/nnmclub/UpdateTasksParse"
+20   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/nnmclub/parselatest?pages=3"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/nnmclub/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/kinozal/parse"
+25   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/kinozal/UpdateTasksParse"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/kinozal/ParseAllTask"
+
+*/20 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/knaben/parse"
+
+# bitru: новые раздачи, сиды последних пяти сотен и весь каталог. Первый обход
+# каталога идёт много часов, следующие — раз в неделю.
+*/20 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/bitru/parse"
+30   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/bitru/parselatest?pages=5"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/bitru/ParseAllTask"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/selezen/parse"
+35   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/selezen/UpdateTasksParse"
+35   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/selezen/parselatest?pages=5"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/selezen/ParseAllTask"
+
+*/40 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/toloka/parse"
+40   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/toloka/UpdateTasksParse"
+40   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/toloka/parselatest?pages=2"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/toloka/ParseAllTask"
+
+*/40 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/mazepa/parse"
+45   */4 *   *   *    curl -s "http://127.0.0.1:9117/cron/mazepa/UpdateTasksParse"
+45   1-23/2 *  *  *   curl -s "http://127.0.0.1:9117/cron/mazepa/parselatest?pages=2"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/mazepa/ParseAllTask"
+
+50   */5 *   *   *    curl -s "http://127.0.0.1:9117/cron/aniliberty/parse?parseFrom=1&parseTo=200"
+*/5  *   *   *   *    curl -s "http://127.0.0.1:9117/cron/aniliberty/parse"
+
+50   */5 *   *   *    curl -s "http://127.0.0.1:9117/cron/anidub/parse?parseFrom=1&parseTo=100"
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/anidub/parse"
+
+55   */5 *   *   *    curl -s "http://127.0.0.1:9117/cron/anistar/parse?limit_page=20"
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/anistar/parse?limit_page=2"
+
+45   */6 *   *   *    curl -s "http://127.0.0.1:9117/cron/leproduction/parse"
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/leproduction/parse?limit_page=1"
+
+*/15 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/animelayer/parse"
+5    */5 *   *   *    curl -s "http://127.0.0.1:9117/cron/animelayer/parse?maxpage=90"
+
+*/40 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/anifilm/parse"
+10   */5 *   *   *    curl -s "http://127.0.0.1:9117/cron/anifilm/parse?fullparse=true"
+
+*/40 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/lostfilm/parsepages"
+20   */6 *   *   *    curl -s "http://127.0.0.1:9117/cron/lostfilm/parsepages?pageTo=100"
+
+*/20 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/anibelka/parselatest?pages=1"
+40   */6 *   *   *    curl -s "http://127.0.0.1:9117/cron/anibelka/UpdateTasksParse"
+*/10 *   *   *   *    curl -s "http://127.0.0.1:9117/cron/anibelka/ParseAllTask"
+
+35   *   *   *   *    curl -s "http://127.0.0.1:9117/cron/subsplease/parse?pages=2"
+25   *   *   *   *    curl -s "http://127.0.0.1:9117/cron/subsplease/parseshows?limit=50"
+
+50   *   *   *   *    curl -s "http://127.0.0.1:9117/cron/rudub/parse?limit_page=2"
+30   4   *   *   *    curl -s "http://127.0.0.1:9117/cron/rudub/parse?limit_page=20"
+
+5    *   *   *   *    curl -s "http://127.0.0.1:9117/cron/ultradox/parse"

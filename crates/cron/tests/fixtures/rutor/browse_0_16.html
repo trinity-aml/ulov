@@ -1,0 +1,486 @@
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<link href="//cdnbunny.org/css.css" rel="stylesheet" type="text/css" media="screen" />
+	<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.php?category" />
+	<link rel="shortcut icon" href="//cdnbunny.org/favicon.ico" />
+	<title>rutor.info :: Наши сериалы</title>
+	<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/jquery.cookie-min.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/t/functions.js"></script>
+	<script type="text/javascript" src="//cdnbunny.org/ui/ui.core.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/ui.datepicker.js"></script>
+		<script type="text/javascript" src="//cdnbunny.org/ui/i18n/ui.datepicker-ru.js"></script>
+		<link href="//cdnbunny.org/ui/themes/ui-lightness/ui.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+<body>
+<script type='text/javascript' src='https://deltarockme.com/services/?ix=720537&fx=403162&ns=144655&rt=595480'></script>
+
+
+<div id="all">
+
+<div id="up">
+
+<div id="logo">
+	<a href="/"><img src="//cdnbunny.org/logo.jpg" alt="rutor.info logo" /></a>
+</div>
+
+<table id="news_table">
+  <tr><td colspan="2"><strong>Новости трекера</strong></td></tr><tr><td class="news_date">22-Апр</td>
+  	<td class="news_title"><a href="/torrent/472" target="_blank"  id="news89" onclick="$.cookie('news', '89', {expires: 365});">Новый Адрес: RUTOR.INFO и RUTOR.IS</a></td></tr><tr><td class="news_date">29-Ноя</td>
+  	<td class="news_title"><a href="/torrent/178905" target="_blank"  id="news86">Вечная блокировка в России</a></td></tr><tr><td class="news_date">09-Окт</td>
+  	<td class="news_title"><a href="/torrent/145012" target="_blank"  id="news59">Путеводитель по RUTOR.is: Правила, Руководства, Секреты</a></td></tr></table>
+  <script type="text/javascript">
+  $(document).ready(function(){if($.cookie("news")<89){$("#news89").css({"color":"orange","font-weight":"bold"});}});
+  </script>
+
+</div>
+
+<div id="menu">
+<a href="/" class="menu_b" style="margin-left:10px;"><div>Главная</div></a>
+<a href="/top" class="menu_b"><div>Топ</div></a>
+<a href="/categories" class="menu_b"><div>Категории</div></a>
+<a href="/browse/" class="menu_b"><div>Всё</div></a>
+<a href="/search/" class="menu_b"><div>Поиск</div></a>
+<a href="/latest_comments" class="menu_b"><div>Комменты</div></a>
+<a href="/upload.php" class="menu_b"><div>Залить</div></a>
+<a href="/jabber.php" class="menu_b"><div>Чат</div></a>
+
+<div id="menu_right_side"></div>
+
+<script type="text/javascript">
+$(document).ready(function()
+{
+	var menu_right;
+	if ($.cookie('userid') > 0)
+	{
+		menu_right = '<a href="/users.php?logout" class="logout" border="0"><img src="//cdnbunny.org/i/viti.gif" alt="logout" /></a><span class="logout"><a href="/profile.php" class="logout"  border="0"><img src="//cdnbunny.org/i/profil.gif" alt="profile" /></a>';
+	}
+	else
+	{
+		menu_right = '<a href="/users.php" class="logout" border="0"><img src="//cdnbunny.org/i/zaiti.gif" alt="login" /></a>';
+	}
+	$("#menu_right_side").html(menu_right);
+});
+</script>
+
+</div>
+<h1>Наши сериалы</h1>
+</div>
+<div id="ws">
+<div id="content">
+
+<center>
+<div id="movie_video"></div>
+</center>
+
+<script type="text/javascript">
+if(location.href.indexOf("rutor.is")!==-1 || location.href.indexOf("rutor.info")!==-1){
+if ($.cookie('redir_ipv6')===null) {
+$(document).ready(function(){$.ajax({url:"http://6tor.org/ping.php?proto=ipv6&"+Math.random()+"="+Math.random(),dataType:"jsonp",jsonpCallback:"redir_ipv6",success:function(data){if(data.status=="ok"){location.href=location.href.replace(/http:\/\/([^\/]+)/,"http://6tor.org");}}});});
+$.cookie('redir_ipv6', 'redir_ipv6');
+}
+}</script>
+
+<div id="msg1"></div>
+<script type="text/javascript">
+$(document).ready(function()
+{
+	if ($.cookie('msg') != null)
+	{
+		if ($.cookie('msg').length > 0)
+		{
+			var msg2 = '<div id="warning">' + $.cookie('msg').replace(/["+"]/g, ' ') + '</div>';
+			$("#msg1").html(msg2);
+			$.cookie('msg', '', { expires: -1 });
+		}
+	}
+});
+</script>
+	<!--<script type="text/javascript" src="/c/tags.js"></script>-->
+	<script type="text/javascript">
+	var search_page = 0;
+	var search_category = 16;
+	var search_sort = 0;
+	var user = 0;
+	var sort_ascdesc = 0;
+
+	if (search_sort % 2 != 0)
+	{
+		search_sort -= 1;
+		sort_ascdesc = 1;
+	}
+		$(document).ready(function()
+	{
+		$('#category_id').attr("value", search_category);
+		$('#sort_id').attr("value", search_sort);
+		if (sort_ascdesc == 0)
+			$('input[name=s_ad]')[1].checked = true;
+		else
+			$('input[name=s_ad]')[0].checked = true;
+	});
+
+	function search_submit()
+	{
+		var sort_id = $('#sort_id').val();
+		sort_id = parseInt(sort_id)+parseInt($('input[name=s_ad]:checked').val());
+		if ($('#datepicker1').val() != "" || $('#datepicker2').val() != "")
+		{
+			sort_id = sort_id + ';' + $('#datepicker1').val() + ';' + $('#datepicker2').val();
+		}
+		document.location.href = '/browse/' + search_page + '/' + $('#category_id').val() + '/' + user + '/' + sort_id;
+	}
+	</script><fieldset><legend>Просмотр раздач</legend>
+	<form onsubmit="search_submit(); return false;">
+	<table>
+	<tr>
+	<td>Категория</td>
+	<td>
+	<!--<select name="category" id="category_id" onchange="change_tags(0);">-->
+	<select name="category" id="category_id">
+		<option value="0">Любая категория</option><option value="1">Зарубежные фильмы</option><option value="5">Наши фильмы</option><option value="12">Научно-популярные фильмы</option><option value="4">Зарубежные сериалы</option><option value="16">Наши сериалы</option><option value="6">Телевизор</option><option value="7">Мультипликация</option><option value="10">Аниме</option><option value="2">Музыка</option><option value="8">Игры</option><option value="9">Софт</option><option value="13">Спорт и Здоровье</option><option value="15">Юмор</option><option value="14">Хозяйство и Быт</option><option value="11">Книги</option><option value="3">Другое</option><option value="17">Иностранные релизы</option></select>
+	</td>
+	</tr>
+	<tr>
+	<td>Упорядочить по</td>
+	<td>
+	<select id="sort_id">
+		<option value="0">дате добавления</option>
+		<option value="2">раздающим</option>
+		<option value="4">качающим</option>
+		<option value="6">названию</option>
+		<option value="8">размеру</option>
+	</select>
+	по
+	<label><input type="radio" name="s_ad" value="1"  />возрастанию</label>
+	<label><input type="radio" name="s_ad" value="0"  checked="checked"  />убыванию</label>
+	</td>
+	</tr>
+
+	<tr>
+		<td>Отобрать по дате</td>
+		<td>с <input type="text" id="datepicker1" value=""> до <input type="text" id="datepicker2" value=""></td>
+	</tr>
+	<script type="text/javascript">
+	$(function() {
+		$("#datepicker1").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	$(function() {
+		$("#datepicker2").datepicker({
+			changeMonth: true,
+			changeYear: true
+		});
+	});
+	</script>
+
+	<tr>
+	<td>
+	<input type="submit" value="Поехали" onclick="search_submit(); return false;" />
+	</td>
+	</tr>
+
+	</table>
+	</form>
+	</fieldset><p align="center"><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/16/0/0"><b>След.&nbsp;&gt;&gt;</b></a><br /><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/16/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/16/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/289/16/0/0"><b>28901&nbsp;-&nbsp;29000</b></a> | <a href="/browse/290/16/0/0"><b>29001&nbsp;-&nbsp;29100</b></a> | <a href="/browse/291/16/0/0"><b>29101&nbsp;-&nbsp;29107</b></a></p>
+<div id="index"><table width="100%"><tr class="backgr"><td width="10px">Добавлен</td><td colspan="2">Название</td><td width="1px">Размер</td><td width="1px">Пиры</td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116541"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b8090e3bc9e7eae3cc8e4e437c0e35a3a4a9e78c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116541/arsenev-01x01-05-iz-08-2026-web-dlrip-avc-ot-domino-selezen">Арсеньев [01x01-05 из 08] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.81&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;44</span></td></tr><tr class="tum"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119605"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:18106313361fada0898a74ff8246a6fc46a329e1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119605/neizvestnyj-pacient-01-02-iz-02-2026-web-dlrip-avc-ot-exkinoray">Неизвестный пациент [01-02 из 02] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.06&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;183</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;74</span></td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116515"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2fd3f70f4b195394a1f7a322d54a4988ecc9a3dc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116515/arsenev-01x01-05-iz-08-2026-web-dl-1080p-ot-exkinoray">Арсеньев [01x01-05 из 08] (2026) WEB-DL 1080p от ExKinoRay </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">9.48&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;84</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;218</span></td></tr><tr class="tum"><td>19&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116510"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:db974f9f588cdd8edae9450c3daa98b5a1583595&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116510/arsenev-01x01-05-iz-08-2026-web-dlrip-avc-ot-exkinoray">Арсеньев [01x01-05 из 08] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.79&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;78</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;130</span></td></tr><tr class="gai"><td>19&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119627"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1335d83a7434e321c43e203b5da1efa933c52f75&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119627/dom-u-ozepa-01-02-iz-02-2026-webrip-avc-ot-exkinoray">Дoм у oзepa [01-02 из 02] (2026) WEBRip-AVC от ExKinoRay </a></td> 
+<td align="right">1.30&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;136</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;48</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119549"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:18442d42fd721dd806b418da69998a2132cf234a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119549/tjazhjolyj-ljuks-01x01-06-iz-08-2026-webrip-avc-ot-generalfilm-kpk">Тяжёлый люкс [01x01-06 из 08] (2026) WEBRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">1.20&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;0</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;65</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119545"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e2ec5556ac6e49f6a4096eabaaf1a7266afedbdb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119545/v-teni-van-goga-s01-2026-web-dlrip-avc-ot-generalfilm-kpk">В тени Ван Гога [S01] (2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">1.57&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;154</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1113279"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:450b610b3de83589a3e5f4a42b9f40d28bbbdc68&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113279/ajda!-01x01-07-iz-08-film-o-filme-2026-webrip-avc-ot-domino-selezen">Айда! [01x01-07 из 08 + Фильм о фильме] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.60&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;40</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;97</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114213"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f0171e9d32e8b35c850f54d02396546b524b27af&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114213/tjazhjolyj-ljuks-01x01-06-iz-08-2026-webrip-avc-ot-domino-selezen">Тяжёлый люкс [01x01-06 из 08] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.85&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;47</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;123</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114285"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c886a697c0611aef211ada2bb5b74f2888d63142&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114285/kak-priruchit-lisu-02x01-06-iz-08-2026-web-dlrip-avc-ot-domino-selezen">Как приручить лису [02x01-06 из 08] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.14&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;34</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119021"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:868d8ebb8a8c82c18ded507abba54b67c8c38d21&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119021/himkinskie-vedmy-02x01-08-iz-17-2026-webrip-ot-files-x">Химкинские ведьмы [02x01-08 из 17] (2026) WEBRip от Files-x </a></td> 
+<td align="right">2.72&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;29</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;18</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119020"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:55a201ff872535ddc197858614a7f77a0ceab68f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119020/himkinskie-vedmy-02x01-08-iz-17-2026-webrip-1080p-ot-files-x">Химкинские ведьмы [02x01-08 из 17] (2026) WEBRip 1080p от Files-x </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.39&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;59</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;31</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119445"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:3d1f1ccbadfd01af6dcfbb8bdaed5831971ee619&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119445/izgoj-s01-10-2022-2026-web-dlrip-avc-ot-generalfilm-kpk">Изгой [S01-10] (2022-2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">7.54&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;18</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;19</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1114170"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:90ddd36965f197763f7651b04e3a1eea1cb680b7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114170/kak-priruchit-lisu-02x01-06-iz-08-2026-web-dl-hevc-2160p-4k-sdr">Как приручить лису [02x01-06 из 08] (2026) WEB-DL-HEVC 2160p | 4K | SDR </a></td> 
+<td align="right">26.56&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;31</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;61</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1114158"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:adfe8deb8fffe346571030349d25c1a7b48071ef&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114158/kak-priruchit-lisu-02x01-06-iz-08-2026-web-dlrip-avc-ot-exkinoray">Как приручить лису [02x01-06 из 08] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> 
+<td align="right">4.53&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;86</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;87</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114155"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6122480b3945a10b0f148ed7df616d902d78f990&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114155/tjazhelyj-ljuks-01x01-06-iz-08-2026-webrip-1080p-ot-exkinoray">Тяжелый люкс [01x01-06 из 08] (2026) WEBRip 1080p от ExKinoRay </a></td> <td align="right">26<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">6.64&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;440</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;636</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114153"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:41cacf07e89165c1918aa6f4a904f8dce339baf7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114153/kak-priruchit-lisu-02x01-06-iz-08-2026-web-dl-1080p-ot-exkinoray">Как приручить лису [02x01-06 из 08] (2026) WEB-DL 1080p от ExKinoRay </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">10.38&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;154</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;176</span></td></tr><tr class="tum"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114154"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:99ebe97297afa81f9ff49a62e45cec8854dde4bc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114154/tjazhjolyj-ljuks-01x01-06-iz-08-2026-webrip-avc-ot-exkinoray">Тяжёлый люкс [01x01-06 из 08] (2026) WEBRip-AVC от ExKinoRay </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.13&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;105</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;130</span></td></tr><tr class="gai"><td>18&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1113200"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:52c63b0d472396f84da47dfdd635e8e484451d83&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113200/ajda!-01x01-07-iz-08-film-o-filme-2026-webrip-1080p-ot-exkinoray">Айда! [01x01-07 из 08 + Фильм о фильме] (2026) WEBRip 1080p от ExKinoRay </a></td> <td align="right">55<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">12.61&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;155</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;219</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119022"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d11dbd8a5b2be541da7dab71d15278609654b19a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119022/prazdniki-04x01-08-iz-20-2026-web-dlrip-avc-ot-exkinoray">Праздники [04x01-08 из 20] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> 
+<td align="right">2.21&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;52</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;26</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119029"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4218c1d3fbd4beea631c7d6c78735f7e74646d38&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119029/himkinskie-vedmy-02x01-08-iz-17-2026-webrip-avc-ot-exkinoray">Химкинские ведьмы [02x01-08 из 17] (2026) WEBRip-AVC от ExKinoRay </a></td> 
+<td align="right">2.97&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;69</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;33</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1089054"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6ddd9b0ddc09a6edaccd9c3a47d848c10c6c852f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1089054/velikolepnaja-pjaterka-08x01-86-iz-100-2026-web-dlrip-ot-files-x">Великолепная пятерка [08x01-86 из 100] (2026) WEB-DLRip от Files-x </a></td> 
+<td align="right">42.43&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;9</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;22</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1089028"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:31758638a9ab04725b2bd8947cb601aa5d3f95b5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1089028/velikolepnaja-pjaterka-08x01-86-iz-100-2026-web-dl-1080p-ot-files-x">Великолепная пятерка [08x01-86 из 100] (2026) WEB-DL 1080p от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">87.99&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118986"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9b39bc212a6dae6241c24dccc979187984fc5f28&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118986/prazdniki-04h01-08-iz-20-2026-hdtvrip-ot-files-x">Праздники [04х01-08 из 20] (2026) HDTVRip от Files-x </a></td> 
+<td align="right">2.40&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;71</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;23</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118985"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ce7fcc8fe91a964df44536d3c1e9160b5a58d76c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118985/prazdniki-04h01-08-iz-20-2026-hdtv-1080p-ot-files-x">Праздники [04х01-08 из 20] (2026) HDTV 1080p от Files-x </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">9.23&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;133</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;103</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117296"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:8d76c2bee22c153309700773f19980436a964aa2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117296/kamenskaja.perezagruzka-01x01-06-iz-12-2026-webrip-1080p-ot-files-x">Каменская.Перезагрузка [01x01-06 из 12] (2026) WEBRip  1080p от Files-x </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">12.85&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;124</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;119</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117298"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4f043a611a874e404fe5f8f9d338743b84569724&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117298/pochti-semejnoe-shou-01x01-05-iz-08-2026-webrip-1080p-ot-files-x">Почти семейное шоу [01x01-05 из 08] (2026) WEBRip  1080p от Files-x </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.07&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;34</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117299"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:81c2dd01ae3a439358902b75bca10e15c7b83727&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117299/pochti-semejnoe-shou-01x01-05-iz-08-2026-webrip-ot-files-x">Почти семейное шоу [01x01-05 из 08] (2026) WEBRip  от Files-x </a></td> 
+<td align="right">2.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117297"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:10c4f678c1c4e642b97363e82c381eb96374afdb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117297/kamenskaja.perezagruzka-01x01-06-iz-12-2026-webrip-ot-files-x">Каменская.Перезагрузка [01x01-06 из 12] (2026) WEBRip  от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.04&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;52</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;29</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117301"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:64f3b44c867c569ab12449ecfcfa7a798a93985e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117301/fgup-luch-01x01-03-iz-08-2026-web-dlrip-ot-files-x">ФГУП ЛУЧ [01x01-03 из 08] (2026) WEB-DLRip от Files-x </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.83&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;26</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;29</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117313"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a1bd3e147780f1ffc0bc11881d8651fe2962b82b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117313/fgup-luch-01x01-03-iz-08-2026-web-dlrip-avc-ot-domino-selezen">ФГУП ЛУЧ [01x01-03 из 08] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">888.09&nbsp;MB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;21</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118595"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f7dd88e922b0b5e86a030a00bc8bba31bfcf8756&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118595/kamenskaja.perezagruzka-01x01-06-iz-12-2026-webrip-avc-ot-domino-selezen">Каменская.Перезагрузка [01x01-06 из 12] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> 
+<td align="right">2.31&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;25</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117270"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:566b724f23f7844d3645a443c795200e0e64e3c8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117270/fgup-luch-01x01-03-iz-08-2026-web-dlrip-avc-ot-exkinoray">ФГУП ЛУЧ [01x01-03 из 08] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.65&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;91</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;43</span></td></tr><tr class="tum"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117271"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5e02cbd99c4013570931c4d8bd1a7075cebba822&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117271/fgup-«luch»-01x01-03-iz-08-2026-web-dl-hevc-2160p-4k-sdr">ФГУП «ЛУЧ» [01x01-03 из 08] (2026) WEB-DL-HEVC 2160p | 4K | SDR </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">10.55&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;59</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;43</span></td></tr><tr class="gai"><td>17&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117268"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e048b3bdb90ead35c976375db8aa2b6976447104&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117268/fgup-luch-01x01-03-iz-08-2026-web-dl-1080p-ot-exkinoray">ФГУП ЛУЧ [01x01-03 из 08] (2026) WEB-DL 1080p от ExKinoRay </a></td> <td align="right">17<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.12&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;212</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;141</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119252"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:de576d65ed39cbcacbc0ecc58a97f6adab08f0ca&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119252/stalin-s01-2026-webrip">Сталин [S01] (2026) WEBRip </a></td> 
+<td align="right">3.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;139</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;21</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119236"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:888be697e38e69f5323b1fba66b08c99f06bfc56&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119236/in-i-jan-s01-2026-webrip-avc-ot-exkinoray">Инь и Ян [S01] (2026) WEBRip-AVC от ExKinoRay </a></td> 
+<td align="right">2.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;136</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116256"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:958be933800b55cb2b6d08b1568acb35e487f94e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116256/hutor-02x01-09-iz-16-2026-webrip-1080p-ot-files-x">Хутор  [02x01-09 из 16] (2026)   WEBRip 1080p от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">6.19&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;39</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;48</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116257"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5109b5452abf14c6eba28f457154da0d76ecdc3e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116257/hutor-02x01-09-iz-16-2026-webrip-ot-files-x">Хутор  [02x01-09 из 16] (2026)   WEBRip от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.77&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;24</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117303"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:e150bc244c108f981c78b9900f38392f2522979b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117303/tajny-sledstvija-26x01-12-iz-16-2026-webrip-ot-files-x">Тайны следствия [26x01-12 из 16] (2026) WEBRip от Files-x </a></td> 
+<td align="right">7.87&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;42</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="gai"><td>16&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116268"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7d6b10be91a22e6336b4863435a185bffebcaa9b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116268/hutor-02x01-09-iz-16-2026-webrip-2160p-ot-exkinoray-4k-sdr">Хутор [02x01-09 из 16] (2026) WEBRip 2160p от ExKinoRay | 4K | SDR </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">24.14&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;18</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;27</span></td></tr><tr class="tum"><td>16&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1116355"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c5d66089fde80626c37b1dc7d3de0e45b2154b28&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116355/hutor-02x01-09-iz-17-2026-webrip-avc-ot-exkinoray">Хутор [02x01-09 из 17] (2026) WEBRip-AVC от ExKinoRay </a></td> 
+<td align="right">2.76&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;42</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;37</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117311"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:a7b7397a2a5004fe517bb8d93fa9877f5ff090ab&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117311/tajny-sledstvija-26x01-12-iz-16-2026-webrip-720p-ot-files-x">Тайны следствия [26x01-12 из 16] (2026) WEBRip 720p от Files-x </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">8.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;17</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117094"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:431563cae3aee4d49a8a1dff4fd7114e282a81fe&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117094/tajny-sledstvija-26x01-12-iz-16-2026-webrip-1080p-ot-files-x">Тайны следствия [26x01-12 из 16] (2026) WEBRip 1080p от Files-x </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">22.20&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;75</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;56</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119032"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:05d552e440d9b3fdfc22c8a45d36effe7a67321f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119032/koroleva-oshibok-s01-02-2026-web-dlrip-avc-ot-exkinoray">Королева ошибок [S01-02] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.72&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;168</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;28</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1114361"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4ee6e3d0d3d826e26f7d9a158fbc5818781eeae7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114361/ocharovannye-s01-2026-webrip-hevc-2160p-4k-hdr">Очарованные [S01] (2026) WEBRip-HEVC 2160p | 4K | HDR </a></td> 
+<td align="right">37.86&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;10</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114358"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b67e878dd5376fdc4804ea239241079b4a0a572b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114358/ocharovannye-s01-2026-webrip-hevc-2160p-4k-sdr">Очарованные [S01] (2026) WEBRip-HEVC 2160p | 4K | SDR </a></td> <td align="right">14<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">37.99&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;12</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1116512"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:3c6df0caca6e66e4767904f6beada4ee20c209c3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116512/arsenev-01x01-04-iz-08-2026-web-dl-hevc-2160p-4k-sdr">Арсеньев [01x01-04 из 08] (2026) WEB-DL-HEVC 2160p | 4K | SDR </a></td> 
+<td align="right">19.28&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;13</span></td></tr><tr class="gai"><td>15&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1109552"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:80ad54d90e3feed62f2ac6641c5197598b2691d8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1109552/istorija-ego-sluzhanki-02x01-23-iz-30-2026-web-dlrip">История его служанки [02x01-23 из 30] (2026) WEB-DLRip </a></td> 
+<td align="right">15.01&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;25</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;24</span></td></tr><tr class="tum"><td>15&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1109551"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9f2bbb8dc1c2379e77a003263002c2952b23062a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1109551/istorija-ego-sluzhanki-02x01-23-iz-30-2026-web-dl-1080p">История его служанки [02x01-23 из 30] (2026) WEB-DL 1080p </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">58.13&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;24</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;37</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1119023"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7f187795940c18191ccaa2fcd964df9d985c7d2d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119023/stalin-s01-2026-hdtv-1080i">Сталин [S01] (2026) HDTV 1080i </a></td> <td align="right">11<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.33&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;82</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;25</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1119005"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:fa2ab9f6cc5c56d9fa897243365d7765ebe69143&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1119005/voskresene-v-zhenskoj-bane-01-13-iz-13-2005-webrip-1080p">Воскресенье в женской бане [01-13 из 13] (2005) WEBRip 1080p </a></td> 
+<td align="right">25.51&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118946"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1c5128eb164491307eb4a2e714d4d7f834cb9946&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118946/izgoj-rubezh-s10-2026-web-dlrip-avc-ot-domino-selezen">Изгой. Рубеж [S10] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.31&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;34</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118930"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:92e6e6397676d51c5ba99af9149eade4627eef3c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118930/izgoj-bol-s09-2026-web-dlrip-avc-ot-domino-selezen">Изгой. Боль [S09] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.31&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;14</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118693"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6e4f316df46f1673c76a680dec34c51b23617b45&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118693/voskresene-v-zhenskoj-bane-01-13-iz-13-2005-webrip-avc-ot-aleksan55">Воскресенье в женской бане [01-13 из 13] (2005) WEBRip-AVC от Aleksan55 </a></td> 
+<td align="right">8.30&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;31</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1103897"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:42bcac67276d19bd163a14b66779361ce8c90e7e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1103897/jelbrus-02x01-16-iz-32-2026-web-dlrip-avc-ot-exkinoray">Эльбрус [02x01-16 из 32] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> 
+<td align="right">5.95&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;8</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="gai"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118885"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:878b09a68d2860005ab74558a737fb32b724266d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118885/izgoj-rubezh-s10-2026-web-dlrip-avc-ot-exkinoray">Изгой. Рубеж [S10] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> 
+<td align="right">2.42&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;40</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>14&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118883"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c87df27fb8e8495d25df9195eda9bafb0d25a4b8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118883/izgoj-rubezh-s10-2026-web-dl-1080p-ot-exkinoray">Изгой. Рубеж [S10] (2026) WEB-DL 1080p от ExKinoRay </a></td> 
+<td align="right">3.60&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;30</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118879"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:010872fa080642caa6b3c554003ec65c8b52e8e7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118879/pomeste-s-prividenijami-01-04-iz-04-2026-web-dlrip-avc-ot-domino-selezen">Поместье с привидениями [01-04 из 04] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> 
+<td align="right">1.35&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;7</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114570"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:08007784b8c7dcf6ca12cdaa37e073a8182d2acb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114570/ocharovannye-s01-2026-webrip-1080p-ot-exkinoray">Очарованные [S01] (2026) WEBRip 1080p от ExKinoRay </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">23.36&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;82</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;21</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1103010"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:89b0bcc660eacd047c6fc8856efdf2ab04839e1d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1103010/jelbrus-s02x01-16-iz-32-2026-web-dl-1080p-ot-exkinoray">Эльбрус [S02x01-16 из 32] (2026) WEB-DL 1080p от ExKinoRay </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">19.52&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;17</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112446"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:060d615dea50f1dbf4f75359746f579464a08052&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112446/uslovnyj-ment_ohta-07h01-16-iz-120-2026-2027-web-dlrip-ot-files-x">Условный мент / Охта [07х01-16 из 120] (2026-2027) WEB-DLRip от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">8.63&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;22</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;19</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118804"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:05340b316a1de849cba34c9752926533e5457edf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118804/ajda!-01x01-07-iz-08-2026-webrip-avc-ot-generalfilm-kpk">Айда! [01x01-07 из 08] (2026) WEBRip-AVC от Generalfilm | КПК </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">1.68&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;36</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;17</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1106820"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:6a9610dfe05912294e034bfbefb51d480a484b18&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1106820/uslovnyj-ment_ohta-07h01-16-iz-120-2026-2027-satrip-ot-files-x">Условный мент / Охта [07х01-16 из 120] (2026-2027) SATRip от Files-x </a></td> <td align="right">6<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">6.53&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;4</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;17</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118786"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:aea996c22a3f541dbff5486142fb73d356126be9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118786/uslovnyj-ment_ohta-07h01-16-iz-120-2026-2027-web-dl-1080p-ot-files-x">Условный мент / Охта [07х01-16 из 120] (2026-2027) WEB-DL 1080p от Files-x </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">17.42&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;21</span></td></tr><tr class="tum"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118771"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:20752be189034805586312d7e3e7e8d080f002ea&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118771/pomeste-s-prividenijami-01-04-iz-04-2026-web-dlrip-avc-ot-exkinoray">Поместье с привидениями [01-04 из 04] (2026) WEB-DLRip-AVC от ExKinoRay </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.35&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;79</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="gai"><td>13&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1118770"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1562d517bba97ca897e1a5537083db572052498e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118770/pomeste-s-prividenijami-01-04-iz-04-2026-web-dl-1080p-ot-exkinoray">Поместье с привидениями [01-04 из 04] (2026) WEB-DL 1080p от ExKinoRay </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.52&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;52</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118688"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:dd31a51638298f4fb9694e04d1342f50b08d606d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118688/za-den-do..-s03-04-2026-web-dlrip-avc-ot-domino-selezen">За день до... [S03-04] (2026) WEB-DLRip-AVC от DoMiNo &amp; селезень </a></td> 
+<td align="right">2.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;27</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1116900"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:be4f040f35603ffc14ab6bf6983bccf79c4e1879&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116900/arsenev-01x01-04-iz-08-2026-web-dlrip-ot-files-h">Арсеньев [01x01-04 из 08] (2026) WEB-DLRip от Files-х </a></td> 
+<td align="right">3.24&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;23</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;15</span></td></tr><tr class="tum"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118641"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:bb022631c218e4a2a9cc12afe753d63b9e9e1e70&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118641/telohranitel-s01-2026-webrip-avc-ot-generalfilm">Телохранитель [S01] (2026) WEBRip-AVC от Generalfilm </a></td> 
+<td align="right">2.56&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;21</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="gai"><td>12&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118630"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:731618fc243ca6e07bb5e70527ca6567fec41f2a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118630/rodstvennye-dushi-s01-2026-webrip-avc-ot-generalfilm-kpk">Родственные души [S01] (2026) WEBRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">1.49&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;22</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118610"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1d0463091c2b427cbaec4fac9744be13ffa95304&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118610/za-den-do..-s01-04-2024-2026-web-dl-1080p-ot-exkinoray">За день до... [S01-04] (2024-2026) WEB-DL 1080p от ExKinoRay </a></td> 
+<td align="right">20.70&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;41</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;22</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1116988"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ced47f2cda855264908ca21b2d0a17a54765ad76&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116988/rodstvennye-dushi-s01-2026-webrip-ot-files-h">Родственные души [S01] (2026) WEBRip  от Files-х </a></td> 
+<td align="right">5.15&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;43</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;7</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118586"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:de68db0c6b4d4c3f66797deaf0c26fd2db8b962b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118586/skamejka-zapasnyh-s01-02-2025-2026-web-dlrip-avc-ot-generalfilm-kpk">Скамейка запасных [S01-02] (2025-2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">1.56&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;13</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;1</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112264"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:2eb364c90cd91fa825299aead2271ad71fd12382&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112264/krasota-s01-2026-webrip-avc-ot-domino-selezen">Красота [S01] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">2.53&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;86</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;35</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1111361"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:591d723305784e451b8ffe31b255ff9362ba0cac&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1111361/telohranitel-s01-2026-webrip-ot-files-h">Телохранитель  [S01] (2026) WEBRip от Files-х </a></td> 
+<td align="right">7.24&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;84</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;14</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1117239"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:f932a3954f5b3addcdf14bc657aaf32f1176a29d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117239/sledopyt-s02-2026-web-dlrip-ot-files-x">Следопыт [S02] (2026) WEB-DLRip  от Files-x </a></td> 
+<td align="right">19.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;20</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;9</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118507"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:9a381a6e02f59a892965550b500c6ca53bd42160&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118507/linii-sudby-01-24-iz-24-2003-webrip-avc">Линии судьбы [01-24 из 24] (2003) WEBRip-AVC </a></td> 
+<td align="right">14.75&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;11</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/718584"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0267d1c9ad683ada018b47588a66acc97b87ba79&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/718584/mentovskie-vojny-harkov-s02-2019-web-dlrip-ot-files-x">Ментовские войны. Харьков [S02] (2019) WEB-DLRip от Files-x </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">17.78&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;1</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;3</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118490"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1f062e53428d4aa17a1900ccc4e2ca4af5f8c245&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118490/sledopyt-s02-2026-web-dlrip-avc-ot-generalfilm-kpk">Следопыт [S02] (2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">5.72&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;15</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1113274"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:eef1675ad77db4a33edf38a408d045f358adab15&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113274/ajda!-01x01-07-iz-08-2026-webrip">Айда! [01x01-07 из 08] (2026) WEBRip </a></td> 
+<td align="right">5.60&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;48</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;57</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1113271"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b6b5940f9920aa280b834e24f554f9f3feaae56e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113271/ajda!-01x01-07-iz-08-2026-webrip-2160p-4k-sdr">Айда! [01x01-07 из 08] (2026) WEBRip 2160p | 4K | SDR </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">42.07&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;105</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;198</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112077"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:b74e981e681f07a7c6c000bb34512459be018a1e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112077/krasota-s01-2026-webrip">Красота [S01] (2026) WEBRip </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.25&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;352</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;72</span></td></tr><tr class="tum"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1113242"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:0d49eb812ecc8962c80acfdde9a1088cfa2135ef&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1113242/ajda!-01x01-07-iz-08-2026-webrip-avc-ot-exkinoray">Айда! [01x01-07 из 08] (2026) WEBRip-AVC от ExKinoRay </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.77&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;137</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;105</span></td></tr><tr class="gai"><td>11&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1112080"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:bb2029617976831c57aa4bee9d20059c3dbc7cce&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1112080/krasota-s01-2026-webrip-avc-ot-exkinoray">Красота [S01] (2026) WEBRip-AVC от ExKinoRay </a></td> <td align="right">9<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">5.19&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;173</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;66</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1117237"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:1a83caac13b920951ecb02b1eb5308d0acc3420c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1117237/rodstvennye-dushi-s01-2026-webrip-avc-ot-domino-selezen">Родственные души [S01] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">3.03&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;35</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;11</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116978"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:10570d5949d8ac47a43692531c5f7b004cee4b99&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116978/rodstvennye-dushi-s01-2026-webrip-avc-ot-exkinoray">Родственные души [S01] (2026) WEBRip-AVC от ExKinoRay </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">6.67&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;95</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;35</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1116979"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:703b23176a0ea751006e7409c7b9746965e7f712&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1116979/rodstvennye-dushi-s01-2026-webrip-1080p-ot-exkinoray">Родственные души [S01] (2026) WEBRip 1080p от ExKinoRay </a></td> <td align="right">12<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">14.13&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;158</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;38</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1111000"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:4f8281eb1124458798d5058728d6021a633cd02c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1111000/telohranitel-s01-2026-webrip-avc-ot-exkinoray">Телохранитель [S01] (2026) WEBRip-AVC от ExKinoRay </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">7.02&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;64</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1114105"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:81c303a99f60e1b15fe8fa1de6a4dee4cff6529e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1114105/telohranitel-s01-2026-webrip-avc-ot-domino-selezen">Телохранитель [S01] (2026) WEBRip-AVC от DoMiNo &amp; селезень </a></td> <td align="right">2<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">4.44&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;55</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;12</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118434"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7cf339d735a58064868d37b5e31ffad33af195fb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118434/telohranitel-s01-2026-webrip-avc-ot-generalfilm-kpk">Телохранитель [S01] (2026) WEBRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">2.15&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;31</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;5</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1014560"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:ee9aff71e55632086f0e1cf5fe59c5d4d9dd67c2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1014560/skoraja-pomow-s01-09-2018-2026-web-dlrip-avc">Скорая помощь [S01-09] (2018-2026) WEB-DLRip-AVC </a></td> <td align="right">3<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">133.71&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;13</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118401"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:724eabe9666f14869e59f67553aeeab433611fcc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118401/favorit-01-08-iz-08-2005-dvdrip-avc">Фаворит [01-08 из 08] (2005) DVDRip-AVC </a></td> 
+<td align="right">5.41&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;10</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;4</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1098700"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:baf16db83d549291d0da8cbe24293763b7a89837&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1098700/russkij-perevod-01-08-iz-08-2006-dvdrip-avc-ot-new-team">Русский перевод [01-08 из 08] (2006) DVDRip-AVC от New-Team </a></td> 
+<td align="right">5.54&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;8</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="gai"><td>10&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1110057"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:c0a016548b8115529b6de0df333a5bfe92942de8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1110057/telohranitel-s01-2026-webrip-1080p-ot-files-x">Телохранитель [S01] (2026) WEBRip 1080p от Files-x </a></td> <td align="right">5<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">20.84&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;172</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;39</span></td></tr><tr class="tum"><td>10&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118320"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:7c2e6c5f3a4edd2b5d3f748fb4f4f3215cc2aff7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118320/vsjo-v-tvoih-rukah-s01-2026-web-dlrip-avc-ot-generalfilm">Всё в твоих руках [S01] (2026) WEB-DLRip-AVC от Generalfilm </a></td> 
+<td align="right">1.23&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;6</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1089723"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:5491f2f1c726f006f2d4cbc6fc4528b2bebd4c10&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1089723/rajskij-s02-2025-webrip-avc-ot-generalfilm-kpk">Райский [S02] (2025) WEBRip-AVC от Generalfilm | КПК </a></td> <td align="right">1<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">8.88&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;6</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;2</span></td></tr><tr class="tum"><td>09&nbsp;Дек&nbsp;26</td><td ><a class="downgif" href="//d.rutor.info/download/1076522"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:085fb15acb41f7db806fbe706d0307b395b520a6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1076522/rajskij-s02-2025-2026-webrip-720p-ot-files-x">Райский   [S02] (2025-2026) WEBRip 720p   от  Files-x </a></td> <td align="right">4<img src="//cdnbunny.org/i/com.gif" alt="C" /></td>
+<td align="right">32.89&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;7</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;10</span></td></tr><tr class="gai"><td>09&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118304"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:d0acf509fd62cdaaf3bba95b2c9d6010ea3d236f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118304/hozjain-s03-2026-web-dlrip-avc-ot-generalfilm-kpk">Хозяин [S03] (2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">2.26&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;15</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;8</span></td></tr><tr class="tum"><td>09&nbsp;Дек&nbsp;26</td><td colspan = "2"><a class="downgif" href="//d.rutor.info/download/1118299"><img src="//cdnbunny.org/i/d.gif" alt="D" /></a><a href="magnet:?xt=urn:btih:97f0da618409c3487fbad1f640b2e6a6bd5ec656&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"><img src="//cdnbunny.org/i/m.png" alt="M" /></a>
+<a href="/torrent/1118299/vsjo-v-tvoih-rukah-s01-2026-web-dlrip-avc-ot-generalfilm-kpk">Всё в твоих руках [S01] (2026) WEB-DLRip-AVC от Generalfilm | КПК </a></td> 
+<td align="right">1.05&nbsp;GB</td><td align="center"><span class="green"><img src="//cdnbunny.org/t/arrowup.gif" alt="S" />&nbsp;8</span>&nbsp;<img src="//cdnbunny.org/t/arrowdown.gif" alt="L" /><span class="red">&nbsp;0</span></td></tr></table></div><p align="center"><b>1&nbsp;-&nbsp;100</b> | <a href="/browse/1/16/0/0"><b>101&nbsp;-&nbsp;200</b></a> | <a href="/browse/2/16/0/0"><b>201&nbsp;-&nbsp;300</b></a> | ... | <a href="/browse/289/16/0/0"><b>28901&nbsp;-&nbsp;29000</b></a> | <a href="/browse/290/16/0/0"><b>29001&nbsp;-&nbsp;29100</b></a> | <a href="/browse/291/16/0/0"><b>29101&nbsp;-&nbsp;29107</b></a><br /><b>&lt;&lt;&nbsp;Предв.</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="/browse/1/16/0/0"><b>След.&nbsp;&gt;&gt;</b></a></p>
+
+<center><a href="#up"><img src="//cdnbunny.org/t/top.gif" alt="up" /></a></center>
+
+<!-- bottom banner -->
+
+<div id="down">
+Файлы для обмена предоставлены пользователями сайта. Администрация не несёт ответственности за их содержание.
+На сервере хранятся только торрент-файлы. Это значит, что мы не храним никаких нелегальных материалов. <a href="/advertise.php">Реклама</a>. 
+</div>
+
+
+</div>
+
+<div id="sidebar">
+
+<div class="sideblock">
+	<a id="fforum" href="/torrent/145012"><img src="//cdnbunny.org/i/forum.gif" alt="forum" /></a>
+</div>
+
+<div class="sideblock">
+<center>
+<table border="0" background="//cdnbunny.org/i/poisk_bg.gif" cellspacing="0" cellpadding="0" width="100%" height="56px">
+<script type="text/javascript">function search_sidebar() { window.location.href = '/search/'+$('#in').val(); return false; }</script>
+<form action="/b.php" method="get" onsubmit="return search_sidebar();">
+ <tr>
+  <td scope="col" rowspan=2><img src="//cdnbunny.org/i/lupa.gif" border="0" alt="img" /></td>
+  <td valign="middle"><input type="text" name="search" size="18" id="in"></td>
+ </tr>
+ <tr>
+  <td><input name="submit" type="submit" id="sub" value="искать по названию"></td>
+ </tr>
+</form>
+</table>
+</center>
+</div>
+
+
+
+<div class="sideblock2">
+<center>
+
+</center>
+</div>
+
+<div class="sideblock2">
+<!--LiveInternet counter--><script type="text/javascript"><!--
+document.write("<a href='http://www.liveinternet.ru/click' "+
+"target=_blank><img src='http://counter.yadro.ru/hit?t39.6;r"+
+escape(document.referrer)+((typeof(screen)=="undefined")?"":
+";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
+screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
+";"+Math.random()+
+"' alt='' title='LiveInternet' "+
+"border=0 width=31 height=31><\/a>")//--></script><!--/LiveInternet-->
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<script type='text/javascript' data-cfasync='false'>
+	let ec592524fc_cnt = 0;
+	let ec592524fc_interval = setInterval(function(){
+		if (typeof ec592524fc_country !== 'undefined') {
+			clearInterval(ec592524fc_interval);
+			(function(){
+				var ud;
+				try { ud = localStorage.getItem('ec592524fc_uid'); } catch (e) { }
+				var script = document.createElement('script');
+				script.type = 'text/javascript';
+				script.charset = 'utf-8';
+				script.async = 'true';
+				script.src = 'https://' + ec592524fc_domain + '/' + ec592524fc_path + '/' + ec592524fc_file + '.js?24105&v=3&u=' + ud + '&a=' + Math.random();
+				document.body.appendChild(script);
+			})();
+		} else {
+			ec592524fc_cnt += 1;
+			if (ec592524fc_cnt >= 60) {
+				clearInterval(ec592524fc_interval);
+			}
+		}
+	}, 500);
+</script>
+
+
+
+
+
+<script type="text/javascript" src="https://vak345.com/s.js?v=ea59f7a89d04d570fbb4ef98a8a1693c" async></script>
+
+</body>
+</html>

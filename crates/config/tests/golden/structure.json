@@ -1,0 +1,367 @@
+{
+  "listenip": "127.0.0.1",
+  "listenport": 9119,
+  "scheduler": false,
+  "schedulerfile": "crontab",
+  "mergeduplicates": true,
+  "mergenumduplicates": true,
+  "log": false,
+  "logParsers": false,
+  "logFdb": false,
+  "logFdbRetentionDays": 7,
+  "logFdbMaxSizeMb": 0,
+  "logFdbMaxFiles": 0,
+  "fdbPathLevels": 2,
+  "openstats": true,
+  "opensync": true,
+  "opensync_v1": false,
+  "web": true,
+  "synctrackers": [
+    "Rutor",
+    "Kinozal"
+  ],
+  "disable_trackers": [
+    "Mazepa",
+    "Bitru"
+  ],
+  "syncsport": true,
+  "syncspidr": true,
+  "maxreadfile": 200,
+  "memlimit": 0,
+  "gcpercent": 50,
+  "evercache": {
+    "enable": false,
+    "validHour": 3,
+    "maxOpenWriteTask": 10,
+    "dropCacheTake": 5
+  },
+  "torznab": {
+    "enable": false,
+    "enrichTitles": true
+  },
+  "timeStatsUpdate": 90,
+  "timeSync": 60,
+  "timeSyncSpidr": 60,
+  "tracks": false,
+  "tracksmod": 0,
+  "tracksdelay": 20000,
+  "trackslog": false,
+  "tracksatempt": 5,
+  "trackscategory": "jacred",
+  "tracksinterval": {
+    "task0": 10,
+    "task1": 20
+  },
+  "tsuri": [
+    "http://a:8090",
+    "http://b:8090"
+  ],
+  "flaresolverr_go": {
+    "max_concurrent_solves": 1,
+    "browser_backend": "cloakbrowser",
+    "driver_path": "/opt/driver",
+    "headless": false,
+    "chrome_version": "146"
+  },
+  "Rutor": {
+    "host": "https://rutor.info",
+    "alias": "rutor-alias",
+    "cookie": "a=1; b=2#3",
+    "log": true,
+    "useproxy": true,
+    "insecureSkipVerify": true,
+    "fetchmode": "flaresolverr",
+    "useragent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/146.0.0.0",
+    "reqMinute": 9,
+    "parseDelay": 1234,
+    "login": {
+      "u": "user#1",
+      "p": "p@ss # word"
+    }
+  },
+  "Megapeer": {
+    "host": "https://megapeer.vip",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "TorrentBy": {
+    "host": "https://torrent.by",
+    "log": false,
+    "useproxy": false,
+    "insecureSkipVerify": true,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Kinozal": {
+    "host": "https://kinozal.guru",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "NNMClub": {
+    "host": "https://nnmclub.to",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Bitru": {
+    "host": "https://bitru.org",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Toloka": {
+    "host": "https://toloka.to",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 42,
+    "login": {
+      "u": "tolokauser",
+      "p": "tolokapass"
+    }
+  },
+  "Mazepa": {
+    "host": "https://mazepa.to",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Rutracker": {
+    "host": "https://rutracker.org",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Selezen": {
+    "host": "https://use.selezen.club",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Lostfilm": {
+    "host": "https://www.lostfilm.tv",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Animelayer": {
+    "host": "https://animelayer.ru",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Anidub": {
+    "host": "https://tr.anidub.com",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Aniliberty": {
+    "host": "https://kinozal.example",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 500,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Knaben": {
+    "host": "https://api.knaben.org",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Anistar": {
+    "host": "https://anistar.org",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Anifilm": {
+    "host": "https://anifilm.pro",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Leproduction": {
+    "host": "https://www.le-production.tv",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Korsars": {
+    "host": "https://korsars.pro",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Ultradox": {
+    "host": "https://ultradox.vip",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Viruseproject": {
+    "host": "https://viruseproject.tv",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Anibelka": {
+    "host": "https://anibelka.com",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "SubsPlease": {
+    "host": "https://subsplease.org",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 30,
+    "parseDelay": 1000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "Rudub": {
+    "host": "https://rudub.world",
+    "log": false,
+    "useproxy": false,
+    "reqMinute": 8,
+    "parseDelay": 7000,
+    "login": {
+      "u": "",
+      "p": ""
+    }
+  },
+  "globalproxy": [
+    {
+      "pattern": "\\.onion",
+      "useAuth": true,
+      "BypassOnLocal": true,
+      "username": "us#er",
+      "password": "pw",
+      "list": [
+        "socks5://127.0.0.1:9050",
+        "socks5://127.0.0.1:9051"
+      ]
+    },
+    {
+      "pattern": "rutracker",
+      "useAuth": false,
+      "BypassOnLocal": false,
+      "username": "",
+      "password": "",
+      "list": null
+    },
+    {
+      "pattern": "",
+      "useAuth": false,
+      "BypassOnLocal": false,
+      "username": "",
+      "password": "",
+      "list": [
+        "http://p:1"
+      ]
+    }
+  ]
+}

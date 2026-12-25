@@ -1,0 +1,1042 @@
+{
+ "buckets": {
+  "bжирныйb:boldеше": {
+   "http://HOST/1003-drugoj-host.html?e=5\u0026id=701": {
+    "_sn": "bжирныйb",
+    "_so": "boldеше",
+    "createTime": "0001-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:7df8a1aeb603ef8902c35947052a1d7a1cf75fdd\u0026dn=anistar-701.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "\u003cb\u003eЖирный\u003c/b\u003e",
+    "originalname": "Bold / Ещё",
+    "pir": 1,
+    "quality": 480,
+    "relased": 1,
+    "sid": 1,
+    "title": "\u003cb\u003eЖирный\u003c/b\u003e / Bold / Ещё — Серия 5",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1003-drugoj-host.html?e=5\u0026id=701",
+    "videotype": "sdr"
+   }
+  },
+  "граница:border": {
+   "http://HOST/1009-granica.html?e=7\u0026id=901": {
+    "_sn": "граница",
+    "_so": "border",
+    "createTime": "2020-02-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:aa6c9401c7fc8803c0c14c472076d086562d50a5\u0026dn=anistar-901.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Граница",
+    "originalname": "Border",
+    "quality": 480,
+    "relased": 2020,
+    "title": "Граница / Border — Серия 7",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1009-granica.html?e=7\u0026id=901",
+    "videotype": "sdr"
+   },
+   "http://HOST/1009-granica.html?e=8\u0026id=902": {
+    "_sn": "граница",
+    "_so": "border",
+    "createTime": "2019-04-03T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:cd52eb2aa3f4257e2bade468728d7854f95989b4\u0026dn=anistar-902.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Граница",
+    "originalname": "Border",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 2,
+    "title": "Граница / Border — Серия 8",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1009-granica.html?e=8\u0026id=902",
+    "videotype": "sdr"
+   }
+  },
+  "даты:dates": {
+   "http://HOST/1013-daty.html?e=1\u0026id=1301": {
+    "_sn": "даты",
+    "_so": "dates",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:fb5a3e1544a2c6570a62fad4524643da0a9e777b\u0026dn=anistar-1301.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Даты",
+    "originalname": "Dates",
+    "pir": 1,
+    "quality": 480,
+    "relased": "\u003cnow\u003e",
+    "sid": 1,
+    "title": "Даты / Dates — Серия 1",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1013-daty.html?e=1\u0026id=1301",
+    "videotype": "sdr"
+   },
+   "http://HOST/1013-daty.html?e=2\u0026id=1302": {
+    "_sn": "даты",
+    "_so": "dates",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:42b1cd14c0e6ee87bc10db7eef8ec26cbcb09dd3\u0026dn=anistar-1302.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Даты",
+    "originalname": "Dates",
+    "pir": 1,
+    "quality": 480,
+    "relased": "\u003cnow\u003e",
+    "sid": 1,
+    "title": "Даты / Dates — Серия 2",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1013-daty.html?e=2\u0026id=1302",
+    "videotype": "sdr"
+   },
+   "http://HOST/1013-daty.html?e=3\u0026id=1303": {
+    "_sn": "даты",
+    "_so": "dates",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:4882d4cb5c1b68c0ada939c699551c47a7859374\u0026dn=anistar-1303.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Даты",
+    "originalname": "Dates",
+    "pir": 1,
+    "quality": 480,
+    "relased": "\u003cnow\u003e",
+    "sid": 1,
+    "title": "Даты / Dates — Серия 3",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1013-daty.html?e=3\u0026id=1303",
+    "videotype": "sdr"
+   },
+   "http://HOST/1013-daty.html?e=4\u0026id=1304": {
+    "_sn": "даты",
+    "_so": "dates",
+    "createTime": "2016-06-06T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:a55caa590fdaf46f0b17c025f8b20f6fd8e83719\u0026dn=anistar-1304.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Даты",
+    "originalname": "Dates",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2016,
+    "sid": 1,
+    "title": "Даты / Dates — Серия 4",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1013-daty.html?e=4\u0026id=1304",
+    "videotype": "sdr"
+   }
+  },
+  "дорама:drama": {
+   "http://HOST/3001-dorama.html?e=01\u0026id=1101": {
+    "_sn": "дорама",
+    "_so": "drama",
+    "createTime": "2024-02-29T00:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:a9cb1348d45df335f5d4862d29cd6d461d7d856e\u0026dn=anistar-1101.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Дорама",
+    "originalname": "Drama",
+    "pir": 12,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 11,
+    "title": "Дорама / Drama — Серии 01-02",
+    "trackerName": "anistar",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/3001-dorama.html?e=01\u0026id=1101",
+    "videotype": "sdr"
+   },
+   "http://HOST/3001-dorama.html?e=03\u0026id=1102": {
+    "_sn": "дорама",
+    "_so": "drama",
+    "createTime": "2024-03-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:94876cdbc0e82806b0ef50df5a1048ef3f5caad0\u0026dn=anistar-1102.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Дорама",
+    "originalname": "Drama",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 1,
+    "title": "Дорама / Drama — Серии 03-04",
+    "trackerName": "anistar",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/3001-dorama.html?e=03\u0026id=1102",
+    "videotype": "sdr"
+   }
+  },
+  "нарутодрузья:naruto": {
+   "http://HOST/1001-naruto.html?e=1\u0026id=501": {
+    "_sn": "нарутодрузья",
+    "_so": "naruto",
+    "createTime": "2021-03-05T00:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:47e9375613feb8abad852305d7860e6b557d4f8c\u0026dn=anistar-501.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Наруто \u0026 друзья",
+    "originalname": "Naruto",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2021,
+    "sid": 16,
+    "title": "Наруто \u0026 друзья / Naruto — Серии 1-13",
+    "trackerName": "anistar",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1001-naruto.html?e=1\u0026id=501",
+    "videotype": "sdr"
+   },
+   "http://HOST/1001-naruto.html?e=13\u0026id=502": {
+    "_sn": "нарутодрузья",
+    "_so": "naruto",
+    "createTime": "2022-03-03T00:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:4338144c3347e9567e309d8cd023e8e73f00d65b\u0026dn=anistar-502.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Наруто \u0026 друзья",
+    "originalname": "Naruto",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2022,
+    "sid": 7,
+    "title": "Наруто \u0026 друзья / Naruto — Серия 13",
+    "trackerName": "anistar",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1001-naruto.html?e=13\u0026id=502",
+    "videotype": "sdr"
+   }
+  },
+  "пробелы:spaces": {
+   "http://HOST/1015-nbsp.html?e=1\u0026id=1501": {
+    "_sn": "пробелы",
+    "_so": "spaces",
+    "createTime": "2012-02-02T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:73d984fbc9ad49468943de14eb27ad6ffc22d7f3\u0026dn=anistar-1501.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Пробелы",
+    "originalname": "Spaces",
+    "pir": 2,
+    "quality": 480,
+    "relased": 2012,
+    "sid": 2,
+    "title": "Пробелы / Spaces — Серия 1",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1015-nbsp.html?e=1\u0026id=1501",
+    "videotype": "sdr"
+   }
+  },
+  "толькоимя:толькоимя": {
+   "http://HOST/1002-tolko-imya.html?e=1\u0026id=602": {
+    "_sn": "толькоимя",
+    "_so": "толькоимя",
+    "createTime": "2021-01-12T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:bf940fe41a73cd07c9bbff1b87788d5e3bf5d646\u0026dn=anistar-602.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Только имя",
+    "originalname": "Только имя",
+    "pir": 5,
+    "quality": 480,
+    "relased": 2020,
+    "sid": 4,
+    "title": "Только имя — Серии 1-2",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/1002-tolko-imya.html?e=1\u0026id=602",
+    "videotype": "sdr"
+   }
+  },
+  "хентай:hentai": {
+   "http://HOST/2001-hentai.html?e=7\u0026id=1001": {
+    "_sn": "хентай",
+    "_so": "hentai",
+    "createTime": "2017-07-07T00:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:6979dc264f9b01f47d02ad40be4a852e71676aa3\u0026dn=anistar-1001.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Хентай",
+    "originalname": "Hentai",
+    "quality": 480,
+    "relased": 2017,
+    "title": "Хентай / Hentai — Серия 7",
+    "trackerName": "anistar",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/2001-hentai.html?e=7\u0026id=1001",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "changed": {
+  "added": 0,
+  "code": 200,
+  "failed": 4,
+  "fetched": 11,
+  "skipped": 5,
+  "status": "ok",
+  "text": "fetched=11 +0 ~5 =5 failed=4",
+  "updated": 5
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "config missing",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "first": {
+  "added": 14,
+  "code": 200,
+  "failed": 7,
+  "fetched": 22,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=22 +14 ~2 =2 failed=7",
+  "updated": 2
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "index": {
+  "bжирныйb:boldеше": "\u003cnow\u003e",
+  "граница:border": "\u003cnow\u003e",
+  "даты:dates": "\u003cnow\u003e",
+  "дорама:drama": "\u003cnow\u003e",
+  "нарутодрузья:naruto": "\u003cnow\u003e",
+  "пробелы:spaces": "\u003cnow\u003e",
+  "толькоимя:толькоимя": "\u003cnow\u003e",
+  "хентай:hentai": "\u003cnow\u003e"
+ },
+ "log": [
+  "added   | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-12",
+  "added   | http://HOST/1001-naruto.html?e=13\u0026id=502 | Наруто \u0026 друзья / Naruto — Серия 13",
+  "added   | http://HOST/1002-tolko-imya.html?e=1\u0026id=602 | Только имя — Серии 1-2",
+  "added   | http://HOST/1003-drugoj-host.html?e=5\u0026id=701 | \u003cb\u003eЖирный\u003c/b\u003e / Bold / Ещё — Серия 5",
+  "added   | http://HOST/1009-granica.html?e=7\u0026id=901 | Граница / Border — Серия 7",
+  "added   | http://HOST/1009-granica.html?e=8\u0026id=902 | Граница / Border — Серия 8",
+  "added   | http://HOST/1013-daty.html?e=1\u0026id=1301 | Даты / Dates — Серия 1",
+  "added   | http://HOST/1013-daty.html?e=2\u0026id=1302 | Даты / Dates — Серия 2",
+  "added   | http://HOST/1013-daty.html?e=3\u0026id=1303 | Даты / Dates — Серия 3",
+  "added   | http://HOST/1013-daty.html?e=4\u0026id=1304 | Даты / Dates — Серия 4",
+  "added   | http://HOST/1015-nbsp.html?e=1\u0026id=1501 | Пробелы / Spaces — Серия 1",
+  "added   | http://HOST/2001-hentai.html?e=7\u0026id=1001 | Хентай / Hentai — Серия 7",
+  "added   | http://HOST/3001-dorama.html?e=01\u0026id=1101 | Дорама / Drama — Серии 01-02",
+  "added   | http://HOST/3001-dorama.html?e=03\u0026id=1102 | Дорама / Drama — Серии 03-04",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1001-naruto.html?e=1\u0026id=503 | Наруто \u0026 друзья / Naruto — Серия 1",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1002-tolko-imya.html?e=12\u0026id=601 | Только имя — Серия 12",
+  "failed  | http://HOST/1004-status-404.html?e=2\u0026id=801 | Статус 404 — Серия 2",
+  "updated | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-12",
+  "updated | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-12",
+  "updated | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-12",
+  "updated | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-13",
+  "updated | http://HOST/1001-naruto.html?e=1\u0026id=501 | Наруто \u0026 друзья / Naruto — Серии 1-13",
+  "updated | http://HOST/1001-naruto.html?e=13\u0026id=502 | Наруто \u0026 друзья / Naruto — Серия 13",
+  "updated | http://HOST/1001-naruto.html?e=13\u0026id=502 | Наруто \u0026 друзья / Naruto — Серия 13",
+  "updated | http://HOST/1001-naruto.html?e=13\u0026id=502 | Наруто \u0026 друзья / Naruto — Серия 13",
+  "updated | http://HOST/1001-naruto.html?e=13\u0026id=502 | Наруто \u0026 друзья / Naruto — Серия 13",
+  "updated | http://HOST/2001-hentai.html?e=7\u0026id=1001 | Хентай / Hentai — Серия 7",
+  "updated | http://HOST/3001-dorama.html?e=01\u0026id=1101 | Дорама / Drama — Серии 01-02"
+ ],
+ "negative": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "refused": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "repeat": {
+  "added": 0,
+  "code": 200,
+  "failed": 4,
+  "fetched": 11,
+  "skipped": 6,
+  "status": "ok",
+  "text": "fetched=11 +0 ~4 =6 failed=4",
+  "updated": 4
+ },
+ "requests": {
+  "changed": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=501"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html%20%D0%B8%20/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1003-drugoj-host.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/2001-hentai.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1001"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/3001-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1101"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   }
+  ],
+  "first": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=501"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=502"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html%20%D0%B8%20/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=602"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1003-drugoj-host.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=701"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/page/2/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1004-status-404.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=801"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1005-zapret.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1006-pusto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1007-bez-h1.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1008-pustoe-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1009-granica.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=901"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=902"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1010-net-torrentov.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1011-znaki.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1013-daty.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1301"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1302"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1303"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1304"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1014-katalog.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1015-nbsp.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1501"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/page/3/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/2001-hentai.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1001"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/3001-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1101"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=1102"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/page/2/"
+   }
+  ],
+  "held": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   }
+  ],
+  "negative": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   }
+  ],
+  "repeat": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html%20%D0%B8%20/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1003-drugoj-host.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/11-a.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/12-b.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/2001-hentai.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1002-tolko-imya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=601"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/3001-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/gettorrent.php?id=503"
+   }
+  ],
+  "slash": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/hentai/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorams/"
+   }
+  ]
+ },
+ "slash": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ }
+}

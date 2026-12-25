@@ -1,0 +1,1032 @@
+{
+  "config": "listenip: \"127.0.0.1\"\nlistenport: 9117\nscheduler: true\nschedulerfile: \" sched/crontab \"\n",
+  "crontab1": "# расписание\n* * * * *    curl -s \"/every\"\n*/5   *  * * *  curl -sS \"FAKE/five?x=1\u0026y=2\"\n#*/5 * * * * curl \"FAKE/five?x=1\u0026y=2\"\n0 4 * * *    curl -s 'FAKE/four'\n30 12 13 * 5 curl -s \"/dom-or-dow\"\n30 12 18 * 1 curl -s \"/dom-only-matches\"\n30 12 * * 1  curl -s \"/monday\"\n30 12 19 * * curl -s \"/nineteenth\"\n*\t*\t*\t*\t*\tcurl\t-s\t\"/tabs\"\n* * * * * curl -s \"/crlf\"\r\n* * * * *  curl -s -S \"/slow\"\n* * * * *  curl -s \"/missing\"\n* * * * *  curl -s \"/redirect\"\n* * * * *  curl -s \"/has space\"\n* * * * *  curl -s \"cron/relative\"\n* * * * *  curl -s \"http://127.0.0.1:1/refused\"\n* * * * *  curl -s \"/every\"\n* * * * *  curl -s \"/bad%zz\"\n99 * * * *  curl -s \"/bad-minute\"\n* * * * 7  curl -s \"/bad-dow\"\n* * * * *  curl --silent \"/long-flag\"\n* * * * *  curl -s \"/x\" # хвост\n* * * * *  wget \"/x\"\n* * * *  curl -s \"/four-fields\"\n   \n  # отступ\n",
+  "crontab2": "*  *  *  *  *   curl -s \"/slow\"\n* * * * * curl -s \"/every\"\n0 4 * * * curl -s \"/at-four\"\n",
+  "crontab3": "# пусто\n* * * * * rm -rf /\n",
+  "steps": [
+    {
+      "name": "load",
+      "warnings": [
+        "line 20: minute: \"99\" is out of range, ignoring",
+        "line 21: day of week: \"7\" is out of range, ignoring",
+        "line 22 is not a `\u003cschedule\u003e curl \"\u003curl\u003e\"` job, ignoring: * * * * *  curl --silent \"/long-flag\"",
+        "line 23 is not a `\u003cschedule\u003e curl \"\u003curl\u003e\"` job, ignoring: * * * * *  curl -s \"/x\" # хвост",
+        "line 24 is not a `\u003cschedule\u003e curl \"\u003curl\u003e\"` job, ignoring: * * * * *  wget \"/x\"",
+        "line 25 is not a `\u003cschedule\u003e curl \"\u003curl\u003e\"` job, ignoring: * * * *  curl -s \"/four-fields\""
+      ],
+      "jobs": [
+        {
+          "line": 2,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "*/5 * * * *",
+          "url": "FAKE/five?x=1\u0026y=2"
+        },
+        {
+          "line": 5,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "FAKE/four"
+        },
+        {
+          "line": 6,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 13 * 5",
+          "url": "/dom-or-dow"
+        },
+        {
+          "line": 7,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 18 * 1",
+          "url": "/dom-only-matches"
+        },
+        {
+          "line": 8,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 * * 1",
+          "url": "/monday"
+        },
+        {
+          "line": 9,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 19 * *",
+          "url": "/nineteenth"
+        },
+        {
+          "line": 10,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/tabs"
+        },
+        {
+          "line": 11,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/crlf"
+        },
+        {
+          "line": 12,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 13,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/missing"
+        },
+        {
+          "line": 14,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/redirect"
+        },
+        {
+          "line": 15,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/has space"
+        },
+        {
+          "line": 16,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "cron/relative"
+        },
+        {
+          "line": 17,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "http://127.0.0.1:1/refused"
+        },
+        {
+          "line": 18,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 19,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/bad%zz"
+        }
+      ]
+    },
+    {
+      "name": "unchanged",
+      "jobs": [
+        {
+          "line": 2,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "*/5 * * * *",
+          "url": "FAKE/five?x=1\u0026y=2"
+        },
+        {
+          "line": 5,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "FAKE/four"
+        },
+        {
+          "line": 6,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 13 * 5",
+          "url": "/dom-or-dow"
+        },
+        {
+          "line": 7,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 18 * 1",
+          "url": "/dom-only-matches"
+        },
+        {
+          "line": 8,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 * * 1",
+          "url": "/monday"
+        },
+        {
+          "line": 9,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 19 * *",
+          "url": "/nineteenth"
+        },
+        {
+          "line": 10,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/tabs"
+        },
+        {
+          "line": 11,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/crlf"
+        },
+        {
+          "line": 12,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 13,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/missing"
+        },
+        {
+          "line": 14,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/redirect"
+        },
+        {
+          "line": 15,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/has space"
+        },
+        {
+          "line": 16,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "cron/relative"
+        },
+        {
+          "line": 17,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "http://127.0.0.1:1/refused"
+        },
+        {
+          "line": 18,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 19,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/bad%zz"
+        }
+      ]
+    },
+    {
+      "name": "admin before",
+      "method": "GET",
+      "url": "/admin/scheduler",
+      "status": 200,
+      "body": "{\"enabled\":true,\"entries\":[{\"kind\":\"text\",\"line\":1,\"text\":\"# расписание\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":2,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-sS\",\"kind\":\"job\",\"line\":3,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"*/5   *  * * *\",\"url\":\"FAKE/five?x=1\\u0026y=2\"},{\"disabled\":true,\"flags\":\"\",\"kind\":\"job\",\"line\":4,\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"*/5 * * * *\",\"url\":\"FAKE/five?x=1\\u0026y=2\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":5,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"0 4 * * *\",\"url\":\"FAKE/four\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":6,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 13 * 5\",\"url\":\"/dom-or-dow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":7,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 18 * 1\",\"url\":\"/dom-only-matches\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":8,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 * * 1\",\"url\":\"/monday\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":9,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 19 * *\",\"url\":\"/nineteenth\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":10,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"*\\t*\\t*\\t*\\t*\",\"url\":\"/tabs\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":11,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/crlf\"},{\"disabled\":false,\"flags\":\"-s -S\",\"kind\":\"job\",\"line\":12,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/slow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":13,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/missing\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":14,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/redirect\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":15,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/has space\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":16,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"cron/relative\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":17,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"http://127.0.0.1:1/refused\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":18,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":19,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/bad%zz\"},{\"kind\":\"text\",\"line\":20,\"text\":\"99 * * * *  curl -s \\\"/bad-minute\\\"\"},{\"kind\":\"text\",\"line\":21,\"text\":\"* * * * 7  curl -s \\\"/bad-dow\\\"\"},{\"kind\":\"text\",\"line\":22,\"text\":\"* * * * *  curl --silent \\\"/long-flag\\\"\"},{\"kind\":\"text\",\"line\":23,\"text\":\"* * * * *  curl -s \\\"/x\\\" # хвост\"},{\"kind\":\"text\",\"line\":24,\"text\":\"* * * * *  wget \\\"/x\\\"\"},{\"kind\":\"text\",\"line\":25,\"text\":\"* * * *  curl -s \\\"/four-fields\\\"\"},{\"kind\":\"text\",\"line\":26,\"text\":\"   \"},{\"kind\":\"text\",\"line\":27,\"text\":\"  # отступ\"}],\"ok\":true,\"path\":\"sched/crontab\",\"warnings\":[\"line 20 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: 99 * * * *  curl -s \\\"/bad-minute\\\"\",\"line 21 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * 7  curl -s \\\"/bad-dow\\\"\",\"line 22 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  curl --silent \\\"/long-flag\\\"\",\"line 23 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  curl -s \\\"/x\\\" # хвост\",\"line 24 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  wget \\\"/x\\\"\",\"line 25 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * *  curl -s \\\"/four-fields\\\"\"]}\n"
+    },
+    {
+      "name": "first tick",
+      "jobs": [
+        {
+          "line": 2,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "*/5 * * * *",
+          "url": "FAKE/five?x=1\u0026y=2"
+        },
+        {
+          "line": 5,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "FAKE/four"
+        },
+        {
+          "line": 6,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "30 12 13 * 5",
+          "url": "/dom-or-dow"
+        },
+        {
+          "line": 7,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "30 12 18 * 1",
+          "url": "/dom-only-matches"
+        },
+        {
+          "line": 8,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 * * 1",
+          "url": "/monday"
+        },
+        {
+          "line": 9,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 19 * *",
+          "url": "/nineteenth"
+        },
+        {
+          "line": 10,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/tabs"
+        },
+        {
+          "line": 11,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/crlf"
+        },
+        {
+          "line": 12,
+          "running": true,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 13,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/missing"
+        },
+        {
+          "line": 14,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/redirect"
+        },
+        {
+          "line": 15,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/has space"
+        },
+        {
+          "line": 16,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "cron/relative"
+        },
+        {
+          "line": 17,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "http://127.0.0.1:1/refused"
+        },
+        {
+          "line": 18,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 19,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/bad%zz"
+        }
+      ],
+      "requests": [
+        "GET /crlf Go-http-client/1.1",
+        "GET /dom-only-matches Go-http-client/1.1",
+        "GET /dom-or-dow Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /five?x=1\u0026y=2 Go-http-client/1.1",
+        "GET /has%20space Go-http-client/1.1",
+        "GET /landed?from=redirect Go-http-client/1.1",
+        "GET /missing Go-http-client/1.1",
+        "GET /redirect Go-http-client/1.1",
+        "GET /slow Go-http-client/1.1",
+        "GET /tabs Go-http-client/1.1"
+      ]
+    },
+    {
+      "name": "two more ticks",
+      "jobs": [
+        {
+          "line": 2,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "*/5 * * * *",
+          "url": "FAKE/five?x=1\u0026y=2"
+        },
+        {
+          "line": 5,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "FAKE/four"
+        },
+        {
+          "line": 6,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "30 12 13 * 5",
+          "url": "/dom-or-dow"
+        },
+        {
+          "line": 7,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "30 12 18 * 1",
+          "url": "/dom-only-matches"
+        },
+        {
+          "line": 8,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 * * 1",
+          "url": "/monday"
+        },
+        {
+          "line": 9,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 19 * *",
+          "url": "/nineteenth"
+        },
+        {
+          "line": 10,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/tabs"
+        },
+        {
+          "line": 11,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/crlf"
+        },
+        {
+          "line": 12,
+          "running": true,
+          "runs": 0,
+          "skipped": 2,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 13,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/missing"
+        },
+        {
+          "line": 14,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/redirect"
+        },
+        {
+          "line": 15,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/has space"
+        },
+        {
+          "line": 16,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "cron/relative"
+        },
+        {
+          "line": 17,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "http://127.0.0.1:1/refused"
+        },
+        {
+          "line": 18,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 19,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/bad%zz"
+        }
+      ],
+      "requests": [
+        "GET /crlf Go-http-client/1.1",
+        "GET /crlf Go-http-client/1.1",
+        "GET /dom-only-matches Go-http-client/1.1",
+        "GET /dom-only-matches Go-http-client/1.1",
+        "GET /dom-or-dow Go-http-client/1.1",
+        "GET /dom-or-dow Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /five?x=1\u0026y=2 Go-http-client/1.1",
+        "GET /five?x=1\u0026y=2 Go-http-client/1.1",
+        "GET /has%20space Go-http-client/1.1",
+        "GET /has%20space Go-http-client/1.1",
+        "GET /landed?from=redirect Go-http-client/1.1",
+        "GET /landed?from=redirect Go-http-client/1.1",
+        "GET /missing Go-http-client/1.1",
+        "GET /missing Go-http-client/1.1",
+        "GET /redirect Go-http-client/1.1",
+        "GET /redirect Go-http-client/1.1",
+        "GET /tabs Go-http-client/1.1",
+        "GET /tabs Go-http-client/1.1"
+      ]
+    },
+    {
+      "name": "12:31",
+      "jobs": [
+        {
+          "line": 2,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "*/5 * * * *",
+          "url": "FAKE/five?x=1\u0026y=2"
+        },
+        {
+          "line": 5,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "FAKE/four"
+        },
+        {
+          "line": 6,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "30 12 13 * 5",
+          "url": "/dom-or-dow"
+        },
+        {
+          "line": 7,
+          "running": false,
+          "runs": 3,
+          "skipped": 0,
+          "spec": "30 12 18 * 1",
+          "url": "/dom-only-matches"
+        },
+        {
+          "line": 8,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 * * 1",
+          "url": "/monday"
+        },
+        {
+          "line": 9,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "30 12 19 * *",
+          "url": "/nineteenth"
+        },
+        {
+          "line": 10,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/tabs"
+        },
+        {
+          "line": 11,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/crlf"
+        },
+        {
+          "line": 12,
+          "running": true,
+          "runs": 0,
+          "skipped": 3,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 13,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/missing"
+        },
+        {
+          "line": 14,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/redirect"
+        },
+        {
+          "line": 15,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/has space"
+        },
+        {
+          "line": 16,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "cron/relative"
+        },
+        {
+          "line": 17,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "http://127.0.0.1:1/refused"
+        },
+        {
+          "line": 18,
+          "running": false,
+          "runs": 4,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 19,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/bad%zz"
+        }
+      ],
+      "requests": [
+        "GET /crlf Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /every Go-http-client/1.1",
+        "GET /has%20space Go-http-client/1.1",
+        "GET /landed?from=redirect Go-http-client/1.1",
+        "GET /missing Go-http-client/1.1",
+        "GET /redirect Go-http-client/1.1",
+        "GET /tabs Go-http-client/1.1"
+      ]
+    },
+    {
+      "name": "admin counters",
+      "method": "GET",
+      "url": "/admin/scheduler",
+      "status": 200,
+      "body": "{\"enabled\":true,\"entries\":[{\"kind\":\"text\",\"line\":1,\"text\":\"# расписание\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":2,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-sS\",\"kind\":\"job\",\"line\":3,\"nextRun\":\"T\",\"running\":false,\"runs\":3,\"skipped\":0,\"spec\":\"*/5   *  * * *\",\"url\":\"FAKE/five?x=1\\u0026y=2\"},{\"disabled\":true,\"flags\":\"\",\"kind\":\"job\",\"line\":4,\"running\":false,\"runs\":3,\"skipped\":0,\"spec\":\"*/5 * * * *\",\"url\":\"FAKE/five?x=1\\u0026y=2\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":5,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"0 4 * * *\",\"url\":\"FAKE/four\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":6,\"nextRun\":\"T\",\"running\":false,\"runs\":3,\"skipped\":0,\"spec\":\"30 12 13 * 5\",\"url\":\"/dom-or-dow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":7,\"nextRun\":\"T\",\"running\":false,\"runs\":3,\"skipped\":0,\"spec\":\"30 12 18 * 1\",\"url\":\"/dom-only-matches\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":8,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 * * 1\",\"url\":\"/monday\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":9,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"30 12 19 * *\",\"url\":\"/nineteenth\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":10,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"*\\t*\\t*\\t*\\t*\",\"url\":\"/tabs\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":11,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/crlf\"},{\"disabled\":false,\"flags\":\"-s -S\",\"kind\":\"job\",\"line\":12,\"nextRun\":\"T\",\"running\":true,\"runs\":0,\"skipped\":3,\"spec\":\"* * * * *\",\"url\":\"/slow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":13,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/missing\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":14,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/redirect\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":15,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/has space\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":16,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"cron/relative\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":17,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"http://127.0.0.1:1/refused\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":18,\"nextRun\":\"T\",\"running\":false,\"runs\":4,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":19,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/bad%zz\"},{\"kind\":\"text\",\"line\":20,\"text\":\"99 * * * *  curl -s \\\"/bad-minute\\\"\"},{\"kind\":\"text\",\"line\":21,\"text\":\"* * * * 7  curl -s \\\"/bad-dow\\\"\"},{\"kind\":\"text\",\"line\":22,\"text\":\"* * * * *  curl --silent \\\"/long-flag\\\"\"},{\"kind\":\"text\",\"line\":23,\"text\":\"* * * * *  curl -s \\\"/x\\\" # хвост\"},{\"kind\":\"text\",\"line\":24,\"text\":\"* * * * *  wget \\\"/x\\\"\"},{\"kind\":\"text\",\"line\":25,\"text\":\"* * * *  curl -s \\\"/four-fields\\\"\"},{\"kind\":\"text\",\"line\":26,\"text\":\"   \"},{\"kind\":\"text\",\"line\":27,\"text\":\"  # отступ\"}],\"ok\":true,\"path\":\"sched/crontab\",\"warnings\":[\"line 20 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: 99 * * * *  curl -s \\\"/bad-minute\\\"\",\"line 21 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * 7  curl -s \\\"/bad-dow\\\"\",\"line 22 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  curl --silent \\\"/long-flag\\\"\",\"line 23 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  curl -s \\\"/x\\\" # хвост\",\"line 24 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * * *  wget \\\"/x\\\"\",\"line 25 is not a `\\u003cschedule\\u003e curl \\\"\\u003curl\\u003e\\\"` job and is kept as text: * * * *  curl -s \\\"/four-fields\\\"\"]}\n"
+    },
+    {
+      "name": "edited",
+      "jobs": [
+        {
+          "line": 1,
+          "running": true,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 0,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ]
+    },
+    {
+      "name": "admin after edit",
+      "method": "GET",
+      "url": "/admin/scheduler",
+      "status": 200,
+      "body": "{\"enabled\":true,\"entries\":[{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":1,\"nextRun\":\"T\",\"running\":true,\"runs\":0,\"skipped\":0,\"spec\":\"*  *  *  *  *\",\"url\":\"/slow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":2,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":3,\"nextRun\":\"T\",\"running\":false,\"runs\":0,\"skipped\":0,\"spec\":\"0 4 * * *\",\"url\":\"/at-four\"}],\"ok\":true,\"path\":\"sched/crontab\",\"warnings\":null}\n"
+    },
+    {
+      "name": "04:00",
+      "jobs": [
+        {
+          "line": 1,
+          "running": true,
+          "runs": 0,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ],
+      "requests": [
+        "GET /at-four Go-http-client/1.1",
+        "GET /every Go-http-client/1.1"
+      ]
+    },
+    {
+      "name": "released",
+      "jobs": [
+        {
+          "line": 1,
+          "running": false,
+          "runs": 0,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ]
+    },
+    {
+      "name": "after release",
+      "jobs": [
+        {
+          "line": 1,
+          "running": false,
+          "runs": 1,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 2,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ],
+      "requests": [
+        "GET /every Go-http-client/1.1",
+        "GET /slow Go-http-client/1.1"
+      ]
+    },
+    {
+      "name": "no usable jobs",
+      "err": "sched/crontab has no usable jobs",
+      "warnings": [
+        "line 2 is not a `\u003cschedule\u003e curl \"\u003curl\u003e\"` job, ignoring: * * * * * rm -rf /"
+      ],
+      "jobs": [
+        {
+          "line": 1,
+          "running": false,
+          "runs": 1,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 2,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ]
+    },
+    {
+      "name": "missing",
+      "err": "cannot read sched/crontab: stat sched/crontab: no such file or directory",
+      "jobs": [
+        {
+          "line": 1,
+          "running": false,
+          "runs": 1,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 2,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ]
+    },
+    {
+      "name": "admin missing",
+      "method": "GET",
+      "url": "/admin/scheduler",
+      "status": 200,
+      "body": "{\"enabled\":true,\"entries\":[],\"error\":\"open sched/crontab: no such file or directory\",\"ok\":false,\"path\":\"sched/crontab\"}\n"
+    },
+    {
+      "name": "directory",
+      "err": "sched/crontab has no usable jobs",
+      "warnings": [
+        "read error: read sched/crontab: is a directory"
+      ],
+      "jobs": [
+        {
+          "line": 1,
+          "running": false,
+          "runs": 1,
+          "skipped": 1,
+          "spec": "* * * * *",
+          "url": "/slow"
+        },
+        {
+          "line": 2,
+          "running": false,
+          "runs": 2,
+          "skipped": 0,
+          "spec": "* * * * *",
+          "url": "/every"
+        },
+        {
+          "line": 3,
+          "running": false,
+          "runs": 1,
+          "skipped": 0,
+          "spec": "0 4 * * *",
+          "url": "/at-four"
+        }
+      ]
+    },
+    {
+      "name": "disable",
+      "method": "POST",
+      "url": "/admin/config",
+      "reqBody": "{\"scheduler\":false}",
+      "status": 200,
+      "body": "{\"ok\":true}\n"
+    },
+    {
+      "name": "admin disabled",
+      "method": "GET",
+      "url": "/admin/scheduler",
+      "status": 200,
+      "body": "{\"enabled\":false,\"entries\":[{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":1,\"nextRun\":\"T\",\"spec\":\"*  *  *  *  *\",\"url\":\"/slow\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":2,\"nextRun\":\"T\",\"spec\":\"* * * * *\",\"url\":\"/every\"},{\"disabled\":false,\"flags\":\"-s\",\"kind\":\"job\",\"line\":3,\"nextRun\":\"T\",\"spec\":\"0 4 * * *\",\"url\":\"/at-four\"}],\"ok\":true,\"path\":\"sched/crontab\",\"warnings\":null}\n"
+    }
+  ]
+}

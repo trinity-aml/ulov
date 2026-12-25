@@ -1,0 +1,5 @@
+mergeduplicates: false
+mergenumduplicates: false
+torznab:
+  enable: true
+  enrichTitles: false

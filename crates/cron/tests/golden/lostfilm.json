@@ -1,0 +1,6474 @@
+{
+ "absurl": [
+  [
+   "http://h.test",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test",
+   "V/?a=1",
+   "http://h.test/V/?a=1"
+  ],
+  [
+   "http://h.test",
+   "./V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test",
+   "//",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test",
+   "?",
+   "http://h.test/?"
+  ],
+  [
+   "http://h.test",
+   "#frag",
+   "http://h.test/#frag"
+  ],
+  [
+   "http://h.test",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test",
+   "",
+   ""
+  ],
+  [
+   "http://h.test",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test",
+   "\\\\x",
+   "http://h.test/%5C%5Cx"
+  ],
+  [
+   "http://h.test",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test",
+   ".",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "x/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "x/.",
+   "http://h.test/x/"
+  ],
+  [
+   "http://h.test",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test/",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test/",
+   "V/?a=1",
+   "http://h.test/V/?a=1"
+  ],
+  [
+   "http://h.test/",
+   "./V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test/",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test/",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test/",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test/",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test/",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test/",
+   "//",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test/",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test/",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test/",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test/",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test/",
+   "?",
+   "http://h.test/?"
+  ],
+  [
+   "http://h.test/",
+   "#frag",
+   "http://h.test/#frag"
+  ],
+  [
+   "http://h.test/",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test/",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test/",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/",
+   "",
+   ""
+  ],
+  [
+   "http://h.test/",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test/",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test/",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test/",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test/",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test/",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test/",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test/",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test/",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test/",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test/",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test/",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test/",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test/",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test/",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test/",
+   "\\\\x",
+   "http://h.test/%5C%5Cx"
+  ],
+  [
+   "http://h.test/",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test/",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test/",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test/",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test/",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test/",
+   ".",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "x/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "x/.",
+   "http://h.test/x/"
+  ],
+  [
+   "http://h.test/",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test/",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test/",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test/",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test/",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test/",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test/",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test/",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test/",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test/",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test/",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test/",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test//",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test//",
+   "V/?a=1",
+   "http://h.test/V/?a=1"
+  ],
+  [
+   "http://h.test//",
+   "./V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test//",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test//",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test//",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test//",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test//",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test//",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test//",
+   "//",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test//",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test//",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test//",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test//",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test//",
+   "?",
+   "http://h.test/?"
+  ],
+  [
+   "http://h.test//",
+   "#frag",
+   "http://h.test/#frag"
+  ],
+  [
+   "http://h.test//",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test//",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test//",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test//",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test//",
+   "",
+   ""
+  ],
+  [
+   "http://h.test//",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test//",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test//",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test//",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test//",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test//",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test//",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test//",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test//",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test//",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test//",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test//",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test//",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test//",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test//",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test//",
+   "\\\\x",
+   "http://h.test/%5C%5Cx"
+  ],
+  [
+   "http://h.test//",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test//",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test//",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test//",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test//",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test//",
+   ".",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "x/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "x/.",
+   "http://h.test/x/"
+  ],
+  [
+   "http://h.test//",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test//",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test//",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test//",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test//",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test//",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test//",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test//",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test//",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test//",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test//",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test//",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test//",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test//",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?id=1\u0026s=2",
+   "https://H.Test:8443/V/?id=1\u0026s=2"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?id=x\u0026amp;s=1",
+   "https://H.Test:8443/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "https://H.Test:8443",
+   "V/?a=1",
+   "https://H.Test:8443/V/?a=1"
+  ],
+  [
+   "https://H.Test:8443",
+   "./V/?a",
+   "https://H.Test:8443/V/?a"
+  ],
+  [
+   "https://H.Test:8443",
+   "../V/?a",
+   "https://H.Test:8443/V/?a"
+  ],
+  [
+   "https://H.Test:8443",
+   "../../x",
+   "https://H.Test:8443/x"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a/../b",
+   "https://H.Test:8443/b"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a/./b/",
+   "https://H.Test:8443/a/b/"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a//b",
+   "https://H.Test:8443/a//b"
+  ],
+  [
+   "https://H.Test:8443",
+   "///x",
+   "https://H.Test:8443///x"
+  ],
+  [
+   "https://H.Test:8443",
+   "//",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "//other.test",
+   "https://other.test"
+  ],
+  [
+   "https://H.Test:8443",
+   "//other.test/V/?a=1",
+   "https://other.test/V/?a=1"
+  ],
+  [
+   "https://H.Test:8443",
+   "//other.test?x=1",
+   "https://other.test?x=1"
+  ],
+  [
+   "https://H.Test:8443",
+   "//OTHER.test:81/p",
+   "https://OTHER.test:81/p"
+  ],
+  [
+   "https://H.Test:8443",
+   "?id=query_only\u0026amp;s=4",
+   "https://H.Test:8443/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "https://H.Test:8443",
+   "?",
+   "https://H.Test:8443/?"
+  ],
+  [
+   "https://H.Test:8443",
+   "#frag",
+   "https://H.Test:8443/#frag"
+  ],
+  [
+   "https://H.Test:8443",
+   "/x#",
+   "https://H.Test:8443/x"
+  ],
+  [
+   "https://H.Test:8443",
+   "/x?y#z",
+   "https://H.Test:8443/x?y#z"
+  ],
+  [
+   "https://H.Test:8443",
+   "/x?y#z w",
+   "https://H.Test:8443/x?y#z%20w"
+  ],
+  [
+   "https://H.Test:8443",
+   "  /x  ",
+   "https://H.Test:8443/x"
+  ],
+  [
+   "https://H.Test:8443",
+   "",
+   ""
+  ],
+  [
+   "https://H.Test:8443",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "https://H.Test:8443",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "https://H.Test:8443",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "https://H.Test:8443",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "https://H.Test:8443",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "https://H.Test:8443",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a b",
+   "https://H.Test:8443/a%20b"
+  ],
+  [
+   "https://H.Test:8443",
+   "/ж",
+   "https://H.Test:8443/%D0%B6"
+  ],
+  [
+   "https://H.Test:8443",
+   "/%41",
+   "https://H.Test:8443/%41"
+  ],
+  [
+   "https://H.Test:8443",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a%2Fb",
+   "https://H.Test:8443/a%2Fb"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?q=a b",
+   "https://H.Test:8443/V/?q=a b"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?q=ж",
+   "https://H.Test:8443/V/?q=ж"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?q=%zz",
+   "https://H.Test:8443/V/?q=%zz"
+  ],
+  [
+   "https://H.Test:8443",
+   "/x\\y",
+   "https://H.Test:8443/x%5Cy"
+  ],
+  [
+   "https://H.Test:8443",
+   "\\\\x",
+   "https://H.Test:8443/%5C%5Cx"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a;b=c",
+   "https://H.Test:8443/a;b=c"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a@b",
+   "https://H.Test:8443/a@b"
+  ],
+  [
+   "https://H.Test:8443",
+   "/~u/",
+   "https://H.Test:8443/~u/"
+  ],
+  [
+   "https://H.Test:8443",
+   "/[x]",
+   "https://H.Test:8443/[x]"
+  ],
+  [
+   "https://H.Test:8443",
+   "/V/?id=1#a#b",
+   "https://H.Test:8443/V/?id=1#a%23b"
+  ],
+  [
+   "https://H.Test:8443",
+   ".",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "..",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "/.",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "/..",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "x/..",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "x/.",
+   "https://H.Test:8443/x/"
+  ],
+  [
+   "https://H.Test:8443",
+   "/a/b/../../..",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "//[::1]/x",
+   "https://[::1]/x"
+  ],
+  [
+   "https://H.Test:8443",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "/\t",
+   "https://H.Test:8443/"
+  ],
+  [
+   "https://H.Test:8443",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "https://H.Test:8443",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "https://H.Test:8443",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "https://H.Test:8443",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "https://H.Test:8443",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "https://H.Test:8443",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "https://H.Test:8443",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "https://H.Test:8443",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test/base",
+   "V/?a=1",
+   "http://h.test/base/V/?a=1"
+  ],
+  [
+   "http://h.test/base",
+   "./V/?a",
+   "http://h.test/base/V/?a"
+  ],
+  [
+   "http://h.test/base",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test/base",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test/base",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test/base",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test/base",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test/base",
+   "//",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test/base",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test/base",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test/base",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test/base",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/base/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test/base",
+   "?",
+   "http://h.test/base/?"
+  ],
+  [
+   "http://h.test/base",
+   "#frag",
+   "http://h.test/base/#frag"
+  ],
+  [
+   "http://h.test/base",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test/base",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test/base",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base",
+   "",
+   ""
+  ],
+  [
+   "http://h.test/base",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test/base",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test/base",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test/base",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test/base",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test/base",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test/base",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test/base",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test/base",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test/base",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test/base",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test/base",
+   "\\\\x",
+   "http://h.test/base/%5C%5Cx"
+  ],
+  [
+   "http://h.test/base",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test/base",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test/base",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test/base",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test/base",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test/base",
+   ".",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base",
+   "x/..",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base",
+   "x/.",
+   "http://h.test/base/x/"
+  ],
+  [
+   "http://h.test/base",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test/base",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test/base",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test/base",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test/base",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test/base",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test/base",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test/base",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test/base/",
+   "V/?a=1",
+   "http://h.test/base/V/?a=1"
+  ],
+  [
+   "http://h.test/base/",
+   "./V/?a",
+   "http://h.test/base/V/?a"
+  ],
+  [
+   "http://h.test/base/",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test/base/",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base/",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test/base/",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test/base/",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test/base/",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test/base/",
+   "//",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base/",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test/base/",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test/base/",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test/base/",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test/base/",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/base/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test/base/",
+   "?",
+   "http://h.test/base/?"
+  ],
+  [
+   "http://h.test/base/",
+   "#frag",
+   "http://h.test/base/#frag"
+  ],
+  [
+   "http://h.test/base/",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base/",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test/base/",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test/base/",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/base/",
+   "",
+   ""
+  ],
+  [
+   "http://h.test/base/",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test/base/",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test/base/",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test/base/",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test/base/",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test/base/",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test/base/",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test/base/",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test/base/",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test/base/",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test/base/",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test/base/",
+   "\\\\x",
+   "http://h.test/base/%5C%5Cx"
+  ],
+  [
+   "http://h.test/base/",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test/base/",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test/base/",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test/base/",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test/base/",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test/base/",
+   ".",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base/",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base/",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base/",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base/",
+   "x/..",
+   "http://h.test/base/"
+  ],
+  [
+   "http://h.test/base/",
+   "x/.",
+   "http://h.test/base/x/"
+  ],
+  [
+   "http://h.test/base/",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base/",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test/base/",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/base/",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test/base/",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test/base/",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/base/",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test/base/",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test/base/",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test/base/",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test/base/",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test?q=1",
+   "V/?a=1",
+   "http://h.test/V/?a=1"
+  ],
+  [
+   "http://h.test?q=1",
+   "./V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test?q=1",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test?q=1",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test?q=1",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test?q=1",
+   "//",
+   "http://h.test?q=1/"
+  ],
+  [
+   "http://h.test?q=1",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test?q=1",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test?q=1",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test?q=1",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test?q=1",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test?q=1",
+   "?",
+   "http://h.test?"
+  ],
+  [
+   "http://h.test?q=1",
+   "#frag",
+   "http://h.test?q=1/#frag"
+  ],
+  [
+   "http://h.test?q=1",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test?q=1",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test?q=1",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test?q=1",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test?q=1",
+   "",
+   ""
+  ],
+  [
+   "http://h.test?q=1",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test?q=1",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test?q=1",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test?q=1",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test?q=1",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test?q=1",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test?q=1",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test?q=1",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test?q=1",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test?q=1",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test?q=1",
+   "\\\\x",
+   "http://h.test/%5C%5Cx"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test?q=1",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test?q=1",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test?q=1",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test?q=1",
+   ".",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "x/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "x/.",
+   "http://h.test/x/"
+  ],
+  [
+   "http://h.test?q=1",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test?q=1",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test?q=1",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test?q=1",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test?q=1",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test?q=1",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test?q=1",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test?q=1",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test?q=1",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test?q=1",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?id=1\u0026s=2",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?id=x\u0026amp;s=1",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "V/?a=1",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "./V/?a",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "../V/?a",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "../../x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a/../b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a/./b/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a//b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "///x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//other.test",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//other.test/V/?a=1",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//other.test?x=1",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//OTHER.test:81/p",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "?id=query_only\u0026amp;s=4",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "?",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "#frag",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/x#",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/x?y#z",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/x?y#z w",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "  /x  ",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "",
+   ""
+  ],
+  [
+   " http://h.test",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   " http://h.test",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   " http://h.test",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   " http://h.test",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   " http://h.test",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   " http://h.test",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   " http://h.test",
+   "a:b",
+   "a:b"
+  ],
+  [
+   " http://h.test",
+   "/a b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/ж",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/%41",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a%2Fb",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?q=a b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?q=ж",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?q=%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/x\\y",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "\\\\x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a;b=c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a@b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/~u/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/[x]",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/V/?id=1#a#b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   ".",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "..",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/.",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/..",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "x/..",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "x/.",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/a/b/../../..",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//[::1]/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "/\t",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   " http://h.test",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   " http://h.test",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   " http://h.test",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   " http://h.test",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   " http://h.test",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   " http://h.test",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   " http://h.test",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   " http://h.test",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   " http://h.test",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   " http://h.test",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   " http://h.test",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "/V/?id=1\u0026s=2",
+   "/V/?id=1\u0026s=2"
+  ],
+  [
+   "h.test",
+   "/V/?id=x\u0026amp;s=1",
+   "/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "h.test",
+   "V/?a=1",
+   "/h.test/V/?a=1"
+  ],
+  [
+   "h.test",
+   "./V/?a",
+   "/h.test/V/?a"
+  ],
+  [
+   "h.test",
+   "../V/?a",
+   "/V/?a"
+  ],
+  [
+   "h.test",
+   "../../x",
+   "/x"
+  ],
+  [
+   "h.test",
+   "/a/../b",
+   "/b"
+  ],
+  [
+   "h.test",
+   "/a/./b/",
+   "/a/b/"
+  ],
+  [
+   "h.test",
+   "/a//b",
+   "/a//b"
+  ],
+  [
+   "h.test",
+   "///x",
+   "///x"
+  ],
+  [
+   "h.test",
+   "//",
+   "/h.test/"
+  ],
+  [
+   "h.test",
+   "//other.test",
+   "//other.test"
+  ],
+  [
+   "h.test",
+   "//other.test/V/?a=1",
+   "//other.test/V/?a=1"
+  ],
+  [
+   "h.test",
+   "//other.test?x=1",
+   "//other.test?x=1"
+  ],
+  [
+   "h.test",
+   "//OTHER.test:81/p",
+   "//OTHER.test:81/p"
+  ],
+  [
+   "h.test",
+   "?id=query_only\u0026amp;s=4",
+   "/h.test/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "h.test",
+   "?",
+   "/h.test/?"
+  ],
+  [
+   "h.test",
+   "#frag",
+   "/h.test/#frag"
+  ],
+  [
+   "h.test",
+   "/x#",
+   "/x"
+  ],
+  [
+   "h.test",
+   "/x?y#z",
+   "/x?y#z"
+  ],
+  [
+   "h.test",
+   "/x?y#z w",
+   "/x?y#z%20w"
+  ],
+  [
+   "h.test",
+   "  /x  ",
+   "/x"
+  ],
+  [
+   "h.test",
+   "",
+   ""
+  ],
+  [
+   "h.test",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "h.test",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "h.test",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "h.test",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "h.test",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "h.test",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "h.test",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "h.test",
+   "/a b",
+   "/a%20b"
+  ],
+  [
+   "h.test",
+   "/ж",
+   "/%D0%B6"
+  ],
+  [
+   "h.test",
+   "/%41",
+   "/%41"
+  ],
+  [
+   "h.test",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "/a%2Fb",
+   "/a%2Fb"
+  ],
+  [
+   "h.test",
+   "/V/?q=a b",
+   "/V/?q=a b"
+  ],
+  [
+   "h.test",
+   "/V/?q=ж",
+   "/V/?q=ж"
+  ],
+  [
+   "h.test",
+   "/V/?q=%zz",
+   "/V/?q=%zz"
+  ],
+  [
+   "h.test",
+   "/x\\y",
+   "/x%5Cy"
+  ],
+  [
+   "h.test",
+   "\\\\x",
+   "/h.test/%5C%5Cx"
+  ],
+  [
+   "h.test",
+   "/a;b=c",
+   "/a;b=c"
+  ],
+  [
+   "h.test",
+   "/a@b",
+   "/a@b"
+  ],
+  [
+   "h.test",
+   "/~u/",
+   "/~u/"
+  ],
+  [
+   "h.test",
+   "/[x]",
+   "/[x]"
+  ],
+  [
+   "h.test",
+   "/V/?id=1#a#b",
+   "/V/?id=1#a%23b"
+  ],
+  [
+   "h.test",
+   ".",
+   "/h.test/"
+  ],
+  [
+   "h.test",
+   "..",
+   "/"
+  ],
+  [
+   "h.test",
+   "/.",
+   "/"
+  ],
+  [
+   "h.test",
+   "/..",
+   "/"
+  ],
+  [
+   "h.test",
+   "x/..",
+   "/h.test/"
+  ],
+  [
+   "h.test",
+   "x/.",
+   "/h.test/x/"
+  ],
+  [
+   "h.test",
+   "/a/b/../../..",
+   "/"
+  ],
+  [
+   "h.test",
+   "//[::1]/x",
+   "//[::1]/x"
+  ],
+  [
+   "h.test",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "/\t",
+   "/"
+  ],
+  [
+   "h.test",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "h.test",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "h.test",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "h.test",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "h.test",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "h.test",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "h.test",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "h.test",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "h.test",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "h.test",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "h.test",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "h.test",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "/V/?id=1\u0026s=2",
+   "/V/?id=1\u0026s=2"
+  ],
+  [
+   "",
+   "/V/?id=x\u0026amp;s=1",
+   "/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "",
+   "V/?a=1",
+   "/V/?a=1"
+  ],
+  [
+   "",
+   "./V/?a",
+   "/V/?a"
+  ],
+  [
+   "",
+   "../V/?a",
+   "/V/?a"
+  ],
+  [
+   "",
+   "../../x",
+   "/x"
+  ],
+  [
+   "",
+   "/a/../b",
+   "/b"
+  ],
+  [
+   "",
+   "/a/./b/",
+   "/a/b/"
+  ],
+  [
+   "",
+   "/a//b",
+   "/a//b"
+  ],
+  [
+   "",
+   "///x",
+   "///x"
+  ],
+  [
+   "",
+   "//",
+   "/"
+  ],
+  [
+   "",
+   "//other.test",
+   "//other.test"
+  ],
+  [
+   "",
+   "//other.test/V/?a=1",
+   "//other.test/V/?a=1"
+  ],
+  [
+   "",
+   "//other.test?x=1",
+   "//other.test?x=1"
+  ],
+  [
+   "",
+   "//OTHER.test:81/p",
+   "//OTHER.test:81/p"
+  ],
+  [
+   "",
+   "?id=query_only\u0026amp;s=4",
+   "/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "",
+   "?",
+   "/?"
+  ],
+  [
+   "",
+   "#frag",
+   "/#frag"
+  ],
+  [
+   "",
+   "/x#",
+   "/x"
+  ],
+  [
+   "",
+   "/x?y#z",
+   "/x?y#z"
+  ],
+  [
+   "",
+   "/x?y#z w",
+   "/x?y#z%20w"
+  ],
+  [
+   "",
+   "  /x  ",
+   "/x"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "",
+   "/a b",
+   "/a%20b"
+  ],
+  [
+   "",
+   "/ж",
+   "/%D0%B6"
+  ],
+  [
+   "",
+   "/%41",
+   "/%41"
+  ],
+  [
+   "",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "/a%2Fb",
+   "/a%2Fb"
+  ],
+  [
+   "",
+   "/V/?q=a b",
+   "/V/?q=a b"
+  ],
+  [
+   "",
+   "/V/?q=ж",
+   "/V/?q=ж"
+  ],
+  [
+   "",
+   "/V/?q=%zz",
+   "/V/?q=%zz"
+  ],
+  [
+   "",
+   "/x\\y",
+   "/x%5Cy"
+  ],
+  [
+   "",
+   "\\\\x",
+   "/%5C%5Cx"
+  ],
+  [
+   "",
+   "/a;b=c",
+   "/a;b=c"
+  ],
+  [
+   "",
+   "/a@b",
+   "/a@b"
+  ],
+  [
+   "",
+   "/~u/",
+   "/~u/"
+  ],
+  [
+   "",
+   "/[x]",
+   "/[x]"
+  ],
+  [
+   "",
+   "/V/?id=1#a#b",
+   "/V/?id=1#a%23b"
+  ],
+  [
+   "",
+   ".",
+   "/"
+  ],
+  [
+   "",
+   "..",
+   "/"
+  ],
+  [
+   "",
+   "/.",
+   "/"
+  ],
+  [
+   "",
+   "/..",
+   "/"
+  ],
+  [
+   "",
+   "x/..",
+   "/"
+  ],
+  [
+   "",
+   "x/.",
+   "/x/"
+  ],
+  [
+   "",
+   "/a/b/../../..",
+   "/"
+  ],
+  [
+   "",
+   "//[::1]/x",
+   "//[::1]/x"
+  ],
+  [
+   "",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "/\t",
+   "/"
+  ],
+  [
+   "",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?id=1\u0026s=2",
+   "http://h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?id=x\u0026amp;s=1",
+   "http://h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://h.test/a b",
+   "V/?a=1",
+   "http://h.test/a%20b/V/?a=1"
+  ],
+  [
+   "http://h.test/a b",
+   "./V/?a",
+   "http://h.test/a%20b/V/?a"
+  ],
+  [
+   "http://h.test/a b",
+   "../V/?a",
+   "http://h.test/V/?a"
+  ],
+  [
+   "http://h.test/a b",
+   "../../x",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/a b",
+   "/a/../b",
+   "http://h.test/b"
+  ],
+  [
+   "http://h.test/a b",
+   "/a/./b/",
+   "http://h.test/a/b/"
+  ],
+  [
+   "http://h.test/a b",
+   "/a//b",
+   "http://h.test/a//b"
+  ],
+  [
+   "http://h.test/a b",
+   "///x",
+   "http://h.test///x"
+  ],
+  [
+   "http://h.test/a b",
+   "//",
+   "http://h.test/a%20b/"
+  ],
+  [
+   "http://h.test/a b",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://h.test/a b",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://h.test/a b",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://h.test/a b",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://h.test/a b",
+   "?id=query_only\u0026amp;s=4",
+   "http://h.test/a%20b/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://h.test/a b",
+   "?",
+   "http://h.test/a%20b/?"
+  ],
+  [
+   "http://h.test/a b",
+   "#frag",
+   "http://h.test/a%20b/#frag"
+  ],
+  [
+   "http://h.test/a b",
+   "/x#",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/a b",
+   "/x?y#z",
+   "http://h.test/x?y#z"
+  ],
+  [
+   "http://h.test/a b",
+   "/x?y#z w",
+   "http://h.test/x?y#z%20w"
+  ],
+  [
+   "http://h.test/a b",
+   "  /x  ",
+   "http://h.test/x"
+  ],
+  [
+   "http://h.test/a b",
+   "",
+   ""
+  ],
+  [
+   "http://h.test/a b",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://h.test/a b",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://h.test/a b",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://h.test/a b",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://h.test/a b",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://h.test/a b",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://h.test/a b",
+   "/a b",
+   "http://h.test/a%20b"
+  ],
+  [
+   "http://h.test/a b",
+   "/ж",
+   "http://h.test/%D0%B6"
+  ],
+  [
+   "http://h.test/a b",
+   "/%41",
+   "http://h.test/%41"
+  ],
+  [
+   "http://h.test/a b",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "/a%2Fb",
+   "http://h.test/a%2Fb"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?q=a b",
+   "http://h.test/V/?q=a b"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?q=ж",
+   "http://h.test/V/?q=ж"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?q=%zz",
+   "http://h.test/V/?q=%zz"
+  ],
+  [
+   "http://h.test/a b",
+   "/x\\y",
+   "http://h.test/x%5Cy"
+  ],
+  [
+   "http://h.test/a b",
+   "\\\\x",
+   "http://h.test/a%20b/%5C%5Cx"
+  ],
+  [
+   "http://h.test/a b",
+   "/a;b=c",
+   "http://h.test/a;b=c"
+  ],
+  [
+   "http://h.test/a b",
+   "/a@b",
+   "http://h.test/a@b"
+  ],
+  [
+   "http://h.test/a b",
+   "/~u/",
+   "http://h.test/~u/"
+  ],
+  [
+   "http://h.test/a b",
+   "/[x]",
+   "http://h.test/[x]"
+  ],
+  [
+   "http://h.test/a b",
+   "/V/?id=1#a#b",
+   "http://h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://h.test/a b",
+   ".",
+   "http://h.test/a%20b/"
+  ],
+  [
+   "http://h.test/a b",
+   "..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/a b",
+   "/.",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/a b",
+   "/..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/a b",
+   "x/..",
+   "http://h.test/a%20b/"
+  ],
+  [
+   "http://h.test/a b",
+   "x/.",
+   "http://h.test/a%20b/x/"
+  ],
+  [
+   "http://h.test/a b",
+   "/a/b/../../..",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/a b",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://h.test/a b",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "/\t",
+   "http://h.test/"
+  ],
+  [
+   "http://h.test/a b",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://h.test/a b",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://h.test/a b",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://h.test/a b",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://h.test/a b",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://h.test/a b",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://h.test/a b",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://h.test/a b",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?id=1\u0026s=2",
+   "http://user@h.test/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?id=x\u0026amp;s=1",
+   "http://user@h.test/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://user@h.test",
+   "V/?a=1",
+   "http://user@h.test/V/?a=1"
+  ],
+  [
+   "http://user@h.test",
+   "./V/?a",
+   "http://user@h.test/V/?a"
+  ],
+  [
+   "http://user@h.test",
+   "../V/?a",
+   "http://user@h.test/V/?a"
+  ],
+  [
+   "http://user@h.test",
+   "../../x",
+   "http://user@h.test/x"
+  ],
+  [
+   "http://user@h.test",
+   "/a/../b",
+   "http://user@h.test/b"
+  ],
+  [
+   "http://user@h.test",
+   "/a/./b/",
+   "http://user@h.test/a/b/"
+  ],
+  [
+   "http://user@h.test",
+   "/a//b",
+   "http://user@h.test/a//b"
+  ],
+  [
+   "http://user@h.test",
+   "///x",
+   "http://user@h.test///x"
+  ],
+  [
+   "http://user@h.test",
+   "//",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://user@h.test",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://user@h.test",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://user@h.test",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://user@h.test",
+   "?id=query_only\u0026amp;s=4",
+   "http://user@h.test/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://user@h.test",
+   "?",
+   "http://user@h.test/?"
+  ],
+  [
+   "http://user@h.test",
+   "#frag",
+   "http://user@h.test/#frag"
+  ],
+  [
+   "http://user@h.test",
+   "/x#",
+   "http://user@h.test/x"
+  ],
+  [
+   "http://user@h.test",
+   "/x?y#z",
+   "http://user@h.test/x?y#z"
+  ],
+  [
+   "http://user@h.test",
+   "/x?y#z w",
+   "http://user@h.test/x?y#z%20w"
+  ],
+  [
+   "http://user@h.test",
+   "  /x  ",
+   "http://user@h.test/x"
+  ],
+  [
+   "http://user@h.test",
+   "",
+   ""
+  ],
+  [
+   "http://user@h.test",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://user@h.test",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://user@h.test",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://user@h.test",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://user@h.test",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://user@h.test",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://user@h.test",
+   "/a b",
+   "http://user@h.test/a%20b"
+  ],
+  [
+   "http://user@h.test",
+   "/ж",
+   "http://user@h.test/%D0%B6"
+  ],
+  [
+   "http://user@h.test",
+   "/%41",
+   "http://user@h.test/%41"
+  ],
+  [
+   "http://user@h.test",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "/a%2Fb",
+   "http://user@h.test/a%2Fb"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?q=a b",
+   "http://user@h.test/V/?q=a b"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?q=ж",
+   "http://user@h.test/V/?q=ж"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?q=%zz",
+   "http://user@h.test/V/?q=%zz"
+  ],
+  [
+   "http://user@h.test",
+   "/x\\y",
+   "http://user@h.test/x%5Cy"
+  ],
+  [
+   "http://user@h.test",
+   "\\\\x",
+   "http://user@h.test/%5C%5Cx"
+  ],
+  [
+   "http://user@h.test",
+   "/a;b=c",
+   "http://user@h.test/a;b=c"
+  ],
+  [
+   "http://user@h.test",
+   "/a@b",
+   "http://user@h.test/a@b"
+  ],
+  [
+   "http://user@h.test",
+   "/~u/",
+   "http://user@h.test/~u/"
+  ],
+  [
+   "http://user@h.test",
+   "/[x]",
+   "http://user@h.test/[x]"
+  ],
+  [
+   "http://user@h.test",
+   "/V/?id=1#a#b",
+   "http://user@h.test/V/?id=1#a%23b"
+  ],
+  [
+   "http://user@h.test",
+   ".",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "..",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "/.",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "/..",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "x/..",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "x/.",
+   "http://user@h.test/x/"
+  ],
+  [
+   "http://user@h.test",
+   "/a/b/../../..",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://user@h.test",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "/\t",
+   "http://user@h.test/"
+  ],
+  [
+   "http://user@h.test",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://user@h.test",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://user@h.test",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://user@h.test",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://user@h.test",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://user@h.test",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://user@h.test",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://user@h.test",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?id=1\u0026s=2",
+   "http://[::1]:80/V/?id=1\u0026s=2"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?id=x\u0026amp;s=1",
+   "http://[::1]:80/V/?id=x\u0026amp;s=1"
+  ],
+  [
+   "http://[::1]:80",
+   "V/?a=1",
+   "http://[::1]:80/V/?a=1"
+  ],
+  [
+   "http://[::1]:80",
+   "./V/?a",
+   "http://[::1]:80/V/?a"
+  ],
+  [
+   "http://[::1]:80",
+   "../V/?a",
+   "http://[::1]:80/V/?a"
+  ],
+  [
+   "http://[::1]:80",
+   "../../x",
+   "http://[::1]:80/x"
+  ],
+  [
+   "http://[::1]:80",
+   "/a/../b",
+   "http://[::1]:80/b"
+  ],
+  [
+   "http://[::1]:80",
+   "/a/./b/",
+   "http://[::1]:80/a/b/"
+  ],
+  [
+   "http://[::1]:80",
+   "/a//b",
+   "http://[::1]:80/a//b"
+  ],
+  [
+   "http://[::1]:80",
+   "///x",
+   "http://[::1]:80///x"
+  ],
+  [
+   "http://[::1]:80",
+   "//",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "//other.test",
+   "http://other.test"
+  ],
+  [
+   "http://[::1]:80",
+   "//other.test/V/?a=1",
+   "http://other.test/V/?a=1"
+  ],
+  [
+   "http://[::1]:80",
+   "//other.test?x=1",
+   "http://other.test?x=1"
+  ],
+  [
+   "http://[::1]:80",
+   "//OTHER.test:81/p",
+   "http://OTHER.test:81/p"
+  ],
+  [
+   "http://[::1]:80",
+   "?id=query_only\u0026amp;s=4",
+   "http://[::1]:80/?id=query_only\u0026amp;s=4"
+  ],
+  [
+   "http://[::1]:80",
+   "?",
+   "http://[::1]:80/?"
+  ],
+  [
+   "http://[::1]:80",
+   "#frag",
+   "http://[::1]:80/#frag"
+  ],
+  [
+   "http://[::1]:80",
+   "/x#",
+   "http://[::1]:80/x"
+  ],
+  [
+   "http://[::1]:80",
+   "/x?y#z",
+   "http://[::1]:80/x?y#z"
+  ],
+  [
+   "http://[::1]:80",
+   "/x?y#z w",
+   "http://[::1]:80/x?y#z%20w"
+  ],
+  [
+   "http://[::1]:80",
+   "  /x  ",
+   "http://[::1]:80/x"
+  ],
+  [
+   "http://[::1]:80",
+   "",
+   ""
+  ],
+  [
+   "http://[::1]:80",
+   "http://abs.test/p",
+   "http://abs.test/p"
+  ],
+  [
+   "http://[::1]:80",
+   "https://abs.test/p",
+   "https://abs.test/p"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP://UP.test/p",
+   "http://UP.test/p"
+  ],
+  [
+   "http://[::1]:80",
+   "Https://mixed.test",
+   "https://mixed.test"
+  ],
+  [
+   "http://[::1]:80",
+   "javascript:void(0)",
+   "javascript:void(0)"
+  ],
+  [
+   "http://[::1]:80",
+   "mailto:a@b",
+   "mailto:a@b"
+  ],
+  [
+   "http://[::1]:80",
+   "a:b",
+   "a:b"
+  ],
+  [
+   "http://[::1]:80",
+   "/a b",
+   "http://[::1]:80/a%20b"
+  ],
+  [
+   "http://[::1]:80",
+   "/ж",
+   "http://[::1]:80/%D0%B6"
+  ],
+  [
+   "http://[::1]:80",
+   "/%41",
+   "http://[::1]:80/%41"
+  ],
+  [
+   "http://[::1]:80",
+   "/%zz",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "%",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "/a%2Fb",
+   "http://[::1]:80/a%2Fb"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?q=a b",
+   "http://[::1]:80/V/?q=a b"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?q=ж",
+   "http://[::1]:80/V/?q=ж"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?q=%zz",
+   "http://[::1]:80/V/?q=%zz"
+  ],
+  [
+   "http://[::1]:80",
+   "/x\\y",
+   "http://[::1]:80/x%5Cy"
+  ],
+  [
+   "http://[::1]:80",
+   "\\\\x",
+   "http://[::1]:80/%5C%5Cx"
+  ],
+  [
+   "http://[::1]:80",
+   "/a;b=c",
+   "http://[::1]:80/a;b=c"
+  ],
+  [
+   "http://[::1]:80",
+   "/a@b",
+   "http://[::1]:80/a@b"
+  ],
+  [
+   "http://[::1]:80",
+   "/~u/",
+   "http://[::1]:80/~u/"
+  ],
+  [
+   "http://[::1]:80",
+   "/[x]",
+   "http://[::1]:80/[x]"
+  ],
+  [
+   "http://[::1]:80",
+   "/V/?id=1#a#b",
+   "http://[::1]:80/V/?id=1#a%23b"
+  ],
+  [
+   "http://[::1]:80",
+   ".",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "..",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "/.",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "/..",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "x/..",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "x/.",
+   "http://[::1]:80/x/"
+  ],
+  [
+   "http://[::1]:80",
+   "/a/b/../../..",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "//[::1]/x",
+   "http://[::1]/x"
+  ],
+  [
+   "http://[::1]:80",
+   "//h.test:bad/x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   ":x",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "/\t",
+   "http://[::1]:80/"
+  ],
+  [
+   "http://[::1]:80",
+   "a:/b",
+   "a:/b"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP:/x/../y",
+   "http:/y"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP://UP.test",
+   "http://UP.test"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP://UP.test/a/../b?",
+   "http://UP.test/b?"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP://UP.test/p?q#f g",
+   "http://UP.test/p?q#f%20g"
+  ],
+  [
+   "http://[::1]:80",
+   "x+y.z-1:o?q",
+   "x+y.z-1:o?q"
+  ],
+  [
+   "http://[::1]:80",
+   "1a:b",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "a_b:c",
+   "\u003cpanic\u003e"
+  ],
+  [
+   "http://[::1]:80",
+   "mailto:a?",
+   "mailto:a?"
+  ],
+  [
+   "http://[::1]:80",
+   "news:a?b?c",
+   "news:a?b?c"
+  ],
+  [
+   "http://[::1]:80",
+   "HTTP://UP.test?",
+   "http://UP.test?"
+  ],
+  [
+   "http://[::1]:80",
+   "javascript:a#b",
+   "javascript:a#b"
+  ],
+  [
+   "http://[::1]:80",
+   "Http://h ost/",
+   "\u003cpanic\u003e"
+  ]
+ ],
+ "broken": {
+  "code": 500,
+  "error": "filedb: WORK/fdb/3f/dffecce8f8ee9dd0a6c3dc6e8087df is not readable as gzip: read WORK/fdb/3f/dffecce8f8ee9dd0a6c3dc6e8087df: is a directory",
+  "status": "error"
+ },
+ "buckets": {
+  "badclock:badclock": {
+   "http://HOST/series/bad_clock/season_9/episode_10/": {
+    "_sn": "badclock",
+    "_so": "badclock",
+    "createTime": "\u003cnow\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:09229a13c140b9aebbdf1bc5444dd5fbd56b110c\u0026dn=lostfilm-109.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "bad clock",
+    "originalname": "bad clock",
+    "quality": 1080,
+    "relased": "\u003cyear\u003e",
+    "seasons": [
+     9
+    ],
+    "sid": 1,
+    "sizeName": "106.45 KB",
+    "title": "bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/series/bad_clock/season_9/episode_10/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "lead:lead": {
+   "http://HOST/series/_lead_/": {
+    "_sn": "lead",
+    "_so": "lead",
+    "createTime": "2021-01-23T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:f49759daeb963407675b235ee335d5cd9d6d39ed\u0026dn=lostfilm-108.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "lead",
+    "originalname": " lead ",
+    "quality": 480,
+    "relased": 2021,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "105.47 KB",
+    "title": "lead /  lead  / 2 сезон 1 серия [2021, 1440p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2021-01-23T00:00:00Z",
+    "url": "http://HOST/series/_lead_/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "альфаомега:alphashow": {
+   "http://HOST/series/alpha_show/season_1/episode_1/": {
+    "_sn": "альфаомега",
+    "_so": "alphashow",
+    "createTime": "2020-01-10T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:c79c7d32bd00e291781eb0e2cea7c694c3453d70\u0026dn=lostfilm-101.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Альфа \u0026 Омега",
+    "originalname": "Alpha Show",
+    "quality": 2160,
+    "relased": 2020,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "98.63 KB",
+    "title": "Альфа \u0026 Омега / Alpha Show / 1 сезон 1 серия [2020, 2160p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2020-01-10T00:00:00Z",
+    "url": "http://HOST/series/alpha_show/season_1/episode_1/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "альфапереименованаомега:alphashow": {
+   "http://HOST/series/alpha_show/season_1/episode_1/": {
+    "_sn": "альфапереименованаомега",
+    "_so": "alphashow",
+    "createTime": "2020-01-20T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:c79c7d32bd00e291781eb0e2cea7c694c3453d70\u0026dn=lostfilm-101.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Альфа переименована \u0026 Омега",
+    "originalname": "Alpha Show",
+    "quality": 2160,
+    "relased": 2020,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "98.63 KB",
+    "title": "Альфа переименована \u0026 Омега / Alpha Show / 1 сезон 2 серия [2020, 2160p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2020-01-20T00:00:00Z",
+    "url": "http://HOST/series/alpha_show/season_1/episode_1/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "бетаampбольше:betashow": {
+   "http://HOST/series/beta_show/season_2/episode_3/": {
+    "_sn": "бетаampбольше",
+    "_so": "betashow",
+    "createTime": "2020-02-11T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:7346f81479e744478644d3c15ed40915ea7814dd\u0026dn=lostfilm-102.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Бета \u0026amp; Больше",
+    "originalname": "Beta Show",
+    "quality": 1080,
+    "relased": 2020,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "99.61 KB",
+    "title": "Бета \u0026amp; Больше / Beta Show / 2 сезон 3 серия [2020, 1080p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2020-02-11T00:00:00Z",
+    "url": "http://HOST/series/beta_show/season_2/episode_3/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "гаммашоу:gammashow": {
+   "http://HOST/series/gamma_show/season_3/episode_4/": {
+    "_sn": "гаммашоу",
+    "_so": "gammashow",
+    "createTime": "2020-03-12T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:95e78f65b6fbeec441cf9aace39d637cd9b111cd\u0026dn=lostfilm-103.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Гамма Шоу",
+    "originalname": "Gamma Show",
+    "quality": 720,
+    "relased": 2020,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "sizeName": "100.59 KB",
+    "title": "Гамма Шоу / Gamma Show / 3 сезон 4 серия [2020, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2019-05-05T00:00:00Z",
+    "url": "http://HOST/series/gamma_show/season_3/episode_4/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "дельта:deltashow": {
+   "http://HOST/series/delta_show/season_4/episode_5/": {
+    "_sn": "дельта",
+    "_so": "deltashow",
+    "createTime": "2020-04-13T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:a3608ebf7d3bdb619add3f80a33d20ff38ff8c6f\u0026dn=lostfilm-104.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Дельта",
+    "originalname": "Delta Show",
+    "quality": 480,
+    "relased": 2020,
+    "seasons": [
+     4
+    ],
+    "sid": 1,
+    "sizeName": "101.56 KB",
+    "title": "Дельта / Delta Show / 4 сезон 5 серия [2020, SD]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2019-06-06T00:00:00",
+    "url": "http://HOST/series/delta_show/season_4/episode_5/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "дубльру:dupru": {
+   "http://HOST/series/dup_ru/": {
+    "_sn": "дубльру",
+    "_so": "dupru",
+    "createTime": "2021-01-24T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:f49759daeb963407675b235ee335d5cd9d6d39ed\u0026dn=lostfilm-108.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Дубль Ру",
+    "originalname": "dup ru",
+    "quality": 480,
+    "relased": 2021,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "105.47 KB",
+    "title": "Дубль Ру / dup ru / 1 сезон 3 серия [2021, 1440p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2021-01-24T00:00:00Z",
+    "url": "http://HOST/series/dup_ru/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "невернаядата:baddate": {
+   "http://HOST/series/bad_date/": {
+    "_sn": "невернаядата",
+    "_so": "baddate",
+    "createTime": "\u003cnow\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:09229a13c140b9aebbdf1bc5444dd5fbd56b110c\u0026dn=lostfilm-109.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Неверная дата",
+    "originalname": "bad date",
+    "quality": 1080,
+    "relased": "\u003cyear\u003e",
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "sizeName": "106.45 KB",
+    "title": "Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/series/bad_date/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "новыйсериал:newmovie": {
+   "http://HOST/series/new_movie/": {
+    "_sn": "новыйсериал",
+    "_so": "newmovie",
+    "createTime": "2021-01-21T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:f49759daeb963407675b235ee335d5cd9d6d39ed\u0026dn=lostfilm-108.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Новый \u0026 Сериал",
+    "originalname": "new movie",
+    "quality": 480,
+    "relased": 2021,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "105.47 KB",
+    "title": "Новый \u0026 Сериал / new movie / 1 сезон 2 серия \u0026 бонус [2021, 1440p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2021-01-21T00:00:00Z",
+    "url": "http://HOST/series/new_movie/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "пакетampсезон:packshow": {
+   "http://HOST/V/?id=season_one\u0026e=999\u0026s=1#1080p": {
+    "_sn": "пакетampсезон",
+    "_so": "packshow",
+    "createTime": "\u003cnow\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:d2f70bb4f7cbdef657d01cefafe2ebe06660939f\u0026dn=lostfilm-301.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Пакет \u0026amp; Сезон",
+    "originalname": "pack show",
+    "quality": 1080,
+    "relased": 2019,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "293.95 KB",
+    "title": "Пакет \u0026amp; Сезон / pack show / 1 сезон (полный сезон) [2019, 1080p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/V/?id=season_one\u0026e=999\u0026s=1#1080p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   },
+   "http://HOST/V/?id=season_one\u0026e=999\u0026s=1#SD": {
+    "_sn": "пакетampсезон",
+    "_so": "packshow",
+    "createTime": "\u003cnow\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:72b623b6e450008bbfa4572a55da87144801935b\u0026dn=lostfilm-302.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Пакет \u0026amp; Сезон",
+    "originalname": "pack show",
+    "quality": 480,
+    "relased": 2019,
+    "seasons": [
+     1
+    ],
+    "sid": 1,
+    "sizeName": "294.92 KB",
+    "title": "Пакет \u0026amp; Сезон / pack show / 1 сезон (полный сезон) [2019, SD]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/V/?id=season_one\u0026e=999\u0026s=1#SD",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   },
+   "http://HOST/V/?id=season_two\u0026s=2\u0026e=999#720p": {
+    "_sn": "пакетampсезон",
+    "_so": "packshow",
+    "createTime": "\u003cnow\u003e",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:973ef6a55f0a14d691b60d7d2ad73a017f3b74ed\u0026dn=lostfilm-303.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Пакет \u0026amp; Сезон",
+    "originalname": "pack show",
+    "quality": 720,
+    "relased": 2019,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "sizeName": "295.90 KB",
+    "title": "Пакет \u0026amp; Сезон / pack show / 2 сезон (полный сезон) [2019, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/V/?id=season_two\u0026s=2\u0026e=999#720p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "фильмкороткий:movieshort": {
+   "http://HOST/movies/movie_short/#720p": {
+    "_sn": "фильмкороткий",
+    "_so": "movieshort",
+    "createTime": "2022-05-07T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:5ef5cc85c921d89ce8fbf9dec84be4dd45f507e6\u0026dn=lostfilm-202.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Фильм Короткий",
+    "originalname": "Movie Short",
+    "quality": 720,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "197.27 KB",
+    "title": "Фильм Короткий / Movie Short [Фильм, 2022, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-05-07T00:00:00Z",
+    "url": "http://HOST/movies/movie_short/#720p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "фильмпоиск:moviesearch": {
+   "http://HOST/movies/movie_search/#720p": {
+    "_sn": "фильмпоиск",
+    "_so": "moviesearch",
+    "createTime": "2022-05-05T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:5ef5cc85c921d89ce8fbf9dec84be4dd45f507e6\u0026dn=lostfilm-202.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Фильм Поиск",
+    "originalname": "Movie Search",
+    "quality": 720,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "197.27 KB",
+    "title": "Фильм Поиск / Movie Search [Фильм, 2022, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-05-05T00:00:00Z",
+    "url": "http://HOST/movies/movie_search/#720p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "фильмпрямой:movieampdirect": {
+   "http://HOST/movies/movie_direct/#1080p": {
+    "_sn": "фильмпрямой",
+    "_so": "movieampdirect",
+    "createTime": "2022-04-04T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:e32b84d72de3282e366362ead796fc012cbaa6cd\u0026dn=lostfilm-201.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Фильм \u0026 Прямой",
+    "originalname": "Movie \u0026amp; Direct",
+    "quality": 1080,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "196.29 KB",
+    "title": "Фильм \u0026 Прямой / Movie \u0026amp; Direct [Фильм, 2022, 1080p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-04-04T00:00:00Z",
+    "url": "http://HOST/movies/movie_direct/#1080p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "фильмтри:moviethree": {
+   "http://HOST/movies/movie_three/#720p": {
+    "_sn": "фильмтри",
+    "_so": "moviethree",
+    "createTime": "2022-05-06T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:5ef5cc85c921d89ce8fbf9dec84be4dd45f507e6\u0026dn=lostfilm-202.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Фильм Три",
+    "originalname": "Movie Three",
+    "quality": 720,
+    "relased": 2022,
+    "sid": 1,
+    "sizeName": "197.27 KB",
+    "title": "Фильм Три / Movie Three [Фильм, 2022, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "movie"
+    ],
+    "updateTime": "2022-05-06T00:00:00Z",
+    "url": "http://HOST/movies/movie_three/#720p",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "хорпарсер:horshow": {
+   "http://HOST/series/hor_show/": {
+    "_sn": "хорпарсер",
+    "_so": "horshow",
+    "createTime": "2022-03-03T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:3d86c67c3922879d9c3fc7fc7b67cd86231c5ba7\u0026dn=lostfilm-111.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Хор \u0026 Парсер",
+    "originalname": "Hor Show",
+    "quality": 480,
+    "relased": 2022,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "sizeName": "108.40 KB",
+    "title": "Хор \u0026 Парсер / Hor Show / 3 сезон 4 серия [2022, 2060p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2022-03-03T00:00:00Z",
+    "url": "http://HOST/series/hor_show/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  },
+  "эпсилон:epsilonshow": {
+   "http://HOST/series/epsilon_show/season_5/episode_6/": {
+    "_sn": "эпсилон",
+    "_so": "epsilonshow",
+    "createTime": "2020-05-14T00:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:e9b9294a574d5e35cb3abe465d37ef73e98076bb\u0026dn=lostfilm-105.mkv\u0026tr=http%3A%2F%2Ftracker.example%2Fannounce",
+    "name": "Эпсилон",
+    "originalname": "Epsilon Show",
+    "quality": 720,
+    "relased": 2020,
+    "seasons": [
+     5
+    ],
+    "sid": 1,
+    "sizeName": "102.54 KB",
+    "title": "Эпсилон / Epsilon Show / 5 сезон 6 серия [2020, 720p]",
+    "trackerName": "lostfilm",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "2020-05-14T00:00:00Z",
+    "url": "http://HOST/series/epsilon_show/season_5/episode_6/",
+    "videotype": "sdr",
+    "voices": [
+     "LostFilm"
+    ]
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "fromCache": 0,
+  "parsedPages": 0,
+  "skipped": 0,
+  "status": "work",
+  "totalPages": 0,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "changed": {
+  "added": 1,
+  "code": 200,
+  "failed": 0,
+  "fetched": 2,
+  "fromCache": 1,
+  "parsedPages": 1,
+  "skipped": 1,
+  "status": "ok",
+  "totalPages": 1,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "fromCache": 0,
+  "parsedPages": 0,
+  "skipped": 0,
+  "status": "conf",
+  "totalPages": 0,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "conf_season": {
+  "code": 200,
+  "status": "conf"
+ },
+ "conf_verify": {
+  "code": 200,
+  "error": "conf"
+ },
+ "dead_cookie": {
+  "code": 500,
+  "error": "lostfilm: the configured cookie is refused — http://HOST serves the guest account pane: not authorized",
+  "status": "work_login"
+ },
+ "disabled": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "fromCache": 0,
+  "parsedPages": 0,
+  "skipped": 0,
+  "status": "disabled",
+  "totalPages": 0,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "down": {
+  "code": 500,
+  "error": "Get \"http://127.0.0.1:1/new/\": dial tcp 127.0.0.1:1: connect: connection refused",
+  "status": "error"
+ },
+ "first": {
+  "added": 15,
+  "code": 200,
+  "failed": 1,
+  "fetched": 16,
+  "fromCache": 0,
+  "parsedPages": 4,
+  "skipped": 0,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 0,
+  "withoutMag": 1
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 16,
+  "fromCache": 11,
+  "parsedPages": 4,
+  "skipped": 13,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 2,
+  "withoutMag": 1
+ },
+ "index": {
+  "badclock:badclock": "\u003cnow\u003e",
+  "lead:lead": "2021-01-23T00:00:00Z",
+  "альфаомега:alphashow": "2020-01-10T00:00:00Z",
+  "альфапереименованаомега:alphashow": "2020-01-20T00:00:00Z",
+  "бетаampбольше:betashow": "2020-02-11T00:00:00Z",
+  "гаммашоу:gammashow": "2019-05-05T00:00:00Z",
+  "дельта:deltashow": "2020-04-13T00:00:00Z",
+  "дубльру:dupru": "2021-01-24T00:00:00Z",
+  "невернаядата:baddate": "\u003cnow\u003e",
+  "новыйсериал:newmovie": "2021-01-21T00:00:00Z",
+  "пакетampсезон:packshow": "\u003cnow\u003e",
+  "фильмкороткий:movieshort": "2022-05-07T00:00:00Z",
+  "фильмпоиск:moviesearch": "2022-05-05T00:00:00Z",
+  "фильмпрямой:movieampdirect": "2022-04-04T00:00:00Z",
+  "фильмтри:moviethree": "2022-05-06T00:00:00Z",
+  "хорпарсер:horshow": "2022-03-03T00:00:00Z",
+  "эпсилон:epsilonshow": "2020-05-14T00:00:00Z"
+ },
+ "log": [
+  "added   | http://HOST/V/?id=season_one\u0026e=999\u0026s=1#1080p | Пакет \u0026amp; Сезон / pack show / 1 сезон (полный сезон) [2019, 1080p]",
+  "added   | http://HOST/V/?id=season_one\u0026e=999\u0026s=1#SD | Пакет \u0026amp; Сезон / pack show / 1 сезон (полный сезон) [2019, SD]",
+  "added   | http://HOST/V/?id=season_two\u0026s=2\u0026e=999#720p | Пакет \u0026amp; Сезон / pack show / 2 сезон (полный сезон) [2019, 720p]",
+  "added   | http://HOST/movies/movie_direct/#1080p | Фильм \u0026 Прямой / Movie \u0026amp; Direct [Фильм, 2022, 1080p]",
+  "added   | http://HOST/movies/movie_search/#720p | Фильм Поиск / Movie Search [Фильм, 2022, 720p]",
+  "added   | http://HOST/movies/movie_short/#720p | Фильм Короткий / Movie Short [Фильм, 2022, 720p]",
+  "added   | http://HOST/movies/movie_three/#720p | Фильм Три / Movie Three [Фильм, 2022, 720p]",
+  "added   | http://HOST/series/_lead_/ | lead /  lead  / 2 сезон 1 серия [2021, 1440p]",
+  "added   | http://HOST/series/alpha_show/season_1/episode_1/ | Альфа \u0026 Омега / Alpha Show / 1 сезон 1 серия [2020, 2160p]",
+  "added   | http://HOST/series/alpha_show/season_1/episode_1/ | Альфа переименована \u0026 Омега / Alpha Show / 1 сезон 2 серия [2020, 2160p]",
+  "added   | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "added   | http://HOST/series/bad_date/ | Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+  "added   | http://HOST/series/beta_show/season_2/episode_3/ | Бета \u0026amp; Больше / Beta Show / 2 сезон 3 серия [2020, 1080p]",
+  "added   | http://HOST/series/delta_show/season_4/episode_5/ | Дельта / Delta Show / 4 сезон 5 серия [2020, SD]",
+  "added   | http://HOST/series/dup_ru/ | Дубль Ру / dup ru / 1 сезон 3 серия [2021, 1440p]",
+  "added   | http://HOST/series/epsilon_show/season_5/episode_6/ | Эпсилон / Epsilon Show / 5 сезон 6 серия [2020, 720p]",
+  "added   | http://HOST/series/gamma_show/season_3/episode_4/ | Гамма Шоу / Gamma Show / 3 сезон 4 серия [2020, 720p]",
+  "added   | http://HOST/series/hor_show/ | Хор \u0026 Парсер / Hor Show / 3 сезон 4 серия [2022, 2060p]",
+  "added   | http://HOST/series/new_movie/ | Новый \u0026 Сериал / new movie / 1 сезон 2 серия \u0026 бонус [2021, 1440p]",
+  "updated | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_clock/season_9/episode_10/ | bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_date/ | Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_date/ | Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_date/ | Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/bad_date/ | Неверная дата / bad date / 3 сезон 4 серия [\u003cyear\u003e, 1080p]",
+  "updated | http://HOST/series/delta_show/season_4/episode_5/ | Дельта / Delta Show / 4 сезон 5 серия [2020, SD]",
+  "updated | http://HOST/series/gamma_show/season_3/episode_4/ | Гамма Шоу / Gamma Show / 3 сезон 4 серия [2020, 720p]"
+ ],
+ "no_cookie": {
+  "code": 500,
+  "error": "lostfilm: no session cookie configured (lf_session/lf_udv/PHPSESSID — see the tracker docs): not authorized",
+  "status": "work_login"
+ },
+ "nomark": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "fromCache": 0,
+  "parsedPages": 0,
+  "skipped": 0,
+  "status": "empty",
+  "totalPages": 0,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "nomark_season": {
+  "code": 200,
+  "status": "empty"
+ },
+ "nomark_verify": {
+  "code": 200,
+  "error": "empty"
+ },
+ "page_status": {
+  "code": 500,
+  "error": "lostfilm: http://HOST/new/page_2 answered HTTP 503",
+  "status": "error"
+ },
+ "pages": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 11,
+  "fromCache": 10,
+  "parsedPages": 2,
+  "skipped": 6,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 4,
+  "withoutMag": 1
+ },
+ "pages_past": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 5,
+  "fromCache": 1,
+  "parsedPages": 2,
+  "skipped": 5,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 0,
+  "withoutMag": 0
+ },
+ "probe_status": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 16,
+  "fromCache": 11,
+  "parsedPages": 4,
+  "skipped": 13,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 2,
+  "withoutMag": 1
+ },
+ "requests": {
+  "broken": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ],
+  "busy": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   }
+  ],
+  "changed": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=absolute_path\u0026amp;s=1"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/alpha_show/season_1/episode_1/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/101.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=101001001"
+   }
+  ],
+  "conf": null,
+  "conf_season": null,
+  "conf_verify": null,
+  "dead_cookie": [
+   {
+    "cookie": "lf_session=dead",
+    "referer": "",
+    "uri": "/"
+   }
+  ],
+  "disabled": null,
+  "down": null,
+  "first": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/?id=query_only\u0026amp;s=4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=absolute_http\u0026s=5"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=absolute_path\u0026amp;s=1"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_direct\u0026amp;s=7"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=relative_path\u0026s=2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=scheme_relative\u0026s=3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_direct/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_search/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_short/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_three/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/_lead_/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/alpha_show/season_1/episode_1/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/bad_clock/season_9/episode_10/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/bad_date/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/beta_show/season_2/episode_3/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/delta_show/season_4/episode_5/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/dup_ru/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/epsilon_show/season_5/episode_6/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/gamma_show/season_3/episode_4/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/hor_show/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/new_movie/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/101.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/102.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/103.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/104.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/105.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/108.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/108.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/108.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/109.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/109.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/111.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/201.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/status.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=101001001"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=111011012"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=202002003"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=303003004"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=404004005"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=505005006"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=707007008"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=8000088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=808008009"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=808008009"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=808008009"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=88"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=880088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=909009010"
+   }
+  ],
+  "held": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_direct\u0026amp;s=7"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_direct/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_search/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_short/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_three/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/201.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=8000088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=88"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=880088"
+   }
+  ],
+  "no_cookie": null,
+  "nomark": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ],
+  "nomark_season": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/pack_show/seasons/"
+   }
+  ],
+  "nomark_verify": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ],
+  "page_status": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   }
+  ],
+  "pages": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   }
+  ],
+  "pages_past": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_direct\u0026amp;s=7"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_direct/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_search/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_short/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_three/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/201.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=8000088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=88"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=880088"
+   }
+  ],
+  "probe_status": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_direct\u0026amp;s=7"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_direct/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_search/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_short/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_three/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/201.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=8000088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=88"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=880088"
+   }
+  ],
+  "season": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=season_one\u0026e=999\u0026s=1"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=season_two\u0026s=2\u0026e=999"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/pack_show/seasons/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/301.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/302.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/303.torrent"
+   }
+  ],
+  "season_dead": [
+   {
+    "cookie": "lf_session=dead",
+    "referer": "",
+    "uri": "/"
+   }
+  ],
+  "season_missing": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/missing_show/seasons/"
+   }
+  ],
+  "season_norel": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/norel_show/seasons/"
+   }
+  ],
+  "season_required": null,
+  "second": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_direct\u0026amp;s=7"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/V/?id=movie_search\u0026amp;s=8"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_direct/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_search/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_short/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/movies/movie_three/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_2"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_3"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/page_4"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/series/no_magnet/season_6/episode_7/"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/201.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/torrent/202.torrent"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=606006007"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=8000088"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=88"
+   },
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/v_search.php?a=880088"
+   }
+  ],
+  "stats": null,
+  "verify_all": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ],
+  "verify_filtered": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ],
+  "verify_words": [
+   {
+    "cookie": "lf_session=live",
+    "referer": "",
+    "uri": "/new/"
+   }
+  ]
+ },
+ "season": {
+  "code": 200,
+  "status": "ok"
+ },
+ "season_dead": {
+  "code": 500,
+  "error": "lostfilm: the configured cookie is refused — http://HOST serves the guest account pane: not authorized",
+  "status": "work_login"
+ },
+ "season_missing": {
+  "code": 500,
+  "error": "lostfilm: http://HOST/series/missing_show/seasons/ answered HTTP 404",
+  "status": "error"
+ },
+ "season_norel": {
+  "code": 200,
+  "status": "no relased"
+ },
+ "season_required": {
+  "code": 200,
+  "status": "series required"
+ },
+ "second": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 16,
+  "fromCache": 11,
+  "parsedPages": 4,
+  "skipped": 13,
+  "status": "ok",
+  "totalPages": 4,
+  "updated": 2,
+  "withoutMag": 1
+ },
+ "stats": {
+  "code": 200,
+  "keys": [
+   "badclock:badclock",
+   "lead:lead",
+   "альфаомега:alphashow",
+   "альфапереименованаомега:alphashow",
+   "бетаampбольше:betashow",
+   "гаммашоу:gammashow",
+   "дельта:deltashow",
+   "дубльру:dupru",
+   "невернаядата:baddate",
+   "новыйсериал:newmovie",
+   "пакетampсезон:packshow",
+   "фильмкороткий:movieshort",
+   "фильмпоиск:moviesearch",
+   "фильмпрямой:movieampdirect",
+   "фильмтри:moviethree",
+   "хорпарсер:horshow",
+   "эпсилон:epsilonshow"
+  ],
+  "keysCount": 17,
+  "keysMore": 0,
+  "total": 19,
+  "withMagnet": 19,
+  "withoutMagnet": 0
+ },
+ "verify_all": {
+  "code": 200,
+  "count": 7,
+  "items": [
+   {
+    "dateStr": "10.01.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Альфа \u0026 Омега / Alpha Show / 1 сезон 1 серия [2020]",
+    "url": "http://HOST/series/alpha_show/season_1/episode_1/"
+   },
+   {
+    "dateStr": "\u003ctoday\u003e",
+    "relased": "\u003cyear\u003e",
+    "source": "episode_links",
+    "title": "bad clock / bad clock / 9 сезон 10 серия [\u003cyear\u003e]",
+    "url": "http://HOST/series/bad_clock/season_9/episode_10/"
+   },
+   {
+    "dateStr": "11.02.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Бета \u0026amp; Больше / Beta Show / 2 сезон 3 серия [2020]",
+    "url": "http://HOST/series/beta_show/season_2/episode_3/"
+   },
+   {
+    "dateStr": "13.04.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Дельта / Delta Show / 4 сезон 5 серия [2020]",
+    "url": "http://HOST/series/delta_show/season_4/episode_5/"
+   },
+   {
+    "dateStr": "14.05.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Эпсилон / Epsilon Show / 5 сезон 6 серия [2020]",
+    "url": "http://HOST/series/epsilon_show/season_5/episode_6/"
+   },
+   {
+    "dateStr": "12.03.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Гамма Шоу / Gamma Show / 3 сезон 4 серия [2020]",
+    "url": "http://HOST/series/gamma_show/season_3/episode_4/"
+   },
+   {
+    "dateStr": "15.06.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Без магнита / No Magnet / 6 сезон 7 серия [2020]",
+    "url": "http://HOST/series/no_magnet/season_6/episode_7/"
+   }
+  ],
+  "ok": true
+ },
+ "verify_filtered": {
+  "code": 200,
+  "count": 1,
+  "items": [
+   {
+    "dateStr": "10.01.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Альфа \u0026 Омега / Alpha Show / 1 сезон 1 серия [2020]",
+    "url": "http://HOST/series/alpha_show/season_1/episode_1/"
+   }
+  ],
+  "ok": true
+ },
+ "verify_words": {
+  "code": 200,
+  "count": 1,
+  "items": [
+   {
+    "dateStr": "15.06.2020",
+    "relased": 2020,
+    "source": "episode_links",
+    "title": "Без магнита / No Magnet / 6 сезон 7 серия [2020]",
+    "url": "http://HOST/series/no_magnet/season_6/episode_7/"
+   }
+  ],
+  "ok": true
+ }
+}

@@ -1,0 +1,2747 @@
+[
+  {
+    "name": "path_first",
+    "path": "ROOT/empty:ROOT//bin/",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "bin/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/camoufox\n"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      }
+    ],
+    "browser": "ROOT/bin/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "bin/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "bin/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "path_not_executable",
+    "path": "ROOT/a:ROOT/b",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/camoufox"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ],
+    "browser": "ROOT/b/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/camoufox"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/camoufox"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dir_and_symlink",
+    "path": "ROOT/a:ROOT/b",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "a/camoufox/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/camoufox/inner"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "symlink",
+        "link": "../real/camoufox"
+      },
+      {
+        "path": "real/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/camoufox\n"
+      }
+    ],
+    "browser": "ROOT/b/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/camoufox/inner"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../real/camoufox"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/camoufox/inner"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../real/camoufox"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dot",
+    "path": ":REL/a:ROOT/b",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/camoufox\n"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ],
+    "browser": "ROOT/home/.cache/camoufox/camoufox-bin",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/camoufox\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/camoufox\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ]
+  },
+  {
+    "name": "path_dot_missing",
+    "path": "REL/a:ROOT/b",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ],
+    "browser": "ROOT/b/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dangling_home_symlink",
+    "path": "ROOT/a",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "a/camoufox",
+        "type": "symlink",
+        "link": "missing"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox/inner"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "symlink",
+        "link": "camoufox/inner"
+      }
+    ],
+    "browser": "ROOT/home/.cache/camoufox/camoufox-bin",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "camoufox/inner"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox/inner"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "camoufox/inner"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox/inner"
+      }
+    ]
+  },
+  {
+    "name": "home_both",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox"
+      }
+    ],
+    "browser": "ROOT/home/.cache/camoufox/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ],
+    "after": [
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ]
+  },
+  {
+    "name": "home_dangling",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "symlink",
+        "link": "missing"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ],
+    "browser": "ROOT/home/.cache/camoufox/camoufox-bin",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ],
+    "after": [
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/camoufox/camoufox-bin"
+      }
+    ]
+  },
+  {
+    "name": "no_home_walk_order",
+    "path": "",
+    "home": "",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/Z/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/Z/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/.hidden/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/.hidden/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/0/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/0/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoufox.sh",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/camoufox.sh"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/x/camoufox",
+        "type": "file",
+        "mode": "0600",
+        "body": "cache/jacred/camoufox/a/x/camoufox"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox/a/x/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/.hidden",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/.hidden/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/.hidden/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/Z",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/Z/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/Z/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/0",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/0/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/0/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoufox.sh",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/camoufox.sh"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/x",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/x/camoufox",
+        "type": "file",
+        "mode": "0600",
+        "body": "cache/jacred/camoufox/a/x/camoufox"
+      },
+      {
+        "path": "cache/jacred/camoufox/b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/.hidden",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/.hidden/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/.hidden/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/Z",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/Z/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/Z/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/0",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/0/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/0/readme"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoufox.sh",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/a/camoufox.sh"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/x",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/x/camoufox",
+        "type": "file",
+        "mode": "0600",
+        "body": "cache/jacred/camoufox/a/x/camoufox"
+      },
+      {
+        "path": "cache/jacred/camoufox/b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho home/.cache/camoufox/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "xdg_unset",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "",
+    "dir": "ROOT/home/.cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoufox\n"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox/v1/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/jacred/camoufox/v1/camoufox"
+      }
+    ],
+    "browser": "ROOT/home/.cache/jacred/camoufox/v1/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox/v1",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox/v1/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/jacred/camoufox/v1/camoufox"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoufox\n"
+      },
+      {
+        "path": "home",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox/v1",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "home/.cache/jacred/camoufox/v1/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "home/.cache/jacred/camoufox/v1/camoufox"
+      }
+    ]
+  },
+  {
+    "name": "cache_root_is_a_file",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox"
+      }
+    ]
+  },
+  {
+    "name": "cache_symlink_to_dir",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred/elsewhere",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "symlink",
+        "link": "../elsewhere"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../elsewhere"
+      },
+      {
+        "path": "cache/jacred/elsewhere",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../elsewhere"
+      },
+      {
+        "path": "cache/jacred/elsewhere",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "download",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "fox.zip"
+      }
+    },
+    "browser": "ROOT/cache/jacred/camoufox/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/local-settings.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "pref"
+      },
+      {
+        "path": "cache/jacred/camoufox/libxul.so",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:228f61bc374ad89ee69e1f0f306609c66d5b84ccd0b37206563cfeed14360f11:2400"
+      },
+      {
+        "path": "cache/jacred/camoufox/properties.json",
+        "type": "file",
+        "mode": "0644",
+        "body": "{\"version\":\"135.0.1\"}"
+      }
+    ]
+  },
+  {
+    "name": "download_nested",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "nested.zip"
+      }
+    },
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox/old/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/old/readme"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox/camoufox-135/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/old",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/old/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/old/readme"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-135",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-135/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho nested\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-135/camoufox-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF"
+      },
+      {
+        "path": "cache/jacred/camoufox/old",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/old/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/old/readme"
+      }
+    ]
+  },
+  {
+    "name": "download_go_json",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"TAG_NAME\":\"v1\",\"Assets\":[{\"name\":\"x-mac.arm64.zip\",\"browser_download_url\":\"https://github.com/mac.zip\"},{\"NAME\":\"x-lin.x86_64.zip\",\"Size\":5}],\"note\":{\"deep\":[1,{\"a\":null}],\"assets\":\"x\"},\"aſſets\":[null,{\"Browser_Download_URL\":\"https://github.com/dl/x-lin.x86_64.zip\"}],\"tag_name\":null} trailing"
+      },
+      "github.com/dl/x-lin.x86_64.zip": {
+        "status": 200,
+        "zip": "fox.zip"
+      }
+    },
+    "browser": "ROOT/cache/jacred/camoufox/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/dl/x-lin.x86_64.zip"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/local-settings.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "pref"
+      },
+      {
+        "path": "cache/jacred/camoufox/libxul.so",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:228f61bc374ad89ee69e1f0f306609c66d5b84ccd0b37206563cfeed14360f11:2400"
+      },
+      {
+        "path": "cache/jacred/camoufox/properties.json",
+        "type": "file",
+        "mode": "0644",
+        "body": "{\"version\":\"135.0.1\"}"
+      }
+    ]
+  },
+  {
+    "name": "api_rate_limited",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 403,
+        "body": "\n  яяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяя"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: github api status 403: яяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяя\ufffd",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_404_blank",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 404,
+        "body": " \n\t"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: github api status 404: ",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_203",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 203,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: github api status 203: {\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-l",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_redirect",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 301,
+        "location": "https://api.github.com/repositories/1/releases/latest"
+      },
+      "api.github.com/repositories/1/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "fox.zip"
+      }
+    },
+    "browser": "ROOT/cache/jacred/camoufox/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://api.github.com/repositories/1/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/local-settings.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "pref"
+      },
+      {
+        "path": "cache/jacred/camoufox/libxul.so",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:228f61bc374ad89ee69e1f0f306609c66d5b84ccd0b37206563cfeed14360f11:2400"
+      },
+      {
+        "path": "cache/jacred/camoufox/properties.json",
+        "type": "file",
+        "mode": "0644",
+        "body": "{\"version\":\"135.0.1\"}"
+      }
+    ]
+  },
+  {
+    "name": "api_bad_json",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"tag_name\": \"v1\", \"assets\": ["
+      }
+    },
+    "browser": "",
+    "error": "camoufox: decode release: unexpected EOF",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_type_error",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v1\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"name\":\"a-lin.x86_64.zip\",\"browser_download_url\":\"https://github.com/a.zip\",\"size\":1.5}],\"body\":\"notes\"}"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: decode release: json: cannot unmarshal number 1.5 into Go struct field .assets.size of type int64",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_empty",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200
+      }
+    },
+    "browser": "",
+    "error": "camoufox: decode release: EOF",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_array",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "[1]"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: decode release: json: cannot unmarshal array into Go value of type struct { TagName string \"json:\\\"tag_name\\\"\"; Assets []struct { Name string \"json:\\\"name\\\"\"; URL string \"json:\\\"browser_download_url\\\"\"; Size int64 \"json:\\\"size\\\"\" } \"json:\\\"assets\\\"\" }",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_null",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "null"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: no asset with suffix \"lin.x86_64.zip\" in release ",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "api_no_asset",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/sum\"}],\"body\":\"notes\"}"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: no asset with suffix \"lin.x86_64.zip\" in release v135.0.1-beta.24",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "asset_404",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 404,
+        "body": "Not Found"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "fox.zip"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: download https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip: status 404",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "asset_redirect_500",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 500,
+        "body": "oops"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: download https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip: status 500",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "asset_not_zip",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "body": "\u003chtml\u003enot a zip\u003c/html\u003e"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: zip: not a valid zip file",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "asset_no_binary",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "nobinary.zip"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: binary \"camoufox\" not found under ROOT/cache/jacred/camoufox after extract",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF"
+      },
+      {
+        "path": "cache/jacred/camoufox/readme",
+        "type": "file",
+        "mode": "0644",
+        "body": "no binary here"
+      }
+    ]
+  },
+  {
+    "name": "asset_escape",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "escape.zip"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: unzip: entry escapes dest: ../evil",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho half\n"
+      }
+    ]
+  },
+  {
+    "name": "asset_empty_url",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v1\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"a-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"\"}],\"body\":\"notes\"}"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: Get \"\": unsupported protocol scheme \"\"",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "leftovers",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "fox.zip"
+      }
+    },
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "cache/jacred/camoufox/camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/old.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/defaults/pref/old.js"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "cache/jacred/camoufox/camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/old.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/defaults/pref/old.js"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho camoufox\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoufox-bin",
+        "type": "file",
+        "mode": "0600",
+        "body": "ELF camoufox-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/local-settings.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "pref"
+      },
+      {
+        "path": "cache/jacred/camoufox/defaults/pref/old.js",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred/camoufox/defaults/pref/old.js"
+      },
+      {
+        "path": "cache/jacred/camoufox/libxul.so",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:228f61bc374ad89ee69e1f0f306609c66d5b84ccd0b37206563cfeed14360f11:2400"
+      },
+      {
+        "path": "cache/jacred/camoufox/properties.json",
+        "type": "file",
+        "mode": "0644",
+        "body": "{\"version\":\"135.0.1\"}"
+      }
+    ]
+  },
+  {
+    "name": "mkdir_fails",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred"
+      }
+    ],
+    "browser": "",
+    "error": "camoufox: mkdir ROOT/cache/jacred/camoufox: mkdir ROOT/cache/jacred: not a directory",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "file",
+        "mode": "0644",
+        "body": "cache/jacred"
+      }
+    ]
+  },
+  {
+    "name": "cache_camoucat",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoucat\n"
+      }
+    ],
+    "browser": "",
+    "error": "camoufox: github api status 404: 404 page not found",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go"
+    ],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoucat\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/camoucat\n"
+      }
+    ]
+  },
+  {
+    "name": "cache_both_names",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "setup": [
+      {
+        "path": "cache/jacred/camoufox/a/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/a/camoucat\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      }
+    ],
+    "browser": "ROOT/cache/jacred/camoufox/b/camoufox",
+    "error": "",
+    "requests": [],
+    "before": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/a/camoucat\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/a/camoucat\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho cache/jacred/camoufox/b/camoufox\n"
+      }
+    ]
+  },
+  {
+    "name": "download_camoucat",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v159.0-beta.52\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoucat-159.0-beta.52-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1339031552,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v159.0-beta.52/camoucat-159.0-beta.52-lin.x86_64.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v159.0-beta.52/camoucat-159.0-beta.52-lin.x86_64.zip": {
+        "status": 200,
+        "zip": "cat.zip"
+      }
+    },
+    "browser": "",
+    "error": "camoufox: binary \"camoufox\" not found under ROOT/cache/jacred/camoufox after extract",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v159.0-beta.52/camoucat-159.0-beta.52-lin.x86_64.zip"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/application.ini",
+        "type": "file",
+        "mode": "0644",
+        "body": "[App]\nName=Camoucat\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/browser",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/browser/omni.ja",
+        "type": "file",
+        "mode": "0644",
+        "body": "omni"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoucat",
+        "type": "file",
+        "mode": "0644",
+        "body": "#!/bin/sh\necho camoucat\n"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoucat-bin",
+        "type": "file",
+        "mode": "0755",
+        "body": "ELF camoucat-bin"
+      },
+      {
+        "path": "cache/jacred/camoufox/camoucat.cfg",
+        "type": "file",
+        "mode": "0644",
+        "body": "cfg"
+      }
+    ]
+  },
+  {
+    "name": "download_both_names",
+    "path": "",
+    "home": "ROOT/home",
+    "cache": "ROOT/cache",
+    "dir": "ROOT/cache/jacred/camoufox",
+    "routes": {
+      "api.github.com/repos/daijro/camoufox/releases/latest": {
+        "status": 200,
+        "body": "{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/1\",\"tag_name\":\"v135.0.1-beta.24\",\"name\":\"Camoufox\",\"draft\":false,\"author\":{\"login\":\"daijro\",\"id\":1},\"assets\":[{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-mac.arm64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":314572800,\"browser_download_url\":\"https://github.com/mac.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip.sha256\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":64,\"browser_download_url\":\"https://github.com/sum\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"camoufox-135.0.1-beta.24-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":734015545,\"browser_download_url\":\"https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip\"},{\"url\":\"https://api.github.com/repos/daijro/camoufox/releases/assets/1\",\"name\":\"other-lin.x86_64.zip\",\"label\":\"\",\"content_type\":\"application/zip\",\"size\":1,\"browser_download_url\":\"https://github.com/other.zip\"}],\"body\":\"notes\"}"
+      },
+      "github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip": {
+        "status": 302,
+        "location": "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+      },
+      "objects.githubusercontent.com/github-production-release-asset-2e65be/1": {
+        "status": 200,
+        "zip": "both.zip"
+      }
+    },
+    "browser": "ROOT/cache/jacred/camoufox/b/camoufox",
+    "error": "",
+    "requests": [
+      "https://api.github.com/repos/daijro/camoufox/releases/latest accept=application/vnd.github+json ua=jacred-go",
+      "https://github.com/daijro/camoufox/releases/download/v135.0.1-beta.24/camoufox-135.0.1-beta.24-lin.x86_64.zip",
+      "https://objects.githubusercontent.com/github-production-release-asset-2e65be/1?name=fox.zip\u0026sig=x"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "cache",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/a/camoucat",
+        "type": "file",
+        "mode": "0755",
+        "body": "cat"
+      },
+      {
+        "path": "cache/jacred/camoufox/b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "cache/jacred/camoufox/b/camoufox",
+        "type": "file",
+        "mode": "0755",
+        "body": "fox"
+      }
+    ]
+  }
+]

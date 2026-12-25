@@ -1,0 +1,2589 @@
+{
+ "buckets": {
+  "dogulwang:тоukutsuоu": {
+   "http://ALIAS/torrent/6a4e974dc7ffcc72880f3ba2/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:0584fb04577a68630ce0527c99a6d9946677144e\u0026dn=animelayer-6a4e974dc7ffcc72880f3ba2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 29,
+    "size": 1879048192,
+    "sizeName": "1.75 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e974dc7ffcc72880f3ba2/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e9750d6800eb27e0d4d02/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5fec2d3bc21862aa195415c27ebfaa094cb0dcdc\u0026dn=animelayer-6a4e9750d6800eb27e0d4d02\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e9750d6800eb27e0d4d02/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e975390ecd7e30a008022/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b55bbd258c0fafadbe8d6c1f071e7bf5c8e739ef\u0026dn=animelayer-6a4e975390ecd7e30a008022\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 8,
+    "size": 1653562408,
+    "sizeName": "1.54 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e975390ecd7e30a008022/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e974dc7ffcc72880f3ba2/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:0584fb04577a68630ce0527c99a6d9946677144e\u0026dn=animelayer-6a4e974dc7ffcc72880f3ba2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 29,
+    "size": 3027951943,
+    "sizeName": "2.82 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e974dc7ffcc72880f3ba2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e9750d6800eb27e0d4d02/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:5fec2d3bc21862aa195415c27ebfaa094cb0dcdc\u0026dn=animelayer-6a4e9750d6800eb27e0d4d02\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 5755256176,
+    "sizeName": "5.36 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e9750d6800eb27e0d4d02/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e975390ecd7e30a008022/": {
+    "_sn": "dogulwang",
+    "_so": "тоukutsuоu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:b55bbd258c0fafadbe8d6c1f071e7bf5c8e739ef\u0026dn=animelayer-6a4e975390ecd7e30a008022\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Dogulwang",
+    "originalname": "Тоukutsu Оu",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 8,
+    "size": 11274289152,
+    "sizeName": "10.5 GB",
+    "title": "Тоukutsu Оu / Dogulwang / Расхититель гробниц (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e975390ecd7e30a008022/",
+    "videotype": "sdr"
+   }
+  },
+  "heroineseijoiieallworksmaiddesu:heroineseijoiieallworksmaiddesu": {
+   "http://ALIAS/torrent/6a3bf1b8e658640403095e42/": {
+    "_sn": "heroineseijoiieallworksmaiddesu",
+    "_so": "heroineseijoiieallworksmaiddesu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:30a1512c4541be658e40b26d9c8bb7de55f99b33\u0026dn=animelayer-6a3bf1b8e658640403095e42\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "originalname": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 23,
+    "size": 1610612736,
+    "sizeName": "1.50 GB",
+    "title": "Heroine? Seijo? Iie, All Works Maid Desu (Ko)! / Героиня? Святая? Нет, я всемогущая горничная! (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a3bf1b8e658640403095e42/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a3bf1c3fe96a31343027d82/": {
+    "_sn": "heroineseijoiieallworksmaiddesu",
+    "_so": "heroineseijoiieallworksmaiddesu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:d16285e95a065ed97c9af1d145616e36a074d770\u0026dn=animelayer-6a3bf1c3fe96a31343027d82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "originalname": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Heroine? Seijo? Iie, All Works Maid Desu (Ko)! / Героиня? Святая? Нет, я всемогущая горничная! (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a3bf1c3fe96a31343027d82/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a3bf1b8e658640403095e42/": {
+    "_sn": "heroineseijoiieallworksmaiddesu",
+    "_so": "heroineseijoiieallworksmaiddesu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:30a1512c4541be658e40b26d9c8bb7de55f99b33\u0026dn=animelayer-6a3bf1b8e658640403095e42\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "originalname": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 23,
+    "size": 2609192632,
+    "sizeName": "2.43 GB",
+    "title": "Heroine? Seijo? Iie, All Works Maid Desu (Ko)! / Героиня? Святая? Нет, я всемогущая горничная! (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a3bf1b8e658640403095e42/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a3bf1c3fe96a31343027d82/": {
+    "_sn": "heroineseijoiieallworksmaiddesu",
+    "_so": "heroineseijoiieallworksmaiddesu",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:d16285e95a065ed97c9af1d145616e36a074d770\u0026dn=animelayer-6a3bf1c3fe96a31343027d82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "originalname": "Heroine? Seijo? Iie, All Works Maid Desu",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 2362232012,
+    "sizeName": "2.2 GB",
+    "title": "Heroine? Seijo? Iie, All Works Maid Desu (Ko)! / Героиня? Святая? Нет, я всемогущая горничная! (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a3bf1c3fe96a31343027d82/",
+    "videotype": "sdr"
+   }
+  },
+  "origwith:origwith": {
+   "http://HOST/torrent/a14/": {
+    "_sn": "origwith",
+    "_so": "origwith",
+    "createTime": "2013-04-11T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:67bc1262a9bde4751bf2202cb8f4f690fc9c060c\u0026dn=animelayer-a14\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Orig With",
+    "originalname": "Orig With",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 207618048,
+    "sizeName": "198.00 MB",
+    "title": "Orig With [Tag] / Имя [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a14/",
+    "videotype": "sdr"
+   }
+  },
+  "pipename:pipename": {
+   "http://HOST/torrent/a13/": {
+    "_sn": "pipename",
+    "_so": "pipename",
+    "createTime": "2013-04-10T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:efc56762834382ec0ffd7e18616259919b5ccea0\u0026dn=animelayer-a13\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Pipe Name",
+    "originalname": "Pipe Name",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 206569472,
+    "sizeName": "197.00 MB",
+    "title": "Pipe Name | Труба [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a13/",
+    "videotype": "sdr"
+   }
+  },
+  "атакатитанов:shingeki": {
+   "http://HOST/torrent/a08/": {
+    "_sn": "атакатитанов",
+    "_so": "shingeki",
+    "createTime": "2013-03-31T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:165b5cb873100fef68b9c8c274126d9dda1900e3\u0026dn=animelayer-a08\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Атака титанов",
+    "originalname": "Shingeki",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 210763776,
+    "sizeName": "201.00 MB",
+    "title": "Shingeki (2013) TV / Атака титанов [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a08/",
+    "videotype": "sdr"
+   }
+  },
+  "безсчетчиков:nocounters": {
+   "http://HOST/torrent/a0e/": {
+    "_sn": "безсчетчиков",
+    "_so": "nocounters",
+    "createTime": "2013-04-05T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:d8f3265ec4216d66490a316a0beaf3bbfc25d68e\u0026dn=animelayer-a0e\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Без счётчиков",
+    "originalname": "No Counters",
+    "quality": 1080,
+    "relased": 2024,
+    "size": 257949696,
+    "sizeName": "246.00 MB",
+    "title": "No Counters / Без счётчиков [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a0e/",
+    "videotype": "sdr"
+   }
+  },
+  "верхнийрегистр:upper": {
+   "http://HOST/torrent/a05/": {
+    "_sn": "верхнийрегистр",
+    "_so": "upper",
+    "createTime": "2024-03-04T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c671c5880ce85ae3edbeed944894d28f9f9f1834\u0026dn=animelayer-a05\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Верхний регистр",
+    "originalname": "Upper",
+    "pir": 1,
+    "quality": 480,
+    "relased": 2024,
+    "sid": 3,
+    "size": 207618048,
+    "sizeName": "198.00 MB",
+    "title": "Upper / Верхний регистр",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a05/",
+    "videotype": "sdr"
+   }
+  },
+  "военнаяхроникамаленькойдевочки:youjosenkiii": {
+   "http://ALIAS/torrent/6a4e5e504ccf3d8cbf0b8802/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:88ae162cf2d801641c1acc4a180e8dd4eb4f3044\u0026dn=animelayer-6a4e5e504ccf3d8cbf0b8802\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 30,
+    "size": 1857573355,
+    "sizeName": "1.73 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e5e504ccf3d8cbf0b8802/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e5e539f0eb682ef083362/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:25b760bb5777084412a2c70401c991ad3b328993\u0026dn=animelayer-6a4e5e539f0eb682ef083362\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 1717986918,
+    "sizeName": "1.60 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e5e539f0eb682ef083362/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e5e551ee183b65f0c5ca2/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:41c94092aeff3c3ca1a4b8f57e8e1996a444226a\u0026dn=animelayer-6a4e5e551ee183b65f0c5ca2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1803886264,
+    "sizeName": "1.68 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e5e551ee183b65f0c5ca2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e5e504ccf3d8cbf0b8802/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:88ae162cf2d801641c1acc4a180e8dd4eb4f3044\u0026dn=animelayer-6a4e5e504ccf3d8cbf0b8802\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 30,
+    "size": 2426656522,
+    "sizeName": "2.26 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e5e504ccf3d8cbf0b8802/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e5e539f0eb682ef083362/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:25b760bb5777084412a2c70401c991ad3b328993\u0026dn=animelayer-6a4e5e539f0eb682ef083362\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 5894842613,
+    "sizeName": "5.49 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e5e539f0eb682ef083362/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e5e551ee183b65f0c5ca2/": {
+    "_sn": "военнаяхроникамаленькойдевочки",
+    "_so": "youjosenkiii",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:41c94092aeff3c3ca1a4b8f57e8e1996a444226a\u0026dn=animelayer-6a4e5e551ee183b65f0c5ca2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Военная хроника маленькой девочки",
+    "originalname": "Youjo Senki II",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 11574936862,
+    "sizeName": "10.78 GB",
+    "title": "Youjo Senki II / Военная хроника маленькой девочки [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e5e551ee183b65f0c5ca2/",
+    "videotype": "sdr"
+   }
+  },
+  "всимуляторесвиданийнелегкаяжизньмобов:otomegesekaiwamobnikibishiisekaidesu2": {
+   "http://ALIAS/torrent/6a4e79aca0fc75531c0e8c22/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:9bd3097451d70199752b35e4f7845c22d0330b47\u0026dn=animelayer-6a4e79aca0fc75531c0e8c22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 38,
+    "size": 1803886264,
+    "sizeName": "1.68 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e79aca0fc75531c0e8c22/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e79afa43f3db355090262/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c899b74dceea3adecc18770e727cbdb486146d0a\u0026dn=animelayer-6a4e79afa43f3db355090262\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2026,
+    "sid": 8,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e79afa43f3db355090262/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4e79b201d907474d0ad0b3/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:cce35f54edae92854f9386bf2b44da956cf5b4ff\u0026dn=animelayer-6a4e79b201d907474d0ad0b3\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1696512081,
+    "sizeName": "1.58 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e79b201d907474d0ad0b3/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e79aca0fc75531c0e8c22/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:9bd3097451d70199752b35e4f7845c22d0330b47\u0026dn=animelayer-6a4e79aca0fc75531c0e8c22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 38,
+    "size": 2233382993,
+    "sizeName": "2.08 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e79aca0fc75531c0e8c22/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e79afa43f3db355090262/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c899b74dceea3adecc18770e727cbdb486146d0a\u0026dn=animelayer-6a4e79afa43f3db355090262\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2026,
+    "sid": 8,
+    "size": 5905580032,
+    "sizeName": "5.5 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e79afa43f3db355090262/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e79b201d907474d0ad0b3/": {
+    "_sn": "всимуляторесвиданийнелегкаяжизньмобов",
+    "_so": "otomegesekaiwamobnikibishiisekaidesu2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:cce35f54edae92854f9386bf2b44da956cf5b4ff\u0026dn=animelayer-6a4e79b201d907474d0ad0b3\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "В симуляторе свиданий: Нелёгкая жизнь мобов",
+    "originalname": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 11574936862,
+    "sizeName": "10.78 GB",
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai Desu 2 / В симуляторе свиданий: Нелёгкая жизнь мобов [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e79b201d907474d0ad0b3/",
+    "videotype": "sdr"
+   }
+  },
+  "годвплотную:tightyear": {
+   "http://HOST/torrent/a15/": {
+    "_sn": "годвплотную",
+    "_so": "tightyear",
+    "createTime": "2013-04-12T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:07c31e1938be4c4b3277230a288fea3600ec4dc9\u0026dn=animelayer-a15\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Год вплотную",
+    "originalname": "Tight Year",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2015,
+    "sid": 3,
+    "size": 208666624,
+    "sizeName": "199.00 MB",
+    "title": "Tight Year / Год вплотную [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a15/",
+    "videotype": "sdr"
+   }
+  },
+  "дараизрэйвы:reiwanodarasan": {
+   "http://ALIAS/torrent/6a46672d91d0fe16780772c2/": {
+    "_sn": "дараизрэйвы",
+    "_so": "reiwanodarasan",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c44923a4f3b85da74b25032ea1c6c1e5b594810c\u0026dn=animelayer-6a46672d91d0fe16780772c2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Дара из Рэйвы",
+    "originalname": "Reiwa no Dara-san",
+    "pir": 4,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 16,
+    "size": 1621350154,
+    "sizeName": "1.51 GB",
+    "title": "Reiwa no Dara-san / Дара из Рэйвы (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46672d91d0fe16780772c2/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a46673959ef6e40fd0585a2/": {
+    "_sn": "дараизрэйвы",
+    "_so": "reiwanodarasan",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b525ae922ad490ca8343a5df6524fb03197dab80\u0026dn=animelayer-6a46673959ef6e40fd0585a2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Дара из Рэйвы",
+    "originalname": "Reiwa no Dara-san",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1675037245,
+    "sizeName": "1.56 GB",
+    "title": "Reiwa no Dara-san / Дара из Рэйвы (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46673959ef6e40fd0585a2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a46672d91d0fe16780772c2/": {
+    "_sn": "дараизрэйвы",
+    "_so": "reiwanodarasan",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c44923a4f3b85da74b25032ea1c6c1e5b594810c\u0026dn=animelayer-6a46672d91d0fe16780772c2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Дара из Рэйвы",
+    "originalname": "Reiwa no Dara-san",
+    "pir": 4,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 16,
+    "size": 1975684956,
+    "sizeName": "1.84 GB",
+    "title": "Reiwa no Dara-san / Дара из Рэйвы (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46672d91d0fe16780772c2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a46673959ef6e40fd0585a2/": {
+    "_sn": "дараизрэйвы",
+    "_so": "reiwanodarasan",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:b525ae922ad490ca8343a5df6524fb03197dab80\u0026dn=animelayer-6a46673959ef6e40fd0585a2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Дара из Рэйвы",
+    "originalname": "Reiwa no Dara-san",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 6,
+    "size": 2308544921,
+    "sizeName": "2.15 GB",
+    "title": "Reiwa no Dara-san / Дара из Рэйвы (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46673959ef6e40fd0585a2/",
+    "videotype": "sdr"
+   }
+  },
+  "длятебявовсемцвету:hanazakarinokimitachie2": {
+   "http://ALIAS/torrent/6a455a4c29f5a3c6da091482/": {
+    "_sn": "длятебявовсемцвету",
+    "_so": "hanazakarinokimitachie2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c9cbf89e74579060f9f773f5287679a95d4f191f\u0026dn=animelayer-6a455a4c29f5a3c6da091482\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Для тебя во всём цвету",
+    "originalname": "Hanazakari no Kimitachi e 2",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 7,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Hanazakari no Kimitachi e 2 / Для тебя во всём цвету [ТВ-2] (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a455a4c29f5a3c6da091482/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a455a4c29f5a3c6da091482/": {
+    "_sn": "длятебявовсемцвету",
+    "_so": "hanazakarinokimitachie2",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c9cbf89e74579060f9f773f5287679a95d4f191f\u0026dn=animelayer-6a455a4c29f5a3c6da091482\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Для тебя во всём цвету",
+    "originalname": "Hanazakari no Kimitachi e 2",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 7,
+    "size": 2340757176,
+    "sizeName": "2.18 GB",
+    "title": "Hanazakari no Kimitachi e 2 / Для тебя во всём цвету [ТВ-2] (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a455a4c29f5a3c6da091482/",
+    "videotype": "sdr"
+   }
+  },
+  "жизньвальтернативноммиреснуля:rezerokarahajimeruisekaiseikatsu4": {
+   "http://ALIAS/torrent/69d6697a288fd81303036f22/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4183d3f04357f3b36d33bef727cce8cda7bff37c\u0026dn=animelayer-69d6697a288fd81303036f22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 28,
+    "size": 1578400481,
+    "sizeName": "1.47 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/69d6697a288fd81303036f22/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   },
+   "http://ALIAS/torrent/69d6699bc85058c528026e22/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:dff8a7bcc970f2710352b3def2454d3bf2849521\u0026dn=animelayer-69d6699bc85058c528026e22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 1578400481,
+    "sizeName": "1.47 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/69d6699bc85058c528026e22/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   },
+   "http://ALIAS/torrent/69d669a431e57d844e06ed82/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:bb461794a910bdf8ffc6b20b298a7098acdd6aaf\u0026dn=animelayer-69d669a431e57d844e06ed82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 7,
+    "size": 1685774663,
+    "sizeName": "1.57 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/69d669a431e57d844e06ed82/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   },
+   "http://HOST/torrent/69d6697a288fd81303036f22/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:4183d3f04357f3b36d33bef727cce8cda7bff37c\u0026dn=animelayer-69d6697a288fd81303036f22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 28,
+    "size": 3779571220,
+    "sizeName": "3.52 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/69d6697a288fd81303036f22/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   },
+   "http://HOST/torrent/69d6699bc85058c528026e22/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:dff8a7bcc970f2710352b3def2454d3bf2849521\u0026dn=animelayer-69d6699bc85058c528026e22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 5,
+    "size": 10565619548,
+    "sizeName": "9.84 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/69d6699bc85058c528026e22/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   },
+   "http://HOST/torrent/69d669a431e57d844e06ed82/": {
+    "_sn": "жизньвальтернативноммиреснуля",
+    "_so": "rezerokarahajimeruisekaiseikatsu4",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:bb461794a910bdf8ffc6b20b298a7098acdd6aaf\u0026dn=animelayer-69d669a431e57d844e06ed82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Жизнь в альтернативном мире с нуля",
+    "originalname": "Re:Zero kara Hajimeru Isekai Seikatsu 4",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 7,
+    "size": 20637317857,
+    "sizeName": "19.22 GB",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4 / Жизнь в альтернативном мире с нуля [ТВ-4] (1—14) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/69d669a431e57d844e06ed82/",
+    "videotype": "sdr",
+    "voices": [
+     "МИР"
+    ]
+   }
+  },
+  "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры:tsuihousaretatenseijuukishiwagamechishikidemusousuru": {
+   "http://ALIAS/torrent/6a46a1dc74ed26275108b232/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:804c237f600c3b3922e4b5bad64473aa9aec78e1\u0026dn=animelayer-6a46a1dc74ed26275108b232\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 5,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 38,
+    "size": 1653562408,
+    "sizeName": "1.54 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46a1dc74ed26275108b232/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a46a1efaad6d8f3090817e2/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4eebdd3e82f1f66df1757b65688ef4a3e1c7ea31\u0026dn=animelayer-6a46a1efaad6d8f3090817e2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1814623682,
+    "sizeName": "1.69 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46a1efaad6d8f3090817e2/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a46a1f5dc8860f592007a22/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:b529b5debcdcb220eef983e4969abe78a827a348\u0026dn=animelayer-6a46a1f5dc8860f592007a22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 4,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1653562408,
+    "sizeName": "1.54 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46a1f5dc8860f592007a22/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a46a1dc74ed26275108b232/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:804c237f600c3b3922e4b5bad64473aa9aec78e1\u0026dn=animelayer-6a46a1dc74ed26275108b232\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 5,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 38,
+    "size": 6796785745,
+    "sizeName": "6.33 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46a1dc74ed26275108b232/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a46a1efaad6d8f3090817e2/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:4eebdd3e82f1f66df1757b65688ef4a3e1c7ea31\u0026dn=animelayer-6a46a1efaad6d8f3090817e2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 1,
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 6635724472,
+    "sizeName": "6.18 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46a1efaad6d8f3090817e2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a46a1f5dc8860f592007a22/": {
+    "_sn": "изгнанныйреинкарнированныйтяжелыйрыцарьнеимеетсеберавныхвзнанияхигры",
+    "_so": "tsuihousaretatenseijuukishiwagamechishikidemusousuru",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:b529b5debcdcb220eef983e4969abe78a827a348\u0026dn=animelayer-6a46a1f5dc8860f592007a22\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+    "originalname": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+    "pir": 4,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 13013750906,
+    "sizeName": "12.12 GB",
+    "title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru / Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46a1f5dc8860f592007a22/",
+    "videotype": "sdr"
+   }
+  },
+  "имяа:originala": {
+   "http://HOST/torrent/a01/": {
+    "_sn": "имяа",
+    "_so": "originala",
+    "createTime": "2024-03-04T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c06fd5228c2007ebc8e96be140c146aa6f29b14f\u0026dn=animelayer-a01\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Имя А",
+    "originalname": "Original A",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 1610612736,
+    "sizeName": "1.5 GB",
+    "title": "Original A / Имя А [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a01/",
+    "videotype": "sdr"
+   }
+  },
+  "имяб:originalb": {
+   "http://HOST/torrent/a02/": {
+    "_sn": "имяб",
+    "_so": "originalb",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c25b10d965b6cffb47d515caa182195e9f54afe2\u0026dn=animelayer-a02\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Имя Б",
+    "originalname": "Original B",
+    "quality": 720,
+    "relased": 2023,
+    "sid": 4,
+    "size": 204472320,
+    "sizeName": "195.00 MB",
+    "title": "Original B / Имя Б [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a02/",
+    "videotype": "sdr"
+   }
+  },
+  "имясnbsp:nbsptitle": {
+   "http://HOST/torrent/a0d/": {
+    "_sn": "имясnbsp",
+    "_so": "nbsptitle",
+    "createTime": "2013-04-04T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5aef190d923baaf6c62b2da3eedb98ee7d698eb1\u0026dn=animelayer-a0d\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Имя сNBSP",
+    "originalname": "NBSP Title",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 256901120,
+    "sizeName": "245.00 MB",
+    "title": "NBSP Title / Имя сNBSP [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a0d/",
+    "videotype": "sdr"
+   }
+  },
+  "историяоперекурезасупермаркетом:supernouradeyanisuufutari": {
+   "http://ALIAS/torrent/6a209ead844533531306ed82/": {
+    "_sn": "историяоперекурезасупермаркетом",
+    "_so": "supernouradeyanisuufutari",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:61677452913c4ee1d0a32d9e609526692cb67280\u0026dn=animelayer-6a209ead844533531306ed82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "История о перекуре за супермаркетом",
+    "originalname": "Super no Ura de Yani Suu Futari",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 25,
+    "size": 1610612736,
+    "sizeName": "1.50 GB",
+    "title": "Super no Ura de Yani Suu Futari / История о перекуре за супермаркетом (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a209ead844533531306ed82/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a209ec835c5f44b9900a4f2/": {
+    "_sn": "историяоперекурезасупермаркетом",
+    "_so": "supernouradeyanisuufutari",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2e561c94e3e99dd646a836e228d9809a27b44525\u0026dn=animelayer-6a209ec835c5f44b9900a4f2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "История о перекуре за супермаркетом",
+    "originalname": "Super no Ura de Yani Suu Futari",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Super no Ura de Yani Suu Futari / История о перекуре за супермаркетом (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a209ec835c5f44b9900a4f2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a209ead844533531306ed82/": {
+    "_sn": "историяоперекурезасупермаркетом",
+    "_so": "supernouradeyanisuufutari",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:61677452913c4ee1d0a32d9e609526692cb67280\u0026dn=animelayer-6a209ead844533531306ed82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "История о перекуре за супермаркетом",
+    "originalname": "Super no Ura de Yani Suu Futari",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 25,
+    "size": 1363652116,
+    "sizeName": "1.27 GB",
+    "title": "Super no Ura de Yani Suu Futari / История о перекуре за супермаркетом (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a209ead844533531306ed82/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a209ec835c5f44b9900a4f2/": {
+    "_sn": "историяоперекурезасупермаркетом",
+    "_so": "supernouradeyanisuufutari",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:2e561c94e3e99dd646a836e228d9809a27b44525\u0026dn=animelayer-6a209ec835c5f44b9900a4f2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "История о перекуре за супермаркетом",
+    "originalname": "Super no Ura de Yani Suu Futari",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1417339207,
+    "sizeName": "1.32 GB",
+    "title": "Super no Ura de Yani Suu Futari / История о перекуре за супермаркетом (1—8) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a209ec835c5f44b9900a4f2/",
+    "videotype": "sdr"
+   }
+  },
+  "клеватесс:clevatessiimajuunooutoakagotoshikabanenoyuusha": {
+   "http://ALIAS/torrent/6a4e535b282dafad8809d462/": {
+    "_sn": "клеватесс",
+    "_so": "clevatessiimajuunooutoakagotoshikabanenoyuusha",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:808a2253c2aab81c29b651c9840e94f9c54b5176\u0026dn=animelayer-6a4e535b282dafad8809d462\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Клеватесс",
+    "originalname": "Clevatess II: Majuu no Ou to Akago to Shikabane no Yuusha",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1760936591,
+    "sizeName": "1.64 GB",
+    "title": "Clevatess II: Majuu no Ou to Akago to Shikabane no Yuusha / Клеватесс [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4e535b282dafad8809d462/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4e535b282dafad8809d462/": {
+    "_sn": "клеватесс",
+    "_so": "clevatessiimajuunooutoakagotoshikabanenoyuusha",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:808a2253c2aab81c29b651c9840e94f9c54b5176\u0026dn=animelayer-6a4e535b282dafad8809d462\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Клеватесс",
+    "originalname": "Clevatess II: Majuu no Ou to Akago to Shikabane no Yuusha",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 11585674280,
+    "sizeName": "10.79 GB",
+    "title": "Clevatess II: Majuu no Ou to Akago to Shikabane no Yuusha / Клеватесс [ТВ-2] (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4e535b282dafad8809d462/",
+    "videotype": "sdr"
+   }
+  },
+  "крестьяниндевятьсотдевяностодевятогоуровня:lv999nomurabito": {
+   "http://ALIAS/torrent/6a454737e20d89a130087ec2/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:8116efc5d2567157734ccca78e80059df492b93a\u0026dn=animelayer-6a454737e20d89a130087ec2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 27,
+    "size": 1610612736,
+    "sizeName": "1.50 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a454737e20d89a130087ec2/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a45473b1e255bd4bd046e52/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:661ceee054c57c44e4b67529bfbd79e35877b3c0\u0026dn=animelayer-6a45473b1e255bd4bd046e52\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a45473b1e255bd4bd046e52/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a45473ea71c3577930126c2/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:7e107e0805d9d07f0fd418e810669267597f2484\u0026dn=animelayer-6a45473ea71c3577930126c2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1556925644,
+    "sizeName": "1.45 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a45473ea71c3577930126c2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a454737e20d89a130087ec2/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:8116efc5d2567157734ccca78e80059df492b93a\u0026dn=animelayer-6a454737e20d89a130087ec2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 27,
+    "size": 2587717795,
+    "sizeName": "2.41 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a454737e20d89a130087ec2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a45473b1e255bd4bd046e52/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:661ceee054c57c44e4b67529bfbd79e35877b3c0\u0026dn=animelayer-6a45473b1e255bd4bd046e52\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 9,
+    "size": 7441030840,
+    "sizeName": "6.93 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a45473b1e255bd4bd046e52/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a45473ea71c3577930126c2/": {
+    "_sn": "крестьяниндевятьсотдевяностодевятогоуровня",
+    "_so": "lv999nomurabito",
+    "createTime": "YEAR-08-25T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:7e107e0805d9d07f0fd418e810669267597f2484\u0026dn=animelayer-6a45473ea71c3577930126c2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Крестьянин девятьсот девяносто девятого уровня",
+    "originalname": "Lv999 no Murabito",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 14581413969,
+    "sizeName": "13.58 GB",
+    "title": "Lv999 no Murabito / Крестьянин девятьсот девяносто девятого уровня (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a45473ea71c3577930126c2/",
+    "videotype": "sdr"
+   }
+  },
+  "многофайлов:multifile": {
+   "http://HOST/torrent/b05/": {
+    "_sn": "многофайлов",
+    "_so": "multifile",
+    "createTime": "2013-04-19T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c5f9fbd30ddc50cbb46372d92effad01c03be7be\u0026dn=animelayer-b05\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Много файлов",
+    "originalname": "Multi File",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 2097152,
+    "sizeName": "2.00 MB",
+    "title": "Multi File / Много файлов [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/b05/",
+    "videotype": "sdr"
+   }
+  },
+  "моисводныесестрыимачеханезлые:ibittekonaigibotogishi": {
+   "http://ALIAS/torrent/6a4fc830017da9d4ae01cc92/": {
+    "_sn": "моисводныесестрыимачеханезлые",
+    "_so": "ibittekonaigibotogishi",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:a974de4eaa20f0a2e5fe4479a53722429c098dbf\u0026dn=animelayer-6a4fc830017da9d4ae01cc92\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Мои сводные сёстры и мачеха не злые",
+    "originalname": "Ibitte Konai Gibo to Gishi",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1803886264,
+    "sizeName": "1.68 GB",
+    "title": "Ibitte Konai Gibo to Gishi / Мои сводные сёстры и мачеха не злые (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4fc830017da9d4ae01cc92/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4fc83febb23d636102ee82/": {
+    "_sn": "моисводныесестрыимачеханезлые",
+    "_so": "ibittekonaigibotogishi",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:5c290b562ba44fc75a098cbb48511d245dde4c6b\u0026dn=animelayer-6a4fc83febb23d636102ee82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Мои сводные сёстры и мачеха не злые",
+    "originalname": "Ibitte Konai Gibo to Gishi",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 2,
+    "size": 1803886264,
+    "sizeName": "1.68 GB",
+    "title": "Ibitte Konai Gibo to Gishi / Мои сводные сёстры и мачеха не злые (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4fc83febb23d636102ee82/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4fc830017da9d4ae01cc92/": {
+    "_sn": "моисводныесестрыимачеханезлые",
+    "_so": "ibittekonaigibotogishi",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:a974de4eaa20f0a2e5fe4479a53722429c098dbf\u0026dn=animelayer-6a4fc830017da9d4ae01cc92\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Мои сводные сёстры и мачеха не злые",
+    "originalname": "Ibitte Konai Gibo to Gishi",
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 2458868776,
+    "sizeName": "2.29 GB",
+    "title": "Ibitte Konai Gibo to Gishi / Мои сводные сёстры и мачеха не злые (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4fc830017da9d4ae01cc92/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4fc83febb23d636102ee82/": {
+    "_sn": "моисводныесестрыимачеханезлые",
+    "_so": "ibittekonaigibotogishi",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:5c290b562ba44fc75a098cbb48511d245dde4c6b\u0026dn=animelayer-6a4fc83febb23d636102ee82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Мои сводные сёстры и мачеха не злые",
+    "originalname": "Ibitte Konai Gibo to Gishi",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 2,
+    "size": 5937792286,
+    "sizeName": "5.53 GB",
+    "title": "Ibitte Konai Gibo to Gishi / Мои сводные сёстры и мачеха не злые (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4fc83febb23d636102ee82/",
+    "videotype": "sdr"
+   }
+  },
+  "монстриккарамелька:otomekaijuucarameliser": {
+   "http://ALIAS/torrent/6a46b227694f7b16240b63a2/": {
+    "_sn": "монстриккарамелька",
+    "_so": "otomekaijuucarameliser",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:fcd3496bee6391ed7aa8e85437c0c405218ce5cc\u0026dn=animelayer-6a46b227694f7b16240b63a2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Монстрик Карамелька",
+    "originalname": "Otome Kaijuu Carameliser",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 19,
+    "size": 1610612736,
+    "sizeName": "1.50 GB",
+    "title": "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46b227694f7b16240b63a2/",
+    "videotype": "sdr",
+    "voices": [
+     "НСТ"
+    ]
+   },
+   "http://ALIAS/torrent/6a46b232d89be6d48e0262b3/": {
+    "_sn": "монстриккарамелька",
+    "_so": "otomekaijuucarameliser",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:ca4c8483f3f85558744b30b41fcf1ba5f73d818f\u0026dn=animelayer-6a46b232d89be6d48e0262b3\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Монстрик Карамелька",
+    "originalname": "Otome Kaijuu Carameliser",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 4,
+    "size": 1707249500,
+    "sizeName": "1.59 GB",
+    "title": "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a46b232d89be6d48e0262b3/",
+    "videotype": "sdr",
+    "voices": [
+     "НСТ"
+    ]
+   },
+   "http://HOST/torrent/6a46b227694f7b16240b63a2/": {
+    "_sn": "монстриккарамелька",
+    "_so": "otomekaijuucarameliser",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:fcd3496bee6391ed7aa8e85437c0c405218ce5cc\u0026dn=animelayer-6a46b227694f7b16240b63a2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Монстрик Карамелька",
+    "originalname": "Otome Kaijuu Carameliser",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 19,
+    "size": 3725884129,
+    "sizeName": "3.47 GB",
+    "title": "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46b227694f7b16240b63a2/",
+    "videotype": "sdr",
+    "voices": [
+     "НСТ"
+    ]
+   },
+   "http://HOST/torrent/6a46b232d89be6d48e0262b3/": {
+    "_sn": "монстриккарамелька",
+    "_so": "otomekaijuucarameliser",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "languages": [
+     "rus"
+    ],
+    "magnet": "magnet:?xt=urn:btih:ca4c8483f3f85558744b30b41fcf1ba5f73d818f\u0026dn=animelayer-6a46b232d89be6d48e0262b3\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Монстрик Карамелька",
+    "originalname": "Otome Kaijuu Carameliser",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 4,
+    "size": 3768833802,
+    "sizeName": "3.51 GB",
+    "title": "Otome Kaijuu Carameliser / Монстрик Карамелька (1—9) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a46b232d89be6d48e0262b3/",
+    "videotype": "sdr",
+    "voices": [
+     "НСТ"
+    ]
+   }
+  },
+  "необыкновенныйнеудачник:rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku": {
+   "http://ALIAS/torrent/6a3d4b8fa072255e3e0d0b62/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:fd64487f35cfd4ed6911e3bcf760ec7512d732ec\u0026dn=animelayer-6a3d4b8fa072255e3e0d0b62\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 27,
+    "size": 1750199173,
+    "sizeName": "1.63 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a3d4b8fa072255e3e0d0b62/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a3d4b9cc605d992f1027112/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:177423961c95051cd560e2d1e7f11c545d543b0f\u0026dn=animelayer-6a3d4b9cc605d992f1027112\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 10,
+    "size": 1653562408,
+    "sizeName": "1.54 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a3d4b9cc605d992f1027112/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a3d4ba5b435bc05240f9e52/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:7c8cb80e2f5184df97796ef00f6a2ad656b4df84\u0026dn=animelayer-6a3d4ba5b435bc05240f9e52\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 1750199173,
+    "sizeName": "1.63 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a3d4ba5b435bc05240f9e52/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a3d4b8fa072255e3e0d0b62/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:fd64487f35cfd4ed6911e3bcf760ec7512d732ec\u0026dn=animelayer-6a3d4b8fa072255e3e0d0b62\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 27,
+    "size": 2555505541,
+    "sizeName": "2.38 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a3d4b8fa072255e3e0d0b62/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a3d4b9cc605d992f1027112/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:177423961c95051cd560e2d1e7f11c545d543b0f\u0026dn=animelayer-6a3d4b9cc605d992f1027112\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "quality": 720,
+    "relased": 2026,
+    "sid": 10,
+    "size": 7376606330,
+    "sizeName": "6.87 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—10) [720p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a3d4b9cc605d992f1027112/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a3d4ba5b435bc05240f9e52/": {
+    "_sn": "необыкновенныйнеудачник",
+    "_so": "rakudaikenjanogakuinmusounidomenotenseisrankcheatmajutsushiboukenroku",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:7c8cb80e2f5184df97796ef00f6a2ad656b4df84\u0026dn=animelayer-6a3d4ba5b435bc05240f9e52\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Необыкновенный неудачник",
+    "originalname": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 6,
+    "size": 14463302369,
+    "sizeName": "13.47 GB",
+    "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku / Необыкновенный неудачник (1—10) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a3d4ba5b435bc05240f9e52/",
+    "videotype": "sdr"
+   }
+  },
+  "новаяраздача:extrarelease": {
+   "http://ALIAS/torrent/c01/": {
+    "_sn": "новаяраздача",
+    "_so": "extrarelease",
+    "createTime": "2013-04-22T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:c2cbb4fb1f00c8a169c9635304be50c1c145037a\u0026dn=animelayer-c01\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Новая раздача",
+    "originalname": "Extra Release",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 205520896,
+    "sizeName": "196.00 MB",
+    "title": "Extra Release / Новая раздача [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/c01/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/c01/": {
+    "_sn": "новаяраздача",
+    "_so": "extrarelease",
+    "createTime": "2013-04-22T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:c2cbb4fb1f00c8a169c9635304be50c1c145037a\u0026dn=animelayer-c01\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Новая раздача",
+    "originalname": "Extra Release",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 1073741824,
+    "sizeName": "1 GB",
+    "title": "Extra Release / Новая раздача [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/c01/",
+    "videotype": "sdr"
+   }
+  },
+  "отрицательнаядлина:negative": {
+   "http://HOST/torrent/b07/": {
+    "_sn": "отрицательнаядлина",
+    "_so": "negative",
+    "createTime": "2013-04-21T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:f9f4123d9153cb9576d71ee255bc6cbfd0a388bc\u0026dn=animelayer-b07\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Отрицательная длина",
+    "originalname": "Negative",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 3298534883328,
+    "sizeName": "3 ТБ",
+    "title": "Negative / Отрицательная длина [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/b07/",
+    "videotype": "sdr"
+   }
+  },
+  "простоимя:простоимя": {
+   "http://HOST/torrent/a09/": {
+    "_sn": "простоимя",
+    "_so": "простоимя",
+    "createTime": "2013-04-01T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:66ffab13ddcdac3f3c48e279ab78690cf7158974\u0026dn=animelayer-a09\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Просто имя",
+    "originalname": "Просто имя",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 211812352,
+    "sizeName": "202.00 MB",
+    "title": "Просто имя [TV] [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a09/",
+    "videotype": "sdr"
+   }
+  },
+  "размерстроки:rowsize": {
+   "http://HOST/torrent/b03/": {
+    "_sn": "размерстроки",
+    "_so": "rowsize",
+    "createTime": "2013-04-17T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6fcdbcf8f4bde0353f4ed6385268c64c6fb119a6\u0026dn=animelayer-b03\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Размер строки",
+    "originalname": "Row Size",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 2147483648,
+    "sizeName": "2 GB",
+    "title": "Row Size / Размер строки [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/b03/",
+    "videotype": "sdr"
+   }
+  },
+  "разрешениевплотную:tightres": {
+   "http://HOST/torrent/a16/": {
+    "_sn": "разрешениевплотную",
+    "_so": "tightres",
+    "createTime": "2013-04-13T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:8fbaebc2abcf384f53d71d96e11077eb246207c6\u0026dn=animelayer-a16\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Разрешение вплотную",
+    "originalname": "Tight Res",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 209715200,
+    "sizeName": "200.00 MB",
+    "title": "Tight Res / Разрешение вплотную [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a16/",
+    "videotype": "sdr"
+   }
+  },
+  "ссылкабезслэша:noslashlink": {
+   "http://HOST/torrent/a10/": {
+    "_sn": "ссылкабезслэша",
+    "_so": "noslashlink",
+    "createTime": "2013-04-07T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:f0adee66eb12cfceaf660f103f6ad39cf7f7b3f8\u0026dn=animelayer-a10\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Ссылка без слэша",
+    "originalname": "No Slash Link",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 203423744,
+    "sizeName": "194.00 MB",
+    "title": "No Slash Link / Ссылка без слэша [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a10/",
+    "videotype": "sdr"
+   }
+  },
+  "старикиздеревнистановитсясвятыммечом2:katainakanoossankenseininaruii": {
+   "http://ALIAS/torrent/6a4fb77f68e5ace9ed02c8e2/": {
+    "_sn": "старикиздеревнистановитсясвятыммечом2",
+    "_so": "katainakanoossankenseininaruii",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:633a87943f3272336d3772462ea623d323c20c49\u0026dn=animelayer-6a4fb77f68e5ace9ed02c8e2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Старик из деревни становится Святым мечом 2",
+    "originalname": "Katainaka no Ossan, Kensei ni Naru II",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 28,
+    "size": 1921997864,
+    "sizeName": "1.79 GB",
+    "title": "Katainaka no Ossan, Kensei ni Naru II / Старик из деревни становится Святым мечом 2 (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4fb77f68e5ace9ed02c8e2/",
+    "videotype": "sdr"
+   },
+   "http://ALIAS/torrent/6a4fb783a3a552508508aa82/": {
+    "_sn": "старикиздеревнистановитсясвятыммечом2",
+    "_so": "katainakanoossankenseininaruii",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:224e2b8e62c98a886099e3db5d5031d081f58e7f\u0026dn=animelayer-6a4fb783a3a552508508aa82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Старик из деревни становится Святым мечом 2",
+    "originalname": "Katainaka no Ossan, Kensei ni Naru II",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 1653562408,
+    "sizeName": "1.54 GB",
+    "title": "Katainaka no Ossan, Kensei ni Naru II / Старик из деревни становится Святым мечом 2 (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://ALIAS/torrent/6a4fb783a3a552508508aa82/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4fb77f68e5ace9ed02c8e2/": {
+    "_sn": "старикиздеревнистановитсясвятыммечом2",
+    "_so": "katainakanoossankenseininaruii",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:633a87943f3272336d3772462ea623d323c20c49\u0026dn=animelayer-6a4fb77f68e5ace9ed02c8e2\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Старик из деревни становится Святым мечом 2",
+    "originalname": "Katainaka no Ossan, Kensei ni Naru II",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 28,
+    "size": 2458868776,
+    "sizeName": "2.29 GB",
+    "title": "Katainaka no Ossan, Kensei ni Naru II / Старик из деревни становится Святым мечом 2 (1—8) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4fb77f68e5ace9ed02c8e2/",
+    "videotype": "sdr"
+   },
+   "http://HOST/torrent/6a4fb783a3a552508508aa82/": {
+    "_sn": "старикиздеревнистановитсясвятыммечом2",
+    "_so": "katainakanoossankenseininaruii",
+    "createTime": "YEAR-08-26T21:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:224e2b8e62c98a886099e3db5d5031d081f58e7f\u0026dn=animelayer-6a4fb783a3a552508508aa82\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Старик из деревни становится Святым мечом 2",
+    "originalname": "Katainaka no Ossan, Kensei ni Naru II",
+    "pir": 2,
+    "quality": 1080,
+    "relased": 2026,
+    "sid": 9,
+    "size": 5851892940,
+    "sizeName": "5.45 GB",
+    "title": "Katainaka no Ossan, Kensei ni Naru II / Старик из деревни становится Святым мечом 2 (1—9) [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/6a4fb783a3a552508508aa82/",
+    "videotype": "sdr"
+   }
+  },
+  "томиджерри:tomjerry": {
+   "http://HOST/torrent/a0c/": {
+    "_sn": "томиджерри",
+    "_so": "tomjerry",
+    "createTime": "2013-04-03T21:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:093619988439f4785c349e92abc65a5d35744b8f\u0026dn=animelayer-a0c\u0026tr=http%3A%2F%2Ftracker.example.org%3A2710%2Fannounce",
+    "name": "Том и Джерри",
+    "originalname": "Tom \u0026 Jerry",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2024,
+    "sid": 3,
+    "size": 255852544,
+    "sizeName": "244.00 MB",
+    "title": "Tom \u0026 Jerry / Том и Джерри [1080p]",
+    "trackerName": "animelayer",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/torrent/a0c/",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "cookieHeaders": {
+  "listing": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+   "Content-Type": "",
+   "Cookie": "layer_hash=cfg;layer_id=1",
+   "Referer": "",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  }
+ },
+ "firstLog": [
+  "POST /auth/login/ member=false",
+  "POST /auth/login/ member=false",
+  "GET /torrents/anime/ member=true",
+  "GET /torrents/anime/ member=true",
+  "GET /torrent/6a4fb783a3a552508508aa82/download/ member=true",
+  "GET /torrent/6a4fb77f68e5ace9ed02c8e2/download/ member=true",
+  "GET /torrent/6a4fc83febb23d636102ee82/download/ member=true",
+  "GET /torrent/6a4fc830017da9d4ae01cc92/download/ member=true",
+  "GET /torrent/6a46b232d89be6d48e0262b3/download/ member=true",
+  "GET /torrent/6a46b227694f7b16240b63a2/download/ member=true",
+  "GET /torrent/6a209ec835c5f44b9900a4f2/download/ member=true",
+  "GET /torrent/6a209ead844533531306ed82/download/ member=true",
+  "GET /torrent/6a46a1f5dc8860f592007a22/download/ member=true",
+  "GET /torrent/6a46a1efaad6d8f3090817e2/download/ member=true",
+  "GET /torrent/6a46a1dc74ed26275108b232/download/ member=true",
+  "GET /torrent/6a46673959ef6e40fd0585a2/download/ member=true",
+  "GET /torrent/6a46672d91d0fe16780772c2/download/ member=true",
+  "GET /torrent/6a3d4ba5b435bc05240f9e52/download/ member=true",
+  "GET /torrent/6a3d4b9cc605d992f1027112/download/ member=true",
+  "GET /torrent/6a3d4b8fa072255e3e0d0b62/download/ member=true",
+  "GET /torrent/6a4e975390ecd7e30a008022/download/ member=true",
+  "GET /torrent/6a4e9750d6800eb27e0d4d02/download/ member=true",
+  "GET /torrent/6a4e974dc7ffcc72880f3ba2/download/ member=true",
+  "GET /torrent/6a455a4c29f5a3c6da091482/download/ member=true",
+  "GET /torrent/6a4e79b201d907474d0ad0b3/download/ member=true",
+  "GET /torrent/6a4e79afa43f3db355090262/download/ member=true",
+  "GET /torrent/6a4e79aca0fc75531c0e8c22/download/ member=true",
+  "GET /torrent/6a45473ea71c3577930126c2/download/ member=true",
+  "GET /torrent/6a45473b1e255bd4bd046e52/download/ member=true",
+  "GET /torrent/6a454737e20d89a130087ec2/download/ member=true",
+  "GET /torrent/6a3bf1c3fe96a31343027d82/download/ member=true",
+  "GET /torrent/6a3bf1b8e658640403095e42/download/ member=true",
+  "GET /torrent/69d669a431e57d844e06ed82/download/ member=true",
+  "GET /torrent/69d6699bc85058c528026e22/download/ member=true",
+  "GET /torrent/69d6697a288fd81303036f22/download/ member=true",
+  "GET /torrent/6a4e5e551ee183b65f0c5ca2/download/ member=true",
+  "GET /torrent/6a4e5e539f0eb682ef083362/download/ member=true",
+  "GET /torrent/6a4e5e504ccf3d8cbf0b8802/download/ member=true",
+  "GET /torrent/6a4e535b282dafad8809d462/download/ member=true"
+ ],
+ "forms": [
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  },
+  {
+   "login": "user",
+   "method": "POST",
+   "password": "pa ss\u0026wörd"
+  }
+ ],
+ "headers": {
+  "download": {
+   "Accept": "application/x-bittorrent,application/octet-stream,*/*",
+   "Content-Type": "",
+   "Cookie": "layer_hash=h2;layer_id=7;PHPSESSID=s2",
+   "Referer": "https://HOST/torrent/6a4fb783a3a552508508aa82/",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  },
+  "listing": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+   "Content-Type": "",
+   "Cookie": "layer_hash=h2;layer_id=7;PHPSESSID=s2",
+   "Referer": "",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  },
+  "login": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+   "Content-Type": "application/x-www-form-urlencoded",
+   "Cookie": "",
+   "Referer": "",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  }
+ },
+ "replies": {
+  "after_gate": {
+   "body": {
+    "added": 1,
+    "failed": 0,
+    "parsed": 36,
+    "skipped": 34,
+    "status": "ok",
+    "text": "parsed=36 +1 ~1 =34 failed=0",
+    "updated": 1
+   },
+   "code": 200
+  },
+  "alias": {
+   "body": {
+    "added": 36,
+    "failed": 0,
+    "parsed": 36,
+    "skipped": 0,
+    "status": "ok",
+    "text": "parsed=36 +36 ~0 =0 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "anon_mid": {
+   "body": {
+    "error": "animelayer: page 2 is still served anonymously (/auth/login/) after a fresh login: not authorized",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "bare_host": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 36,
+    "skipped": 36,
+    "status": "ok",
+    "text": "parsed=36 +0 ~0 =36 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "config_anon_mid": {
+   "body": {
+    "error": "animelayer: page 2 is still served anonymously (/auth/login/) after a fresh login: not authorized",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "config_cookie": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 36,
+    "skipped": 36,
+    "status": "ok",
+    "text": "parsed=36 +0 ~0 =36 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "config_dead": {
+   "body": {
+    "error": "animelayer: session cookie is not authorized: not authorized: replace the cookie in init.yaml",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "cooldown": {
+   "body": {
+    "error": "animelayer: login cooldown, retry in \u003cd\u003e",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "disabled": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 0,
+    "skipped": 0,
+    "status": "disabled",
+    "text": "parsed=0 +0 ~0 =0 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "expired": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 35,
+    "skipped": 35,
+    "status": "ok",
+    "text": "parsed=35 +0 ~0 =35 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "first": {
+   "body": {
+    "added": 35,
+    "failed": 0,
+    "parsed": 35,
+    "skipped": 0,
+    "status": "ok",
+    "text": "parsed=35 +35 ~0 =0 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "folded": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 36,
+    "skipped": 36,
+    "status": "ok",
+    "text": "parsed=36 +0 ~0 =36 failed=0",
+    "updated": 0
+   },
+   "code": 200
+  },
+  "gated": {
+   "body": {
+    "error": "animelayer: session cookie is not authorized: not authorized",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "login_reject": {
+   "body": {
+    "error": "animelayer: login POST returned 200 without layer_hash/layer_id cookies",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "maint_p1": {
+   "body": {
+    "error": "animelayer: session cookie is not authorized: not authorized: a freshly issued cookie was still served the anonymous catalog",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "maint_p2": {
+   "body": {
+    "error": "animelayer: page 2 returned 61 bytes that are not a catalog page (https://HOST/torrents/anime/?page=2)",
+    "status": "error"
+   },
+   "code": 500
+  },
+  "missing": {
+   "body": {
+    "error": "animelayer: no cookie and no login credentials configured: not authorized",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "no_host": {
+   "body": {
+    "error": "animelayer: cookie check failed: animelayer: host is not configured",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "nopass": {
+   "body": {
+    "error": "animelayer: no cookie and no login credentials configured: not authorized",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "outage": {
+   "body": {
+    "error": "animelayer: page 2 returned 0 bytes that are not a catalog page (https://HOST/torrents/anime/?page=2)",
+    "status": "error"
+   },
+   "code": 500
+  },
+  "partial": {
+   "body": {
+    "error": "animelayer: login POST returned 302 without layer_hash/layer_id cookies",
+    "status": "work_login"
+   },
+   "code": 500
+  },
+  "renamed": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 35,
+    "skipped": 34,
+    "status": "ok",
+    "text": "parsed=35 +0 ~1 =34 failed=0",
+    "updated": 1
+   },
+   "code": 200
+  },
+  "saved": {
+   "body": {
+    "added": 0,
+    "failed": 0,
+    "parsed": 35,
+    "skipped": 34,
+    "status": "ok",
+    "text": "parsed=35 +0 ~1 =34 failed=0",
+    "updated": 1
+   },
+   "code": 200
+  },
+  "second": {
+   "body": {
+    "added": 16,
+    "failed": 4,
+    "parsed": 57,
+    "skipped": 1,
+    "status": "ok",
+    "text": "parsed=57 +16 ~36 =1 failed=4",
+    "updated": 36
+   },
+   "code": 200
+  }
+ },
+ "requests": {
+  "after_gate": {
+   "download": 1,
+   "listing": 2,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "alias": {
+   "download": 36,
+   "listing": 2,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "anon_mid": {
+   "download": 0,
+   "listing": 4,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "bare_host": {
+   "download": 0,
+   "listing": 2,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "config_anon_mid": {
+   "download": 0,
+   "listing": 3,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "config_cookie": {
+   "download": 0,
+   "listing": 2,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "config_dead": {
+   "download": 0,
+   "listing": 1,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "cooldown": {
+   "download": 0,
+   "listing": 0,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "disabled": {
+   "download": 0,
+   "listing": 0,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "expired": {
+   "download": 0,
+   "listing": 3,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "first": {
+   "download": 35,
+   "listing": 2,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "folded": {
+   "download": 0,
+   "listing": 2,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "gated": {
+   "download": 1,
+   "listing": 2,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "login_reject": {
+   "download": 0,
+   "listing": 0,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "maint_p1": {
+   "download": 0,
+   "listing": 2,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "maint_p2": {
+   "download": 0,
+   "listing": 3,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "missing": {
+   "download": 0,
+   "listing": 0,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "no_host": {
+   "download": 0,
+   "listing": 0,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "nopass": {
+   "download": 0,
+   "listing": 0,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "outage": {
+   "download": 0,
+   "listing": 3,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "partial": {
+   "download": 0,
+   "listing": 0,
+   "login": 1,
+   "other": 0,
+   "topic": 0
+  },
+  "renamed": {
+   "download": 1,
+   "listing": 2,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "saved": {
+   "download": 0,
+   "listing": 2,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  },
+  "second": {
+   "download": 20,
+   "listing": 4,
+   "login": 0,
+   "other": 0,
+   "topic": 0
+  }
+ },
+ "saved": {
+  "first": "layer_hash=h2;layer_id=7;PHPSESSID=s2",
+  "folded": "layer_hash=h7;layer_id=7",
+  "gated": "",
+  "reject": ""
+ },
+ "savedHeaders": {
+  "download": {
+   "Accept": "application/x-bittorrent,application/octet-stream,*/*",
+   "Content-Type": "",
+   "Cookie": "layer_hash=h2;layer_id=7;PHPSESSID=s2",
+   "Referer": "https://HOST/torrent/a01/",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  },
+  "listing": {
+   "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+   "Content-Type": "",
+   "Cookie": "layer_hash=h2;layer_id=7;PHPSESSID=s2",
+   "Referer": "",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  }
+ }
+}

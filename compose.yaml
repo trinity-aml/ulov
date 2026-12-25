@@ -1,0 +1,15 @@
+services:
+  ulov:
+    image: ghcr.io/trinity-aml/ulov:latest
+    build: .
+    restart: unless-stopped
+    # При остановке Ulov закрывает браузер и пишет базу на диск.
+    stop_grace_period: 120s
+    ports:
+      - 9117:9117
+    environment:
+      # По местной полуночи считаются «сегодня» и расписание.
+      TZ: Europe/Moscow
+    # init.yaml, crontab и Data/. Каталог должен принадлежать пользователю 1000.
+    volumes:
+      - ./data:/data

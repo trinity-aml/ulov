@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><title>Карточки — LostFilm.TV</title></head><body>
+<a class="new-movie" href="%HOST%/series/new_movie/" title="Новый &amp; Сериал / New Movie / 1 сезон 2 серия [2021, 1080p]">
+ <div class="date">21.01.2021</div><div class="title">1 сезон 2 серия &amp; бонус</div>
+</a>
+<!-- Повтор с тем же URL попадает в общий dedupe. -->
+<a class="new-movie" href="/series/new_movie/" title="Новый сериал">
+ <div class="date">21.01.2021</div><div class="title">1 сезон 2 серия</div>
+</a>
+<!-- Невалидная дата даёт Go-время "сейчас"; дата без совпадения на page 2 пропускается. -->
+<a class="new-movie" href="/series/bad_date/" title="Неверная дата"><div class="date">31.02.2021</div><div class="title">3 сезон 4 серия</div></a>
+<a class="new-movie" href="/series/no_date_card/" title="Без даты"><div class="title">5 сезон 6 серия</div></a>
+<a class="new-movie" href="/series/no_title_card/" title=""><div class="date">22.01.2021</div><div class="empty"></div></a>
+<!-- Повтор адреса: у первой карточки имя совпадает с оригиналом без учёта регистра (нет русского имени), и dedupe берёт вторую. -->
+<a class="new-movie" href="/series/dup_ru/" title="Dup Ru"><div class="date">24.01.2021</div><div class="title">1 сезон 3 серия</div></a>
+<a class="new-movie" href="/series/dup_ru/" title="Дубль Ру"><div class="date">24.01.2021</div><div class="title">1 сезон 3 серия</div></a>
+<!-- title из пробелов: имя — firstNonEmpty(…, " lead ") с обрезкой пробелов, оригинал — как есть. -->
+<a class="new-movie" href="/series/_lead_/" title="  "><div class="date">23.01.2021</div><div class="title">2 сезон 1 серия</div></a>
+</body></html>

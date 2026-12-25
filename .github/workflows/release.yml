@@ -1,0 +1,202 @@
+name: Release
+
+# Релиз выпускает тег версии. Запуск вручную выпускает уже существующий тег — так
+# же чинится релиз, упавший на полпути. Тегов здесь ничто не создаёт.
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+*'
+      - 'v[0-9]+.[0-9]+.[0-9]+*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Существующий тег, например 1.0.0. Пусто — тег, выбранный выше.'
+        required: false
+        type: string
+      draft:
+        description: 'Черновик (посмотреть до публикации)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Два прогона не публикуют один тег одновременно.
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  resolve:
+    name: Resolve tag
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+      sha: ${{ steps.tag.outputs.sha }}
+      version: ${{ steps.tag.outputs.version }}
+      prerelease: ${{ steps.tag.outputs.prerelease }}
+    steps:
+      # В неполном клоне нет тегов.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # Входные данные — через окружение: имя тега, вставленное в скрипт,
+      # выполнилось бы как код.
+      - id: tag
+        name: Find the tag
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+
+          tag=$INPUT_TAG
+          if [[ -z $tag ]]; then
+              [[ $REF_TYPE == tag ]] || fail "no tag given: select one instead of the branch $REF_NAME, or enter its name"
+              tag=$REF_NAME
+          fi
+          [[ $tag =~ ^v?[0-9]+\.[0-9]+\.[0-9]+ ]] || fail "'$tag' is not a version"
+          sha=$(git rev-parse -q --verify "refs/tags/$tag^{commit}") ||
+              fail "tag '$tag' does not exist; create and push it first"
+
+          version=${tag#v}
+          package=$(git show "$sha:Cargo.toml" | awk -F'"' '/^version = / { print $2; exit }')
+          [[ $package == "$version" ]] || echo "::warning::Cargo.toml says $package, the tag $version"
+          # Предварительная версия — с дефисом: 1.0.0-rc1.
+          prerelease=false
+          [[ $tag != *-* ]] || prerelease=true
+
+          {
+              echo "tag=$tag"
+              echo "sha=$sha"
+              echo "version=$version"
+              echo "prerelease=$prerelease"
+          } | tee -a "$GITHUB_OUTPUT"
+
+  # Коммит тега, а не ветка, с которой запущен прогон.
+  verify:
+    name: Verify
+    needs: resolve
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: ${{ needs.resolve.outputs.sha }}
+      version: ${{ needs.resolve.outputs.version }}
+
+  release:
+    name: Publish
+    needs: [resolve, verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ needs.resolve.outputs.tag }}
+    steps:
+      # Файлы установки кладутся в релиз рядом с бинарниками.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.resolve.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: ulov-*
+          path: dist
+          merge-multiple: true
+      - name: Check the version
+        env:
+          VERSION: ${{ needs.resolve.outputs.version }}
+        run: |
+          set -euo pipefail
+          chmod +x dist/ulov-linux-amd64
+          found=$(dist/ulov-linux-amd64 --version)
+          echo "$found"
+          [[ $found == "ulov $VERSION ("* ]] || { echo "::error::expected version $VERSION"; exit 1; }
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PRERELEASE: ${{ needs.resolve.outputs.prerelease }}
+          DRAFT: ${{ inputs.draft }}
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum ulov-* > SHA256SUMS && cat SHA256SUMS)
+          cp crontab init.yaml.example ulov.service dist/
+
+          flags=()
+          [[ $PRERELEASE != true ]] || flags+=(--prerelease)
+          [[ $DRAFT != true ]] || flags+=(--draft)
+          # Повторный прогон заменяет файлы готового релиза.
+          if gh release view "$TAG" > /dev/null 2>&1; then
+              gh release upload "$TAG" dist/* --clobber
+          else
+              gh release create "$TAG" dist/* --verify-tag --title "$TAG" --generate-notes "${flags[@]}"
+          fi
+          gh release view "$TAG" --json url --jq .url
+
+  # Образ для каждой архитектуры собирается на своей машине, затем общий тег.
+  image:
+    name: Image ${{ matrix.arch }}
+    needs: [resolve, verify]
+    if: ${{ !inputs.draft }}
+    strategy:
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}:${{ needs.resolve.outputs.version }}-${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.resolve.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ulov-linux-${{ matrix.arch }}
+          path: dist
+      - name: Build
+        run: docker build --build-arg SOURCE=prebuilt -t "$IMAGE" .
+      - name: Test
+        run: .github/smoke-image.sh "$IMAGE"
+      - name: Push
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          docker login ghcr.io -u "$ACTOR" --password-stdin <<< "$GH_TOKEN"
+          docker push "$IMAGE"
+
+  manifest:
+    name: Publish the image
+    needs: [resolve, image]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      packages: write
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}
+      VERSION: ${{ needs.resolve.outputs.version }}
+      PRERELEASE: ${{ needs.resolve.outputs.prerelease }}
+      GH_TOKEN: ${{ github.token }}
+      ACTOR: ${{ github.actor }}
+    steps:
+      - run: |
+          set -euo pipefail
+          docker login ghcr.io -u "$ACTOR" --password-stdin <<< "$GH_TOKEN"
+          tags=(-t "$IMAGE:$VERSION")
+          [[ $PRERELEASE == true ]] || tags+=(-t "$IMAGE:latest")
+          docker buildx imagetools create "${tags[@]}" "$IMAGE:$VERSION-amd64" "$IMAGE:$VERSION-arm64"
+          docker buildx imagetools inspect "$IMAGE:$VERSION"

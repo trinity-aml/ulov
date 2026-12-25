@@ -1,0 +1,318 @@
+---
+listenip: "127.0.0.1"
+listenport: 9119
+apikey: ""
+devkey: ""
+
+fdbPathLevels: 2
+mergeduplicates: true
+mergenumduplicates: true
+
+scheduler: false
+schedulerfile: crontab
+log: false
+logParsers: false
+logFdb: false
+logFdbRetentionDays: 7
+logFdbMaxSizeMb: 0
+logFdbMaxFiles: 0
+
+openstats: true
+opensync: true
+opensync_v1: false
+web: true
+
+timeStatsUpdate: 90
+timeSync: 60
+timeSyncSpidr: 60
+
+syncapi: ""
+syncsport: true
+syncspidr: true
+synctrackers:
+  - Rutor
+  - Kinozal
+disable_trackers:
+  - Mazepa
+  - Bitru
+
+maxreadfile: 200
+memlimit: 0
+gcpercent: 50
+
+tracks: false
+tracksmod: 0
+tracksdelay: 20000
+trackslog: false
+tracksatempt: 5
+trackscategory: jacred
+tracksinterval:
+  task0: 10
+  task1: 20
+tsuri:
+  - "http://a:8090"
+  - "http://b:8090"
+
+evercache:
+  enable: false
+  validHour: 3
+  maxOpenWriteTask: 10
+  dropCacheTake: 5
+
+torznab:
+  enable: false
+  enrichTitles: true
+
+flaresolverr_go:
+  max_concurrent_solves: 1
+  headless: false
+  browser_backend: cloakbrowser
+  browser_path: ""
+  driver_path: /opt/driver
+  chrome_version: "146"
+
+Rutor:
+  host: "https://rutor.info"
+  alias: rutor-alias
+  cookie: "a=1; b=2#3"
+  fetchmode: flaresolverr
+  useragent: Mozilla/5.0 (X11; Linux x86_64) Chrome/146.0.0.0
+  insecureSkipVerify: true
+  useproxy: true
+  parseDelay: 1234
+  log: true
+  login:
+    u: "user#1"
+    p: "p@ss # word"
+
+Megapeer:
+  host: "https://megapeer.vip"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+TorrentBy:
+  host: "https://torrent.by"
+  insecureSkipVerify: true
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Kinozal:
+  host: "https://kinozal.guru"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+NNMClub:
+  host: "https://nnmclub.to"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Bitru:
+  host: "https://bitru.org"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Toloka:
+  host: "https://toloka.to"
+  useproxy: false
+  parseDelay: 42
+  log: false
+  login:
+    u: tolokauser
+    p: tolokapass
+
+Mazepa:
+  host: "https://mazepa.to"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Rutracker:
+  host: "https://rutracker.org"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Selezen:
+  host: "https://use.selezen.club"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Lostfilm:
+  host: "https://www.lostfilm.tv"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Animelayer:
+  host: "https://animelayer.ru"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Anidub:
+  host: "https://tr.anidub.com"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Aniliberty:
+  host: "https://kinozal.example"
+  useproxy: false
+  parseDelay: 500
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Knaben:
+  host: "https://api.knaben.org"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Anistar:
+  host: "https://anistar.org"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Anifilm:
+  host: "https://anifilm.pro"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Leproduction:
+  host: "https://www.le-production.tv"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Korsars:
+  host: "https://korsars.pro"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Ultradox:
+  host: "https://ultradox.vip"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Viruseproject:
+  host: "https://viruseproject.tv"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Anibelka:
+  host: "https://anibelka.com"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+SubsPlease:
+  host: "https://subsplease.org"
+  useproxy: false
+  parseDelay: 1000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+Rudub:
+  host: "https://rudub.world"
+  useproxy: false
+  parseDelay: 7000
+  log: false
+  login:
+    u: ""
+    p: ""
+
+globalproxy:
+  - pattern: \.onion
+    useAuth: true
+    BypassOnLocal: true
+    username: "us#er"
+    password: pw
+    list:
+      - "socks5://127.0.0.1:9050"
+      - "socks5://127.0.0.1:9051"
+  - pattern: rutracker
+    useAuth: false
+    BypassOnLocal: false
+    username: ""
+    password: ""
+    list:
+      []
+  - pattern: ""
+    useAuth: false
+    BypassOnLocal: false
+    username: ""
+    password: ""
+    list:
+      - "http://p:1"

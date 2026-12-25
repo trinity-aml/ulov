@@ -1,0 +1,32 @@
+[package]
+name = "ulov-fetch"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Исходящие запросы к трекерам: TLS-отпечаток Chrome, куки, обход Cloudflare через flaresolverr-go"
+
+[dependencies]
+bytes = "1"
+crc32fast = "1"
+flate2 = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+ulov-config = { path = "../config" }
+ulov-filedb = { path = "../filedb" }
+libc = "0.2"
+regex = "1.13.2"
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = "0.10"
+tar = "0.4"
+tokio = { version = "1.54.2", features = ["rt", "sync", "time", "macros", "fs", "process", "io-util", "net"] }
+tracing = "0.1"
+url = "2.5.8"
+wreq = { version = "0.16.5", features = ["gzip", "brotli", "deflate", "socks", "stream", "json", "cookies"] }
+wreq-util = "0.2.1"
+
+[dev-dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+tempfile = "3"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net"] }
+tracing-subscriber = "0.3"

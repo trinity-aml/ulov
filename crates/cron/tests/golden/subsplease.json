@@ -1,0 +1,1474 @@
+{
+ "accept": {
+  "index": "text/html,application/xhtml+xml,*/*;q=0.8",
+  "latest": "application/json",
+  "schedule": "application/json",
+  "show_api": "application/json",
+  "show_page": "text/html,application/xhtml+xml,*/*;q=0.8"
+ },
+ "buckets": {
+  "243seiinkoukoudanshivolleybu:243seiinkoukoudanshivolleybu": {
+   "http://HOST/shows/link-click-s3/?ep=01-12\u0026res=1080": {
+    "_sn": "243seiinkoukoudanshivolleybu",
+    "_so": "243seiinkoukoudanshivolleybu",
+    "createTime": "2021-04-02T03:06:15Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:NK2ZXH7NDLZYVW2U2CBECPSPSTJQ6472\u0026dn=%5BSubsPlease%5D%202.43%20-%20Seiin%20Koukou%20Danshi%20Volley-bu%20%2801-12%29%20%281080p%29%20%5BBatch%5D\u0026xl=16444053233\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "originalname": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "quality": 1080,
+    "sid": 1,
+    "size": 16438987325,
+    "sizeName": "15.31 GB",
+    "title": "[SubsPlease] 2.43 - Seiin Koukou Danshi Volley-bu - 01-12 (1080p) [Batch]",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/link-click-s3/?ep=01-12\u0026res=1080",
+    "videotype": "sdr"
+   },
+   "http://HOST/shows/link-click-s3/?ep=10\u0026res=1080": {
+    "_sn": "243seiinkoukoudanshivolleybu",
+    "_so": "243seiinkoukoudanshivolleybu",
+    "createTime": "2021-03-11T17:28:58Z",
+    "magnet": "magnet:?xt=urn:btih:Y4VUH4WWYN6FDPDXVQFPFCXH27FWGRNX\u0026dn=%5BSubsPlease%5D%202.43%20-%20Seiin%20Koukou%20Danshi%20Volley-bu%20-%2010%20%281080p%29%20%5BF0B3968D%5D.mkv\u0026xl=1373655671\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "originalname": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "quality": 1080,
+    "sid": 1,
+    "size": 1374389534,
+    "sizeName": "1.28 GB",
+    "title": "[SubsPlease] 2.43 - Seiin Koukou Danshi Volley-bu - 10 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/link-click-s3/?ep=10\u0026res=1080",
+    "videotype": "sdr"
+   },
+   "http://HOST/shows/link-click-s3/?ep=11\u0026res=1080": {
+    "_sn": "243seiinkoukoudanshivolleybu",
+    "_so": "243seiinkoukoudanshivolleybu",
+    "createTime": "2021-03-18T17:27:15Z",
+    "magnet": "magnet:?xt=urn:btih:HKJURZOTYI7H2FVRN6MMYS5OYX4X7FBT\u0026dn=%5BSubsPlease%5D%202.43%20-%20Seiin%20Koukou%20Danshi%20Volley-bu%20-%2011%20%281080p%29%20%5B03312241%5D.mkv\u0026xl=1374686080\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "originalname": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "quality": 1080,
+    "sid": 1,
+    "size": 1374389534,
+    "sizeName": "1.28 GB",
+    "title": "[SubsPlease] 2.43 - Seiin Koukou Danshi Volley-bu - 11 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/link-click-s3/?ep=11\u0026res=1080",
+    "videotype": "sdr"
+   },
+   "http://HOST/shows/link-click-s3/?ep=12\u0026res=1080": {
+    "_sn": "243seiinkoukoudanshivolleybu",
+    "_so": "243seiinkoukoudanshivolleybu",
+    "createTime": "2021-03-25T18:47:52Z",
+    "magnet": "magnet:?xt=urn:btih:3CFQSA3HPWNQEELLHWP7DI6QUJACZAKF\u0026dn=%5BSubsPlease%5D%202.43%20-%20Seiin%20Koukou%20Danshi%20Volley-bu%20-%2012%20%281080p%29%20%5BA6FAA11B%5D.mkv\u0026xl=1374858190\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "originalname": "2.43 - Seiin Koukou Danshi Volley-bu",
+    "quality": 1080,
+    "sid": 1,
+    "size": 1374389534,
+    "sizeName": "1.28 GB",
+    "title": "[SubsPlease] 2.43 - Seiin Koukou Danshi Volley-bu - 12 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/link-click-s3/?ep=12\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "goldenmutable:goldenmutable": {
+   "http://HOST/shows/golden-mutable/?ep=01\u0026res=1080": {
+    "_sn": "goldenmutable",
+    "_so": "goldenmutable",
+    "createTime": "2026-09-10T17:32:07Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333333\u0026dn=1080p\u0026xl=3221225473",
+    "name": "Golden Mutable",
+    "originalname": "Golden Mutable",
+    "quality": 1080,
+    "sid": 1,
+    "size": 3221225472,
+    "sizeName": "3.00 GB",
+    "title": "[SubsPlease] Golden Mutable - 01 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/golden-mutable/?ep=01\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "goldenstable:goldenstable": {
+   "http://HOST/shows/golden-stable/?ep=01\u0026res=1080": {
+    "_sn": "goldenstable",
+    "_so": "goldenstable",
+    "createTime": "2026-09-10T17:32:07Z",
+    "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111\u0026dn=1080p\u0026xl=2147483648",
+    "name": "Golden Stable",
+    "originalname": "Golden Stable",
+    "quality": 1080,
+    "sid": 1,
+    "size": 2147483648,
+    "sizeName": "2.00 GB",
+    "title": "[SubsPlease] Golden Stable - 01 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/golden-stable/?ep=01\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "hellmodes2:hellmodes2": {
+   "http://HOST/shows/hell-mode-s2/?ep=13\u0026res=1080": {
+    "_sn": "hellmodes2",
+    "_so": "hellmodes2",
+    "createTime": "2026-09-25T16:38:34Z",
+    "magnet": "magnet:?xt=urn:btih:ETD2DCOPMACNW3YZML52YP2LCKCD7X2I\u0026dn=%5BSubsPlease%5D%20Hell%20Mode%20S2%20-%2013%20%281080p%29%20%5B35AEEB80%5D.mkv\u0026xl=970888815\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "Hell Mode S2",
+    "originalname": "Hell Mode S2",
+    "quality": 1080,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "size": 970887004,
+    "sizeName": "925.91 Mb",
+    "title": "[SubsPlease] Hell Mode S2 - 13 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/hell-mode-s2/?ep=13\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "korekaiteshine:korekaiteshine": {
+   "http://HOST/shows/kore-kaite-shine/?ep=12\u0026res=1080": {
+    "_sn": "korekaiteshine",
+    "_so": "korekaiteshine",
+    "createTime": "2026-09-25T15:37:01Z",
+    "magnet": "magnet:?xt=urn:btih:NSVD73KXR2YGYSS4HHI2KHUMBVTIMCZE\u0026dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2012%20%281080p%29%20%5BB84E98D8%5D.mkv\u0026xl=1405037329\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "Kore Kaite Shine",
+    "originalname": "Kore Kaite Shine",
+    "quality": 1080,
+    "sid": 1,
+    "size": 1406601789,
+    "sizeName": "1.31 GB",
+    "title": "[SubsPlease] Kore Kaite Shine - 12 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/kore-kaite-shine/?ep=12\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "linkclicks3:linkclicks3": {
+   "http://HOST/shows/link-click-s3/?ep=08\u0026res=1080": {
+    "_sn": "linkclicks3",
+    "_so": "linkclicks3",
+    "createTime": "2026-09-25T03:02:55Z",
+    "magnet": "magnet:?xt=urn:btih:U6K4AAE2TYP3P24A26PJD7RTEMYSLSGI\u0026dn=%5BSubsPlease%5D%20Link%20Click%20S3%20-%2008%20%281080p%29%20%5BFE7080C1%5D.mkv\u0026xl=1424579162\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "Link Click S3",
+    "originalname": "Link Click S3",
+    "quality": 1080,
+    "seasons": [
+     3
+    ],
+    "sid": 1,
+    "size": 1428076625,
+    "sizeName": "1.33 GB",
+    "title": "[SubsPlease] Link Click S3 - 08 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/link-click-s3/?ep=08\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "nigejouzunowakagimis2:nigejouzunowakagimis2": {
+   "http://HOST/shows/nige-jouzu-no-wakagimi-s2/?ep=11\u0026res=1080": {
+    "_sn": "nigejouzunowakagimis2",
+    "_so": "nigejouzunowakagimis2",
+    "createTime": "2026-09-25T16:02:07Z",
+    "magnet": "magnet:?xt=urn:btih:INII42WHW7HJU45ZT7OGQZDVRHL727BR\u0026dn=%5BSubsPlease%5D%20Nige%20Jouzu%20no%20Wakagimi%20S2%20-%2011%20%281080p%29%20%5BF9B7ADC0%5D.mkv\u0026xl=1448674941\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "Nige Jouzu no Wakagimi S2",
+    "originalname": "Nige Jouzu no Wakagimi S2",
+    "quality": 1080,
+    "seasons": [
+     2
+    ],
+    "sid": 1,
+    "size": 1449551462,
+    "sizeName": "1.35 GB",
+    "title": "[SubsPlease] Nige Jouzu no Wakagimi S2 - 11 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/nige-jouzu-no-wakagimi-s2/?ep=11\u0026res=1080",
+    "videotype": "sdr"
+   }
+  },
+  "tenseishitaraslimedattakens4:tenseishitaraslimedattakens4": {
+   "http://HOST/shows/tensei-shitara-slime-datta-ken-s4/?ep=24\u0026res=1080": {
+    "_sn": "tenseishitaraslimedattakens4",
+    "_so": "tenseishitaraslimedattakens4",
+    "createTime": "2026-09-25T15:01:48Z",
+    "magnet": "magnet:?xt=urn:btih:GEVXQY4HC72J44FD4Y3ISVEUVDNKS3W5\u0026dn=%5BSubsPlease%5D%20Tensei%20Shitara%20Slime%20Datta%20Ken%20S4%20-%2024%20%281080p%29%20%5BAA94BC1F%5D.mkv\u0026xl=1462491876\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce\u0026tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    "name": "Tensei Shitara Slime Datta Ken S4",
+    "originalname": "Tensei Shitara Slime Datta Ken S4",
+    "quality": 1080,
+    "seasons": [
+     4
+    ],
+    "sid": 1,
+    "size": 1460288880,
+    "sizeName": "1.36 GB",
+    "title": "[SubsPlease] Tensei Shitara Slime Datta Ken S4 - 24 (1080p)",
+    "trackerName": "subsplease",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/shows/tensei-shitara-slime-datta-ken-s4/?ep=24\u0026res=1080",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "files": {
+  "parse_default": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_empty_page": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_first_404": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_first_http": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_first_limit": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_first_malformed": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_late_http": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_late_malformed": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_max": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parse_pages": {
+   "temp/subsplease_shows.json": "\u003cmissing\u003e"
+  },
+  "parseshows_api_http": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "schedulePrioritySlugs": [
+     "api-error"
+    ],
+    "shows": {
+     "api-error": {
+      "sid": "9100"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_api_limit": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "schedulePrioritySlugs": [
+     "rate-limited"
+    ],
+    "shows": {
+     "rate-limited": {
+      "sid": "9101"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_continue": {
+   "temp/subsplease_shows.json": {
+    "cursor": 55,
+    "schedulePrioritySlugs": [
+     "link-click-s3",
+     "tensei-shitara-slime-datta-ken-s4",
+     "kore-kaite-shine",
+     "nige-jouzu-no-wakagimi-s2",
+     "hell-mode-s2",
+     "uchi-no-otouto-domo-ga-sumimasen",
+     "liar-game",
+     "rilakkuma",
+     "honzuki-no-gekokujou-s4",
+     "kaijuu-8-gou-narumi-no-heijitsu",
+     "detective-conan",
+     "mairimashita-iruma-kun-s4",
+     "yasei-no-last-boss-ga-arawareta",
+     "grow-up-show-himawari-no-circus-dan",
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+     "meitantei-precure",
+     "digimon-beatbreak",
+     "lets-go-kaiki-gumi",
+     "seihantai-na-kimi-to-boku",
+     "mushoku-tensei-s3",
+     "tensei-kizoku-kantei-skill-de-nariagaru",
+     "one-piece",
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+     "kimi-ga-shinu-made-koi-wo-shitai",
+     "sora-wa-akai-kawa-no-hotori",
+     "clevatess-s2",
+     "re-zero-kara-hajimeru-isekai-seikatsu",
+     "toukutsu-ou"
+    ],
+    "shows": {
+     "100-man-no-inochi-no-ue-ni-ore-wa-tatte-iru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "16bit-sensation-another-layer": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "2-43-seiin-koukou-danshi-volley-bu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "2-5-jigen-no-ririsa": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "29-sai-dokushin-chuuken-boukensha-no-nichijou": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "30-sai-made-doutei-dato-mahoutsukai-ni-nareru-rashii": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "4-nin-wa-sorezore-uso-wo-tsuku": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "7th-time-loop": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "86-eighty-six": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a3-season-autumn-winter": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "clevatess-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "detective-conan": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "digimon-beatbreak": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-00": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-01": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-02": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-03": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-04": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-05": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-06": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-07": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-08": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-09": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-10": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-11": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-12": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-13": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-14": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-15": {},
+     "golden-catalog-16": {},
+     "golden-catalog-17": {},
+     "golden-catalog-18": {},
+     "golden-catalog-19": {},
+     "grow-up-show-himawari-no-circus-dan": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "hell-mode-s2": {
+      "sid": "9002"
+     },
+     "honzuki-no-gekokujou-s4": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kaijuu-8-gou-narumi-no-heijitsu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kimi-ga-shinu-made-koi-wo-shitai": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kore-kaite-shine": {},
+     "lets-go-kaiki-gumi": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "liar-game": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "link-click-s3": {
+      "batchCount": 1,
+      "episodeCount": 3,
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "96",
+      "title": "2.43 - Seiin Koukou Danshi Volley-bu"
+     },
+     "mairimashita-iruma-kun-s4": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "meitantei-precure": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "mushoku-tensei-s3": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "nige-jouzu-no-wakagimi-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "9001"
+     },
+     "one-piece": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "re-zero-kara-hajimeru-isekai-seikatsu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "rilakkuma": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "seihantai-na-kimi-to-boku": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "sora-wa-akai-kawa-no-hotori": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tensei-kizoku-kantei-skill-de-nariagaru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tensei-shitara-slime-datta-ken-s4": {},
+     "toukutsu-ou": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "uchi-no-otouto-domo-ga-sumimasen": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "yasei-no-last-boss-ga-arawareta": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_cursor_beyond": {
+   "temp/subsplease_shows.json": {
+    "cursor": 1,
+    "schedulePrioritySlugs": [
+     "link-click-s3",
+     "tensei-shitara-slime-datta-ken-s4",
+     "kore-kaite-shine",
+     "nige-jouzu-no-wakagimi-s2",
+     "hell-mode-s2",
+     "uchi-no-otouto-domo-ga-sumimasen",
+     "liar-game",
+     "rilakkuma",
+     "honzuki-no-gekokujou-s4",
+     "kaijuu-8-gou-narumi-no-heijitsu",
+     "detective-conan",
+     "mairimashita-iruma-kun-s4",
+     "yasei-no-last-boss-ga-arawareta",
+     "grow-up-show-himawari-no-circus-dan",
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+     "meitantei-precure",
+     "digimon-beatbreak",
+     "lets-go-kaiki-gumi",
+     "seihantai-na-kimi-to-boku",
+     "mushoku-tensei-s3",
+     "tensei-kizoku-kantei-skill-de-nariagaru",
+     "one-piece",
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+     "kimi-ga-shinu-made-koi-wo-shitai",
+     "sora-wa-akai-kawa-no-hotori",
+     "clevatess-s2",
+     "re-zero-kara-hajimeru-isekai-seikatsu",
+     "toukutsu-ou"
+    ],
+    "shows": {
+     "100-man-no-inochi-no-ue-ni-ore-wa-tatte-iru": {},
+     "16bit-sensation-another-layer": {},
+     "2-43-seiin-koukou-danshi-volley-bu": {},
+     "2-5-jigen-no-ririsa": {},
+     "29-sai-dokushin-chuuken-boukensha-no-nichijou": {},
+     "30-sai-made-doutei-dato-mahoutsukai-ni-nareru-rashii": {},
+     "4-nin-wa-sorezore-uso-wo-tsuku": {},
+     "7th-time-loop": {},
+     "86-eighty-six": {},
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized": {},
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized-s2": {},
+     "a3-season-autumn-winter": {},
+     "clevatess-s2": {},
+     "detective-conan": {},
+     "digimon-beatbreak": {},
+     "golden-catalog-00": {},
+     "golden-catalog-01": {},
+     "golden-catalog-02": {},
+     "golden-catalog-03": {},
+     "golden-catalog-04": {},
+     "golden-catalog-05": {},
+     "golden-catalog-06": {},
+     "golden-catalog-07": {},
+     "golden-catalog-08": {},
+     "golden-catalog-09": {},
+     "golden-catalog-10": {},
+     "golden-catalog-11": {},
+     "golden-catalog-12": {},
+     "golden-catalog-13": {},
+     "golden-catalog-14": {},
+     "golden-catalog-15": {},
+     "golden-catalog-16": {},
+     "golden-catalog-17": {},
+     "golden-catalog-18": {},
+     "golden-catalog-19": {},
+     "grow-up-show-himawari-no-circus-dan": {},
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai": {},
+     "hell-mode-s2": {},
+     "honzuki-no-gekokujou-s4": {},
+     "kaijuu-8-gou-narumi-no-heijitsu": {},
+     "kimi-ga-shinu-made-koi-wo-shitai": {},
+     "kore-kaite-shine": {},
+     "lets-go-kaiki-gumi": {},
+     "liar-game": {},
+     "link-click-s3": {
+      "batchCount": 1,
+      "episodeCount": 3,
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "96",
+      "title": "2.43 - Seiin Koukou Danshi Volley-bu"
+     },
+     "mairimashita-iruma-kun-s4": {},
+     "meitantei-precure": {},
+     "mushoku-tensei-s3": {},
+     "nige-jouzu-no-wakagimi-s2": {},
+     "one-piece": {},
+     "re-zero-kara-hajimeru-isekai-seikatsu": {},
+     "rilakkuma": {},
+     "seihantai-na-kimi-to-boku": {},
+     "sora-wa-akai-kawa-no-hotori": {},
+     "tensei-kizoku-kantei-skill-de-nariagaru": {},
+     "tensei-shitara-slime-datta-ken-s4": {},
+     "toukutsu-ou": {},
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru": {},
+     "uchi-no-otouto-domo-ga-sumimasen": {},
+     "yasei-no-last-boss-ga-arawareta": {}
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_default": {
+   "temp/subsplease_shows.json": {
+    "cursor": 50,
+    "schedulePrioritySlugs": [
+     "link-click-s3",
+     "tensei-shitara-slime-datta-ken-s4",
+     "kore-kaite-shine",
+     "nige-jouzu-no-wakagimi-s2",
+     "hell-mode-s2",
+     "uchi-no-otouto-domo-ga-sumimasen",
+     "liar-game",
+     "rilakkuma",
+     "honzuki-no-gekokujou-s4",
+     "kaijuu-8-gou-narumi-no-heijitsu",
+     "detective-conan",
+     "mairimashita-iruma-kun-s4",
+     "yasei-no-last-boss-ga-arawareta",
+     "grow-up-show-himawari-no-circus-dan",
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+     "meitantei-precure",
+     "digimon-beatbreak",
+     "lets-go-kaiki-gumi",
+     "seihantai-na-kimi-to-boku",
+     "mushoku-tensei-s3",
+     "tensei-kizoku-kantei-skill-de-nariagaru",
+     "one-piece",
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+     "kimi-ga-shinu-made-koi-wo-shitai",
+     "sora-wa-akai-kawa-no-hotori",
+     "clevatess-s2",
+     "re-zero-kara-hajimeru-isekai-seikatsu",
+     "toukutsu-ou"
+    ],
+    "shows": {
+     "100-man-no-inochi-no-ue-ni-ore-wa-tatte-iru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "16bit-sensation-another-layer": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "2-43-seiin-koukou-danshi-volley-bu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "2-5-jigen-no-ririsa": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "29-sai-dokushin-chuuken-boukensha-no-nichijou": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "30-sai-made-doutei-dato-mahoutsukai-ni-nareru-rashii": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "4-nin-wa-sorezore-uso-wo-tsuku": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "7th-time-loop": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "86-eighty-six": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "a3-season-autumn-winter": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "clevatess-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "detective-conan": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "digimon-beatbreak": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-00": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-01": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-02": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-03": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-04": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-05": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-06": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-07": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-08": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-09": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "golden-catalog-10": {},
+     "golden-catalog-11": {},
+     "golden-catalog-12": {},
+     "golden-catalog-13": {},
+     "golden-catalog-14": {},
+     "golden-catalog-15": {},
+     "golden-catalog-16": {},
+     "golden-catalog-17": {},
+     "golden-catalog-18": {},
+     "golden-catalog-19": {},
+     "grow-up-show-himawari-no-circus-dan": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "hell-mode-s2": {
+      "sid": "9002"
+     },
+     "honzuki-no-gekokujou-s4": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kaijuu-8-gou-narumi-no-heijitsu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kimi-ga-shinu-made-koi-wo-shitai": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "kore-kaite-shine": {},
+     "lets-go-kaiki-gumi": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "liar-game": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "link-click-s3": {
+      "batchCount": 1,
+      "episodeCount": 3,
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "96",
+      "title": "2.43 - Seiin Koukou Danshi Volley-bu"
+     },
+     "mairimashita-iruma-kun-s4": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "meitantei-precure": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "mushoku-tensei-s3": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "nige-jouzu-no-wakagimi-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "9001"
+     },
+     "one-piece": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "re-zero-kara-hajimeru-isekai-seikatsu": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "rilakkuma": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "seihantai-na-kimi-to-boku": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "sora-wa-akai-kawa-no-hotori": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tensei-kizoku-kantei-skill-de-nariagaru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tensei-shitara-slime-datta-ken-s4": {},
+     "toukutsu-ou": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "uchi-no-otouto-domo-ga-sumimasen": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     },
+     "yasei-no-last-boss-ga-arawareta": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_empty_catalog": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "schedulePrioritySlugs": [
+     "rate-limited"
+    ],
+    "shows": {
+     "rate-limited": {
+      "sid": "9101"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_index_http": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "shows": {
+     "catalog-only": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_no_sid": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "schedulePrioritySlugs": [
+     "no-sid"
+    ],
+    "shows": {
+     "no-sid": {}
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_reset": {
+   "temp/subsplease_shows.json": {
+    "cursor": 4,
+    "schedulePrioritySlugs": [
+     "link-click-s3",
+     "tensei-shitara-slime-datta-ken-s4",
+     "kore-kaite-shine",
+     "nige-jouzu-no-wakagimi-s2",
+     "hell-mode-s2",
+     "uchi-no-otouto-domo-ga-sumimasen",
+     "liar-game",
+     "rilakkuma",
+     "honzuki-no-gekokujou-s4",
+     "kaijuu-8-gou-narumi-no-heijitsu",
+     "detective-conan",
+     "mairimashita-iruma-kun-s4",
+     "yasei-no-last-boss-ga-arawareta",
+     "grow-up-show-himawari-no-circus-dan",
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+     "meitantei-precure",
+     "digimon-beatbreak",
+     "lets-go-kaiki-gumi",
+     "seihantai-na-kimi-to-boku",
+     "mushoku-tensei-s3",
+     "tensei-kizoku-kantei-skill-de-nariagaru",
+     "one-piece",
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+     "kimi-ga-shinu-made-koi-wo-shitai",
+     "sora-wa-akai-kawa-no-hotori",
+     "clevatess-s2",
+     "re-zero-kara-hajimeru-isekai-seikatsu",
+     "toukutsu-ou"
+    ],
+    "shows": {
+     "100-man-no-inochi-no-ue-ni-ore-wa-tatte-iru": {},
+     "16bit-sensation-another-layer": {},
+     "2-43-seiin-koukou-danshi-volley-bu": {},
+     "2-5-jigen-no-ririsa": {},
+     "29-sai-dokushin-chuuken-boukensha-no-nichijou": {},
+     "30-sai-made-doutei-dato-mahoutsukai-ni-nareru-rashii": {},
+     "4-nin-wa-sorezore-uso-wo-tsuku": {},
+     "7th-time-loop": {},
+     "86-eighty-six": {},
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized": {},
+     "a-herbivorous-dragon-of-5000-years-gets-unfairly-villainized-s2": {},
+     "a3-season-autumn-winter": {},
+     "clevatess-s2": {},
+     "detective-conan": {},
+     "digimon-beatbreak": {},
+     "golden-catalog-00": {},
+     "golden-catalog-01": {},
+     "golden-catalog-02": {},
+     "golden-catalog-03": {},
+     "golden-catalog-04": {},
+     "golden-catalog-05": {},
+     "golden-catalog-06": {},
+     "golden-catalog-07": {},
+     "golden-catalog-08": {},
+     "golden-catalog-09": {},
+     "golden-catalog-10": {},
+     "golden-catalog-11": {},
+     "golden-catalog-12": {},
+     "golden-catalog-13": {},
+     "golden-catalog-14": {},
+     "golden-catalog-15": {},
+     "golden-catalog-16": {},
+     "golden-catalog-17": {},
+     "golden-catalog-18": {},
+     "golden-catalog-19": {},
+     "grow-up-show-himawari-no-circus-dan": {},
+     "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai": {},
+     "hell-mode-s2": {
+      "sid": "9002"
+     },
+     "honzuki-no-gekokujou-s4": {},
+     "kaijuu-8-gou-narumi-no-heijitsu": {},
+     "kimi-ga-shinu-made-koi-wo-shitai": {},
+     "kore-kaite-shine": {},
+     "lets-go-kaiki-gumi": {},
+     "liar-game": {},
+     "link-click-s3": {
+      "batchCount": 1,
+      "episodeCount": 3,
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "96",
+      "title": "2.43 - Seiin Koukou Danshi Volley-bu"
+     },
+     "mairimashita-iruma-kun-s4": {},
+     "meitantei-precure": {},
+     "mushoku-tensei-s3": {},
+     "nige-jouzu-no-wakagimi-s2": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "9001"
+     },
+     "one-piece": {},
+     "re-zero-kara-hajimeru-isekai-seikatsu": {},
+     "rilakkuma": {},
+     "seihantai-na-kimi-to-boku": {},
+     "sora-wa-akai-kawa-no-hotori": {},
+     "tensei-kizoku-kantei-skill-de-nariagaru": {},
+     "tensei-shitara-slime-datta-ken-s4": {},
+     "toukutsu-ou": {},
+     "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru": {},
+     "uchi-no-otouto-domo-ga-sumimasen": {},
+     "yasei-no-last-boss-ga-arawareta": {}
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  },
+  "parseshows_schedule_http": {
+   "temp/subsplease_shows.json": {
+    "cursor": 0,
+    "shows": {
+     "catalog-only": {
+      "lastFetched": "\u003cnow\u003e",
+      "sid": "3000"
+     }
+    },
+    "updatedAt": "\u003cnow\u003e"
+   }
+  }
+ },
+ "parse_default": {
+  "added": 7,
+  "failed": 0,
+  "fetched": 14,
+  "skipped": 7,
+  "status": "ok",
+  "text": "fetched=14 +7 ~0 =7 failed=0",
+  "updated": 0
+ },
+ "parse_empty_page": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 7,
+  "skipped": 7,
+  "status": "ok",
+  "text": "fetched=7 +0 ~0 =7 failed=0",
+  "updated": 0
+ },
+ "parse_first_404": {
+  "error": "subsplease: latest page 0: http 404",
+  "status": "error"
+ },
+ "parse_first_http": {
+  "error": "subsplease: latest page 0: http 503",
+  "status": "error"
+ },
+ "parse_first_limit": {
+  "error": "subsplease: latest page 0: subsplease: api answered limit_reached",
+  "status": "rate_limited"
+ },
+ "parse_first_malformed": {
+  "error": "subsplease: latest page 0: decode latest: \u003cdecode error\u003e",
+  "status": "error"
+ },
+ "parse_late_http": {
+  "added": 0,
+  "failed": 1,
+  "fetched": 7,
+  "skipped": 7,
+  "status": "ok",
+  "text": "fetched=7 +0 ~0 =7 failed=1",
+  "updated": 0
+ },
+ "parse_late_malformed": {
+  "added": 0,
+  "failed": 1,
+  "fetched": 7,
+  "skipped": 7,
+  "status": "ok",
+  "text": "fetched=7 +0 ~0 =7 failed=1",
+  "updated": 0
+ },
+ "parse_max": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 350,
+  "skipped": 350,
+  "status": "ok",
+  "text": "fetched=350 +0 ~0 =350 failed=0",
+  "updated": 0
+ },
+ "parse_pages": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 21,
+  "skipped": 20,
+  "status": "ok",
+  "text": "fetched=21 +0 ~1 =20 failed=0",
+  "updated": 1
+ },
+ "parseshows_api_http": {
+  "added": 0,
+  "failed": 1,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=1",
+  "updated": 0
+ },
+ "parseshows_api_limit": {
+  "added": 0,
+  "failed": 1,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "rate_limited",
+  "text": "fetched=0 +0 ~0 =0 failed=1",
+  "updated": 0
+ },
+ "parseshows_continue": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "parseshows_cursor_beyond": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 4,
+  "skipped": 3,
+  "status": "ok",
+  "text": "fetched=4 +0 ~1 =3 failed=0",
+  "updated": 1
+ },
+ "parseshows_default": {
+  "added": 4,
+  "failed": 3,
+  "fetched": 4,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=4 +4 ~0 =0 failed=3",
+  "updated": 0
+ },
+ "parseshows_empty_catalog": {
+  "error": "subsplease: neither the schedule nor the catalogue yielded a show",
+  "status": "error"
+ },
+ "parseshows_index_http": {
+  "error": "subsplease: show index: http 503",
+  "status": "error"
+ },
+ "parseshows_no_sid": {
+  "added": 0,
+  "failed": 1,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=1",
+  "updated": 0
+ },
+ "parseshows_reset": {
+  "added": 0,
+  "failed": 3,
+  "fetched": 4,
+  "skipped": 3,
+  "status": "ok",
+  "text": "fetched=4 +0 ~1 =3 failed=3",
+  "updated": 1
+ },
+ "parseshows_schedule_http": {
+  "added": 0,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "requests": {
+  "parse_default": {
+   "index": 0,
+   "latest": 2,
+   "latest_pages": [
+    "0",
+    "1"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_empty_page": {
+   "index": 0,
+   "latest": 2,
+   "latest_pages": [
+    "0",
+    "1"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_first_404": {
+   "index": 0,
+   "latest": 1,
+   "latest_pages": [
+    "0"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_first_http": {
+   "index": 0,
+   "latest": 1,
+   "latest_pages": [
+    "0"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_first_limit": {
+   "index": 0,
+   "latest": 1,
+   "latest_pages": [
+    "0"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_first_malformed": {
+   "index": 0,
+   "latest": 1,
+   "latest_pages": [
+    "0"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_late_http": {
+   "index": 0,
+   "latest": 2,
+   "latest_pages": [
+    "0",
+    "1"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_late_malformed": {
+   "index": 0,
+   "latest": 2,
+   "latest_pages": [
+    "0",
+    "1"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_max": {
+   "index": 0,
+   "latest": 50,
+   "latest_pages": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parse_pages": {
+   "index": 0,
+   "latest": 3,
+   "latest_pages": [
+    "0",
+    "1",
+    "2"
+   ],
+   "schedule": 0,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parseshows_api_http": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 1,
+   "show_page": 1
+  },
+  "parseshows_api_limit": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 1,
+   "show_page": 1
+  },
+  "parseshows_continue": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 5,
+   "show_page": 5
+  },
+  "parseshows_cursor_beyond": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 1,
+   "show_page": 1
+  },
+  "parseshows_default": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 48,
+   "show_page": 49
+  },
+  "parseshows_empty_catalog": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parseshows_index_http": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 0,
+   "show_page": 0
+  },
+  "parseshows_no_sid": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 0,
+   "show_page": 1
+  },
+  "parseshows_reset": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 3,
+   "show_page": 4
+  },
+  "parseshows_schedule_http": {
+   "index": 1,
+   "latest": 0,
+   "latest_pages": [],
+   "schedule": 1,
+   "show_api": 1,
+   "show_page": 1
+  }
+ }
+}

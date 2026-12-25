@@ -1,0 +1,1431 @@
+{
+ "broken": {
+  "code": 500,
+  "error": "filedb: WORK/fdb/53/4e75a64e09712240d3c72d31cd161c is not readable as gzip: read WORK/fdb/53/4e75a64e09712240d3c72d31cd161c: is a directory",
+  "status": "error"
+ },
+ "buckets": {
+  "бездаты:nodate": {
+   "http://HOST/anime_tv/1005-bez-daty.html": {
+    "_sn": "бездаты",
+    "_so": "nodate",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:5555555555555555555555555555555555555555\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Без даты",
+    "originalname": "No Date",
+    "quality": 480,
+    "sid": 1,
+    "size": 512000,
+    "sizeName": "500 KB",
+    "title": "Без даты / No Date",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1005-bez-daty.html",
+    "videotype": "sdr"
+   }
+  },
+  "безслеша:noslash": {
+   "http://HOST/anime_tv/1035-bez-slesha.html": {
+    "_sn": "безслеша",
+    "_so": "noslash",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1035103510351035103510351035103510351035\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Без слеша",
+    "originalname": "No Slash",
+    "quality": 480,
+    "sid": 1,
+    "title": "Без слеша / No Slash",
+    "trackerName": "anidub",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1035-bez-slesha.html",
+    "videotype": "sdr"
+   }
+  },
+  "вторая:second": {
+   "http://HOST/anime_tv/2004-vtoraya.html": {
+    "_sn": "вторая",
+    "_so": "second",
+    "createTime": "2022-06-02T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2004200420042004200420042004200420042004\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Вторая",
+    "originalname": "Second",
+    "quality": 480,
+    "sid": 1,
+    "size": 3221225472,
+    "sizeName": "3 GB",
+    "title": "Вторая / Second",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/2004-vtoraya.html",
+    "videotype": "sdr"
+   }
+  },
+  "вчера:yesterday": {
+   "http://HOST/anime_tv/2005-vchera.html": {
+    "_sn": "вчера",
+    "_so": "yesterday",
+    "createTime": "\u003cyesterday\u003e",
+    "magnet": "magnet:?xt=urn:btih:2005200520052005200520052005200520052005\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Вчера",
+    "originalname": "Yesterday",
+    "quality": 480,
+    "sid": 1,
+    "title": "Вчера / Yesterday",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/2005-vchera.html",
+    "videotype": "sdr"
+   }
+  },
+  "годноль:yearzero": {
+   "http://HOST/anime_tv/1011-god0.html": {
+    "_sn": "годноль",
+    "_so": "yearzero",
+    "createTime": "2021-01-01 00:00:00",
+    "magnet": "magnet:?xt=urn:btih:1101101101101101101101101101101101101101\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Год ноль",
+    "originalname": "Year Zero",
+    "quality": 480,
+    "sid": 1,
+    "title": "Год ноль / Year Zero",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "2020-01-01 10:00:00",
+    "url": "http://HOST/anime_tv/1011-god0.html",
+    "videotype": "sdr"
+   }
+  },
+  "двагода:twoyears": {
+   "http://HOST/anime_tv/1026-dva-goda.html": {
+    "_sn": "двагода",
+    "_so": "twoyears",
+    "createTime": "2020-01-04T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2626262626262626262626262626262626262626\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Два года",
+    "originalname": "Two Years",
+    "quality": 480,
+    "sid": 1,
+    "size": 0,
+    "sizeName": "1.5 ПБ",
+    "title": "Два года / Two Years",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1026-dva-goda.html",
+    "videotype": "sdr"
+   }
+  },
+  "двойной:doublenbsp": {
+   "http://HOST/anime_tv/1031-dvojnoj.html": {
+    "_sn": "двойной",
+    "_so": "doublenbsp",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1031103110311031103110311031103110311031\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Двойной",
+    "originalname": "Double Nbsp",
+    "quality": 480,
+    "sid": 1,
+    "title": "Двойной / Double Nbsp",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1031-dvojnoj.html",
+    "videotype": "sdr"
+   }
+  },
+  "дефис:hyphen": {
+   "http://HOST/anime-movie/1036-defis.html": {
+    "_sn": "дефис",
+    "_so": "hyphen",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1036103610361036103610361036103610361036\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Дефис",
+    "originalname": "Hyphen",
+    "quality": 480,
+    "sid": 1,
+    "title": "Дефис / Hyphen",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime-movie/1036-defis.html",
+    "videotype": "sdr"
+   }
+  },
+  "дорамако:dramaco": {
+   "http://HOST/dorama/1004-dorama.html": {
+    "_sn": "дорамако",
+    "_so": "dramaco",
+    "createTime": "2021-03-05T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444444\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Дорама \u0026 Ко",
+    "originalname": "Drama \u0026 Co",
+    "quality": 480,
+    "relased": 1901,
+    "sid": 1,
+    "title": "Дорама \u0026 Ко / Drama \u0026 Co [01-16]",
+    "trackerName": "anidub",
+    "types": [
+     "dorama"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/dorama/1004-dorama.html",
+    "videotype": "sdr"
+   }
+  },
+  "дубль:double": {
+   "http://HOST/anime_tv/1040-dubl.html": {
+    "_sn": "дубль",
+    "_so": "double",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:1040104010401040104010401040104010401040\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Дубль",
+    "originalname": "Double",
+    "quality": 480,
+    "sid": 1,
+    "title": "Дубль / Double [TV]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1040-dubl.html",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime_tv/1041-dubl.html": {
+    "_sn": "дубль",
+    "_so": "double",
+    "createTime": "2015-05-05T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1041104110411041104110411041104110411041\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Дубль",
+    "originalname": "Double",
+    "quality": 480,
+    "sid": 1,
+    "title": "Дубль / Double [OVA]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1041-dubl.html",
+    "videotype": "sdr"
+   }
+  },
+  "заглавнаясхема:upperscheme": {
+   "HTTP://HOST/anime_tv/1034-zaglavnaya.html": {
+    "_sn": "заглавнаясхема",
+    "_so": "upperscheme",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1034103410341034103410341034103410341034\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Заглавная схема",
+    "originalname": "Upper Scheme",
+    "quality": 480,
+    "sid": 1,
+    "title": "Заглавная схема / Upper Scheme",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "HTTP://HOST/anime_tv/1034-zaglavnaya.html",
+    "videotype": "sdr"
+   }
+  },
+  "заглавные:capitals": {
+   "http://HOST/anime_tv/1018-zaglavnye.html": {
+    "_sn": "заглавные",
+    "_so": "capitals",
+    "createTime": "2020-01-02T00:00:00Z",
+    "magnet": "MAGNET:?XT=URN:BTIH:1818181818181818181818181818181818181818",
+    "name": "Заглавные",
+    "originalname": "Capitals",
+    "quality": 480,
+    "sid": 1,
+    "size": 1048576,
+    "sizeName": "1 мб",
+    "title": "Заглавные / Capitals",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1018-zaglavnye.html",
+    "videotype": "sdr"
+   }
+  },
+  "имя:имя": {
+   "http://HOST/anime_tv/1025-slash.html": {
+    "_sn": "имя",
+    "_so": "имя",
+    "createTime": "2018-02-02T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2525252525252525252525252525252525252525\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Имя",
+    "originalname": "Имя",
+    "pir": 0,
+    "quality": 480,
+    "sid": 1,
+    "title": "Имя / [x]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "garbage",
+    "url": "http://HOST/anime_tv/1025-slash.html",
+    "videotype": "sdr"
+   }
+  },
+  "наруто:naruto": {
+   "http://HOST/anime_tv/full/1001-naruto.html": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "2020-03-15T00:00:00Z",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:2111111111111111111111111111111111111111\u0026dn=naruto\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "quality": 480,
+    "relased": 2002,
+    "sid": 1,
+    "size": 3221225472,
+    "sizeName": "3 GB",
+    "title": "Наруто / Naruto [01-220 из 220]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/full/1001-naruto.html",
+    "videotype": "sdr"
+   }
+  },
+  "неразрывный:nbsp": {
+   "http://HOST/anime_tv/1030-nbsp.html": {
+    "_sn": "неразрывный",
+    "_so": "nbsp",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1030103010301030103010301030103010301030\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Неразрывный",
+    "originalname": "Nbsp",
+    "quality": 480,
+    "sid": 1,
+    "title": "Неразрывный / Nbsp",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1030-nbsp.html",
+    "videotype": "sdr"
+   }
+  },
+  "ова:ova": {
+   "http://HOST/anime-ova/1003-ova.html": {
+    "_sn": "ова",
+    "_so": "ova",
+    "createTime": "\u003cyesterday\u003e",
+    "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333333\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Ова",
+    "originalname": "OVA",
+    "quality": 480,
+    "relased": 2005,
+    "sid": 1,
+    "size": 2684354560,
+    "sizeName": "2.5 гб",
+    "title": "Ова / OVA [OVA 1-2]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "ova"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime-ova/1003-ova.html",
+    "videotype": "sdr"
+   }
+  },
+  "плохиебайты:badbytes": {
+   "http://HOST/anime_tv/1017-plohie.html": {
+    "_sn": "плохиебайты",
+    "_so": "badbytes",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1717171717171717171717171717171717171717\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Плохие ��� байты",
+    "originalname": "Bad Bytes",
+    "quality": 480,
+    "sid": 1,
+    "title": "Плохие ��� байты / Bad Bytes",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1017-plohie.html",
+    "videotype": "sdr"
+   }
+  },
+  "пробелы:spaces": {
+   "http://HOST/Anime_TV/1006-probely.html": {
+    "_sn": "пробелы",
+    "_so": "spaces",
+    "createTime": "2019-06-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666666\u0026dn=a b",
+    "name": "Пробелы",
+    "originalname": "Spaces",
+    "quality": 480,
+    "sid": 1,
+    "size": 1331.2,
+    "sizeName": "1.3 kb",
+    "title": "Пробелы / Spaces [TV]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/Anime_TV/1006-probely.html",
+    "videotype": "sdr"
+   }
+  },
+  "пробелывссылке:spacedlink": {
+   "http://HOST/anime_tv/1033-probely.html": {
+    "_sn": "пробелывссылке",
+    "_so": "spacedlink",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1033103310331033103310331033103310331033\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Пробелы в ссылке",
+    "originalname": "Spaced Link",
+    "quality": 480,
+    "sid": 1,
+    "title": "Пробелы в ссылке / Spaced Link",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1033-probely.html",
+    "videotype": "sdr"
+   }
+  },
+  "пустойразмер:emptysize": {
+   "http://HOST/anime_tv/1019-pustoj-razmer.html": {
+    "_sn": "пустойразмер",
+    "_so": "emptysize",
+    "createTime": "2020-01-03T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:1919191919191919191919191919191919191919\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Пустой размер",
+    "originalname": "Empty Size",
+    "quality": 480,
+    "sid": 1,
+    "title": "Пустой размер / Empty Size",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1019-pustoj-razmer.html",
+    "videotype": "sdr"
+   }
+  },
+  "строчный:inline": {
+   "http://HOST/anime_tv/2001-strochnyj.html": {
+    "_sn": "строчный",
+    "_so": "inline",
+    "createTime": "2022-06-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2001200120012001200120012001200120012001\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Строчный",
+    "originalname": "Inline",
+    "quality": 480,
+    "sid": 1,
+    "size": 4456448,
+    "sizeName": "4,25 МБ",
+    "title": "Строчный / Inline",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/2001-strochnyj.html",
+    "videotype": "sdr"
+   }
+  },
+  "схема:scheme": {
+   "http://HOST/anime_tv/1016-shema.html": {
+    "_sn": "схема",
+    "_so": "scheme",
+    "createTime": "2020-01-01T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:02424b7b1c46e898305485b31465a738bfacd4e8\u0026dn=anidub-1016.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Схема",
+    "originalname": "Scheme",
+    "quality": 480,
+    "sid": 1,
+    "size": 2199023255552,
+    "sizeName": "2 ТБ",
+    "title": "Схема / Scheme",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1016-shema.html",
+    "videotype": "sdr"
+   }
+  },
+  "теги:tags": {
+   "http://HOST/anime_tv/2006-zaglavnye-tegi.html": {
+    "_sn": "теги",
+    "_so": "tags",
+    "createTime": "2017-07-07T00:00:00Z",
+    "magnet": "magnet:?xt=urn:btih:2006200620062006200620062006200620062006\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Теги",
+    "originalname": "Tags",
+    "quality": 480,
+    "sid": 1,
+    "title": "Теги / Tags",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/2006-zaglavnye-tegi.html",
+    "videotype": "sdr"
+   }
+  },
+  "толькоимя:толькоимя": {
+   "http://HOST/anime_tv/1012-tolko.html": {
+    "_sn": "толькоимя",
+    "_so": "толькоимя",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:1212121212121212121212121212121212121212\u0026dn=x\u0026tr=udp%3A%2F%2Ft.example%3A80",
+    "name": "Только имя",
+    "originalname": "Только имя",
+    "quality": 480,
+    "sid": 1,
+    "title": "Только имя [TV-1]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_tv/1012-tolko.html",
+    "videotype": "sdr"
+   }
+  },
+  "фильм:themovie": {
+   "http://HOST/anime_movie/1002-film.html": {
+    "_sn": "фильм",
+    "_so": "themovie",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:757178c3c4e41fd3ca203dbbbe2d53fc593a202a\u0026dn=anidub-1002.mkv\u0026tr=http%3A%2F%2Ft%2Fannc\u0026tr=udp%3A%2F%2Fu.example%3A1",
+    "name": "Фильм",
+    "originalname": "The Movie",
+    "quality": 480,
+    "relased": 2019,
+    "sid": 1,
+    "size": 734003200,
+    "sizeName": "700 MB",
+    "title": "Фильм / The Movie [2019]",
+    "trackerName": "anidub",
+    "types": [
+     "anime",
+     "movie"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime_movie/1002-film.html",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "changed": {
+  "added": 1,
+  "code": 200,
+  "failed": 5,
+  "parsed": 28,
+  "skipped": 14,
+  "status": "ok",
+  "text": "parsed=28 +1 ~8 =14 failed=5",
+  "updated": 8
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "conf",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "disabled": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "disabled",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "first": {
+  "added": 21,
+  "code": 200,
+  "failed": 6,
+  "parsed": 28,
+  "skipped": 1,
+  "status": "ok",
+  "text": "parsed=28 +21 ~0 =1 failed=6",
+  "updated": 0
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "index": {
+  "бездаты:nodate": "\u003cnow\u003e",
+  "безслеша:noslash": "\u003cnow\u003e",
+  "вторая:second": "\u003cnow\u003e",
+  "вчера:yesterday": "\u003cnow\u003e",
+  "годноль:yearzero": "\u003cnow\u003e",
+  "двагода:twoyears": "\u003cnow\u003e",
+  "двойной:doublenbsp": "\u003cnow\u003e",
+  "дефис:hyphen": "\u003cnow\u003e",
+  "дорамако:dramaco": "\u003cnow\u003e",
+  "дубль:double": "\u003cnow\u003e",
+  "заглавнаясхема:upperscheme": "\u003cnow\u003e",
+  "заглавные:capitals": "\u003cnow\u003e",
+  "имя:имя": "2018-02-02T00:00:00Z",
+  "наруто:naruto": "\u003cnow\u003e",
+  "неразрывный:nbsp": "\u003cnow\u003e",
+  "ова:ova": "\u003cnow\u003e",
+  "плохиебайты:badbytes": "\u003cnow\u003e",
+  "пробелы:spaces": "\u003cnow\u003e",
+  "пробелывссылке:spacedlink": "\u003cnow\u003e",
+  "пустойразмер:emptysize": "\u003cnow\u003e",
+  "строчный:inline": "\u003cnow\u003e",
+  "схема:scheme": "\u003cnow\u003e",
+  "теги:tags": "\u003cnow\u003e",
+  "толькоимя:толькоимя": "\u003cnow\u003e",
+  "фильм:themovie": "\u003cnow\u003e"
+ },
+ "log": [
+  "added   | HTTP://HOST/anime_tv/1034-zaglavnaya.html | Заглавная схема / Upper Scheme",
+  "added   | http://HOST/Anime_TV/1006-probely.html | Пробелы / Spaces [TV]",
+  "added   | http://HOST/anime-movie/1036-defis.html | Дефис / Hyphen",
+  "added   | http://HOST/anime-ova/1003-ova.html | Ова / OVA [OVA 1-2]",
+  "added   | http://HOST/anime_movie/1002-film.html | Фильм / The Movie [2019]",
+  "added   | http://HOST/anime_tv/1005-bez-daty.html | Без даты / No Date",
+  "added   | http://HOST/anime_tv/1011-god0.html | Год ноль / Year Zero",
+  "added   | http://HOST/anime_tv/1012-tolko.html | Только имя [TV-1]",
+  "added   | http://HOST/anime_tv/1016-shema.html | Схема / Scheme",
+  "added   | http://HOST/anime_tv/1017-plohie.html | Плохие ��� байты / Bad Bytes",
+  "added   | http://HOST/anime_tv/1018-zaglavnye.html | Заглавные / Capitals",
+  "added   | http://HOST/anime_tv/1019-pustoj-razmer.html | Пустой размер / Empty Size",
+  "added   | http://HOST/anime_tv/1025-slash.html | Имя / [x]",
+  "added   | http://HOST/anime_tv/1026-dva-goda.html | Два года / Two Years",
+  "added   | http://HOST/anime_tv/1030-nbsp.html | Неразрывный / Nbsp",
+  "added   | http://HOST/anime_tv/1031-dvojnoj.html | Двойной / Double Nbsp",
+  "added   | http://HOST/anime_tv/1033-probely.html | Пробелы в ссылке / Spaced Link",
+  "added   | http://HOST/anime_tv/1035-bez-slesha.html | Без слеша / No Slash",
+  "added   | http://HOST/anime_tv/1040-dubl.html | Дубль / Double [TV]",
+  "added   | http://HOST/anime_tv/1041-dubl.html | Дубль / Double [OVA]",
+  "added   | http://HOST/anime_tv/2001-strochnyj.html | Строчный / Inline",
+  "added   | http://HOST/anime_tv/2004-vtoraya.html | Вторая / Second",
+  "added   | http://HOST/anime_tv/2005-vchera.html | Вчера / Yesterday",
+  "added   | http://HOST/anime_tv/2006-zaglavnye-tegi.html | Теги / Tags",
+  "added   | http://HOST/anime_tv/5001-svezhaya.html | Свежая / Fresh",
+  "added   | http://HOST/anime_tv/full/1001-naruto.html | Наруто / Naruto [01-220 из 220]",
+  "added   | http://HOST/dorama/1004-dorama.html | Дорама \u0026 Ко / Drama \u0026 Co [01-16]",
+  "failed  | http://HOST/anime_tv/1014-net-torrenta.html | Нет торрента / No Torrent",
+  "failed  | http://HOST/anime_tv/1014-net-torrenta.html | Нет торрента / No Torrent",
+  "failed  | http://HOST/anime_tv/1014-net-torrenta.html | Нет торрента / No Torrent",
+  "failed  | http://HOST/anime_tv/1015-html-vmesto.html | HTML вместо / HTML Instead",
+  "failed  | http://HOST/anime_tv/1015-html-vmesto.html | HTML вместо / HTML Instead",
+  "failed  | http://HOST/anime_tv/1015-html-vmesto.html | HTML вместо / HTML Instead",
+  "failed  | http://HOST/anime_tv/1028-otvet-300.html | Ответ 300 / Multiple",
+  "failed  | http://HOST/anime_tv/1028-otvet-300.html | Ответ 300 / Multiple",
+  "failed  | http://HOST/anime_tv/1028-otvet-300.html | Ответ 300 / Multiple",
+  "failed  | http://HOST/anime_tv/1029-torrent-500.html | Торрент 500 / Torrent 500",
+  "failed  | http://HOST/anime_tv/1029-torrent-500.html | Торрент 500 / Torrent 500",
+  "failed  | http://HOST/anime_tv/1029-torrent-500.html | Торрент 500 / Torrent 500",
+  "failed  | http://HOST/dorama/1004-dorama.html | Дорама \u0026 Ко / Drama \u0026 Co [01-16]",
+  "failed  | http://HOST/dorama/1004-dorama.html | Дорама \u0026 Ко / Drama \u0026 Co [01-16]",
+  "updated | http://HOST/anime-ova/1003-ova.html | Ова / OVA [OVA 1-2]",
+  "updated | http://HOST/anime-ova/1003-ova.html | Ова / OVA [OVA 1-2]",
+  "updated | http://HOST/anime_movie/1002-film.html | Фильм / The Movie [2019]",
+  "updated | http://HOST/anime_movie/1002-film.html | Фильм / The Movie [2019]",
+  "updated | http://HOST/anime_tv/1005-bez-daty.html | Без даты / No Date",
+  "updated | http://HOST/anime_tv/1005-bez-daty.html | Без даты / No Date",
+  "updated | http://HOST/anime_tv/1011-god0.html | Год ноль / Year Zero",
+  "updated | http://HOST/anime_tv/1012-tolko.html | Только имя [TV-1]",
+  "updated | http://HOST/anime_tv/1012-tolko.html | Только имя [TV-1]",
+  "updated | http://HOST/anime_tv/1025-slash.html | Имя / [x]",
+  "updated | http://HOST/anime_tv/1040-dubl.html | Дубль / Double [TV]",
+  "updated | http://HOST/anime_tv/1040-dubl.html | Дубль / Double [TV]",
+  "updated | http://HOST/anime_tv/full/1001-naruto.html | Наруто / Naruto [01-220 из 220]"
+ ],
+ "range": {
+  "added": 4,
+  "code": 200,
+  "failed": 0,
+  "parsed": 4,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=4 +4 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "refused": {
+  "code": 500,
+  "error": "Get \"http://127.0.0.1:1\": dial tcp 127.0.0.1:1: connect: connection refused",
+  "status": "error"
+ },
+ "repeat": {
+  "added": 0,
+  "code": 200,
+  "failed": 6,
+  "parsed": 28,
+  "skipped": 17,
+  "status": "ok",
+  "text": "parsed=28 +0 ~5 =17 failed=6",
+  "updated": 5
+ },
+ "requests": {
+  "broken": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/5/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/5001-svezhaya.html"
+   }
+  ],
+  "changed": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/full/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_movie/1002-film.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1002"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-ova/1003-ova.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorama/1004-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1005-bez-daty.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/Anime_TV/1006-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1011-god0.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1012-tolko.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1025-slash.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1014-net-torrenta.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1014"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1015-html-vmesto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1015"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1016-shema.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1016"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1017-plohie.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1018-zaglavnye.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1019-pustoj-razmer.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1026-dva-goda.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1028-otvet-300.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1029-torrent-500.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1029"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1030-nbsp.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1031-dvojnoj.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1033-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1034-zaglavnaya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1035-bez-slesha.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-movie/1036-defis.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1040-dubl.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1041-dubl.html"
+   }
+  ],
+  "first": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/full/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_movie/1002-film.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1002"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-ova/1003-ova.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorama/1004-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1005-bez-daty.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/Anime_TV/1006-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1011-god0.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1012-tolko.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1025-slash.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1014-net-torrenta.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1014"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1015-html-vmesto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1015"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1016-shema.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1016"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1017-plohie.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1018-zaglavnye.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1019-pustoj-razmer.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1026-dva-goda.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1028-otvet-300.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1029-torrent-500.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1029"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1030-nbsp.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1031-dvojnoj.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1033-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1034-zaglavnaya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1035-bez-slesha.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-movie/1036-defis.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1040-dubl.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1041-dubl.html"
+   }
+  ],
+  "held": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/3/"
+   }
+  ],
+  "range": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/2/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/2001-strochnyj.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/2004-vtoraya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/2005-vchera.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/2006-zaglavnye-tegi.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/3/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/4/"
+   }
+  ],
+  "repeat": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/full/1001-naruto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_movie/1002-film.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1002"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-ova/1003-ova.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/dorama/1004-dorama.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1005-bez-daty.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/Anime_TV/1006-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1011-god0.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1012-tolko.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1025-slash.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1014-net-torrenta.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1014"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1015-html-vmesto.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1015"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1016-shema.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1016"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1017-plohie.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1018-zaglavnye.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1019-pustoj-razmer.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1026-dva-goda.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1028-otvet-300.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1029-torrent-500.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/engine/download.php?id=1029"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1030-nbsp.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1031-dvojnoj.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1033-probely.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1034-zaglavnaya.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1035-bez-slesha.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime-movie/1036-defis.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1040-dubl.html"
+   },
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/anime_tv/1041-dubl.html"
+   }
+  ],
+  "spaced": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/3/"
+   }
+  ],
+  "tail": [
+   {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "cookie": "",
+    "referer": "",
+    "uri": "/page/6/"
+   }
+  ]
+ },
+ "spaced": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "tail": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "parsed": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "parsed=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ }
+}

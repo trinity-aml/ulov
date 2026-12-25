@@ -1,0 +1,88 @@
+# Структура файла: заголовки, списки, вложенные блоки и странности автомата jacred-go.
+---
+listenip: "127.0.0.1"   # комментарий после значения
+listenport: 9118
+apikey:
+syncapi: ""
+synctrackers: []
+  - Rutor          # после встроенного [] элементы блока всё равно читаются
+  - "Kinozal"
+disable_trackers:
+  - Mazepa  # комментарий
+  - "Bitru"
+tsuri:
+  - http://a:8090
+  - "http://b:8090"   # b
+listenport: 9119
+
+evercache:   # блок
+  enable: false
+  validHour: 3
+  maxOpenWriteTask: 10
+  dropCacheTake: 5
+  unknownKey: 1
+
+torznab:
+  enable: false
+  enrichTitles: true
+
+tracksinterval:
+  task0: 10
+  task1: 20
+
+flaresolverr_go:
+  max_concurrent_solves: 1
+  headless: false
+  browser_backend: cloakbrowser
+  browser_path: ""
+  driver_path: "/opt/driver"
+  chrome_version: 146
+
+Rutor:
+  host: https://rutor.info
+  alias: rutor-alias
+  cookie: "a=1; b=2#3"
+  fetchmode: flaresolverr
+  useragent: "Mozilla/5.0 (X11; Linux x86_64) Chrome/146.0.0.0"
+  insecureSkipVerify: true
+  useproxy: true
+  reqMinute: 9
+  parseDelay: 1234
+  log: true
+  login:
+    u: user#1
+    p: "p@ss # word"
+  host2: ignored
+
+Anilibria:
+  host: "https://anilibria.example"
+  parseDelay: 500
+
+Kinozal:  # "кавычка в комментарии" — для Go это не заголовок
+  host: "https://kinozal.example"
+
+Toloka:
+  login:
+    u: tolokauser
+  parseDelay: 42
+    p: tolokapass
+
+UnknownSection:
+  host: nowhere
+  - item
+
+globalproxy:
+  - pattern: \.onion    # tor
+    useAuth: true
+    BypassOnLocal: true
+    username: us#er
+    password: "pw"
+    list:
+      - "socks5://127.0.0.1:9050"   # local
+      - socks5://127.0.0.1:9051
+  - pattern: "rutracker"
+    list:
+      []
+  -
+  - list: 
+      - http://p:1

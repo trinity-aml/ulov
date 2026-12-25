@@ -1,0 +1,17 @@
+globalproxy:
+  - pattern: one
+    username: u1
+    list:
+      - socks5://a
+      - socks5://b
+  - pattern: two
+    list:
+      - http://c
+Rutor:
+  host: https://rutor.example
+  login:
+    u: ru
+    p: rp
+tsuri:
+  - http://ts1
+  - http://ts2

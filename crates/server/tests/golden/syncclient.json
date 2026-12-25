@@ -1,0 +1,2234 @@
+[
+ {
+  "name": "v2",
+  "config": "synctrackers:\n  - rutor\n  - Kinozal\nsyncsport: false\n",
+  "syncapiPrefix": "  ",
+  "syncapiSuffix": "//  ",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"матрица:thematrix\",\"Value\":{\"fileTime\":133932528000000020,\"time\":\"2025-06-01T12:00:00Z\",\"torrents\":{\"\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица по url\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/byurl\"},\"http://kinozal.test/1\":{\"createTime\":\"2024-02-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":15,\"title\":\"Матрица (The Matrix) 1999\",\"trackerName\":\"KINOZAL\",\"types\":[\"movie\"],\"updateTime\":\"2024-02-01T00:00:00Z\",\"url\":\"http://kinozal.test/1\"},\"http://nnmclub.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица nnm\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://nnmclub.test/1\"},\"http://rutor.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":2,\"sid\":10,\"title\":\"Матрица / The Matrix (1999)\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/1\"},\"http://rutor.test/nil\":null,\"http://rutor.test/sp\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт\",\"trackerName\":\"rutor\",\"types\":[\"Sport\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp\"},\"http://rutor.test/sp2\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт строкой\",\"trackerName\":\"rutor\",\"types\":\"sport\",\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp2\"},\"http://x.test/notr\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица без трекера\",\"trackerName\":\"\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://x.test/notr\"}}}},{\"Key\":\"\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:01Z\",\"torrents\":{\"http://rutor.test/b1\":{\"createTime\":\"2019-08-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Пацаны\",\"originalname\":\"The Boys\",\"pir\":4,\"sid\":30,\"title\":\"Пацаны / The Boys\",\"trackerName\":\"rutor\",\"types\":[\"serial\"],\"updateTime\":\"2019-08-01T00:00:00Z\",\"url\":\"http://rutor.test/b1\"},\"http://rutor.test/t1\":{\"createTime\":\"\",\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":\"\",\"originalname\":\"\",\"pir\":0,\"sid\":3,\"title\":\"Только название\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"\",\"url\":\"http://rutor.test/t1\"},\"http://rutor.test/x\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"\",\"name\":\"\",\"originalname\":\"\",\"pir\":1,\"sid\":1,\"title\":\"\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"\"}}}},{\"Key\":\":\",\"Value\":{\"fileTime\":133932528000000100,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://rutor.test/d1\":{\"createTime\":\"2021-11-01T00:00:00+03:00\",\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Дюна\",\"originalname\":\"Dune\",\"pir\":7,\"sid\":50,\"title\":\"Дюна\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-01T00:00:00+03:00\",\"url\":\"http://rutor.test/d1\"},\"http://rutor.test/num\":{\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":5,\"pir\":1,\"sid\":1,\"title\":\"Имя числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-08T00:00:00Z\"},\"http://rutor.test/tz0\":{\"createTime\":\"2021-11-02T05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Безвремя\",\"originalname\":\"NoZone\",\"pir\":1,\"sid\":9007199254740993,\"title\":\"Безвремя\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-02T05:06:07\",\"url\":\"http://rutor.test/tz0\"},\"http://rutor.test/tzd\":{\"createTime\":\"2021-11-05\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Дата\",\"originalname\":\"DateOnly\",\"pir\":1,\"sid\":1,\"title\":\"Дата\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-05\",\"url\":\"http://rutor.test/tzd\"},\"http://rutor.test/tzf\":{\"createTime\":\"2021-11-03T05:06:07.25\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Дробь\",\"originalname\":\"Frac\",\"pir\":1,\"sid\":1,\"title\":\"Дробь\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-03T05:06:07.25\",\"url\":\"http://rutor.test/tzf\"},\"http://rutor.test/tzi\":{\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Числом\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":5,\"url\":\"http://rutor.test/tzi\"},\"http://rutor.test/tzn\":{\"createTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Гибрид\",\"originalname\":\"NanoZone\",\"pir\":1,\"sid\":1,\"title\":\"Гибрид\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"url\":\"http://rutor.test/tzn\"},\"http://rutor.test/tzs\":{\"createTime\":\"2021-11-04 05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Пробел\",\"originalname\":\"Space\",\"pir\":1,\"sid\":1,\"title\":\"Пробел\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-04 05:06:07\",\"url\":\"http://rutor.test/tzs\"},\"http://rutor.test/tzw\":{\"createTime\":\" 2021-11-07\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Пробелы\",\"originalname\":\"Spaces\",\"pir\":1,\"sid\":1,\"title\":\"Пробелы\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\" 2021-11-07\",\"url\":\"http://rutor.test/tzw\"},\"http://rutor.test/tzx\":{\"createTime\":\"2021-13-01\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Плохо\",\"originalname\":\"Bad\",\"pir\":1,\"sid\":1,\"title\":\"Плохо\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-13-01\",\"url\":\"http://rutor.test/tzx\"}}}},{\"Key\":\"число:num\",\"Value\":{\"fileTime\":133932528000000120,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://x.test/7\":{\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Число\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Трекер числом\",\"trackerName\":7,\"types\":[\"movie\"],\"updateTime\":\"2021-11-09T00:00:00Z\",\"url\":\"http://x.test/7\"}}}},{\"Key\":\"кошмары:kitchen\",\"Value\":{\"fileTime\":133932528000000140,\"time\":\"2025-06-01T12:00:03Z\",\"torrents\":{\"http://nnmclub.test/k\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:5555555555555555555555555555555555555551\",\"name\":\"Кошмары\",\"originalname\":\"Kitchen\",\"pir\":1,\"sid\":1,\"title\":\"Кошмары\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"http://nnmclub.test/k\"}}}},{\"Key\":\"наруто:naruto\",\"Value\":{\"fileTime\":638843760000000020,\"time\":\"2025-06-01T12:00:04Z\",\"torrents\":{\"\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто без адреса\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"\"},\"http://anidub.test/n\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:6666666666666666666666666666666666666661\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"http://anidub.test/n\"}}}}],\"countread\":6,\"nextread\":true,\"take\":2000}"
+   },
+   "/sync/fdb/torrents?time=133932528000000020&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"бегущий:blade\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:05Z\",\"torrents\":{\"http://rutor.test/br\":{\"createTime\":\"2018-03-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Бегущий\",\"originalname\":\"Blade\",\"pir\":1,\"sid\":11,\"title\":\"Бегущий\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2018-03-01T00:00:00Z\",\"url\":\"http://rutor.test/br\"}}}}],\"countread\":1,\"nextread\":false,\"take\":2000}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=133932528000000020&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "133932528000000060",
+   "starsync.txt": "133932528000000060"
+  },
+  "master": [
+   {
+    "key": "5:5",
+    "updateTime": "2021-11-08T00:00:00Z",
+    "fileTime": "132808032000000000"
+   },
+   {
+    "key": "бегущий:blade",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "безвремя:nozone",
+    "updateTime": "2021-11-02T05:06:07Z",
+    "fileTime": "132803031670000000"
+   },
+   {
+    "key": "гибрид:nanozone",
+    "updateTime": "2021-11-06T02:06:07.123456789Z",
+    "fileTime": "132806379671234567"
+   },
+   {
+    "key": "дата:dateonly",
+    "updateTime": "2021-11-05T00:00:00Z",
+    "fileTime": "132805440000000000"
+   },
+   {
+    "key": "дробь:frac",
+    "updateTime": "2021-11-03T05:06:07.25Z",
+    "fileTime": "132803895672500000"
+   },
+   {
+    "key": "дюна:dune",
+    "updateTime": "2021-10-31T21:00:00Z",
+    "fileTime": "132801876000000000"
+   },
+   {
+    "key": "матрица:thematrix",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "наруто:naruto",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пацаны:theboys",
+    "updateTime": "2019-08-01T00:00:00Z",
+    "fileTime": "132090912000000000"
+   },
+   {
+    "key": "плохо:bad",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пробел:space",
+    "updateTime": "2021-11-04T05:06:07Z",
+    "fileTime": "132804759670000000"
+   },
+   {
+    "key": "пробелы:spaces",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "тольконазвание:тольконазвание",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "числом:num",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "5:5": {
+    "http://rutor.test/num": {
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": 5,
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Имя числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-08T00:00:00Z",
+     "videotype": "sdr"
+    }
+   },
+   "бегущий:blade": {
+    "http://rutor.test/br": {
+     "createTime": "2018-03-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:7777777777777777777777777777777777777771",
+     "name": "Бегущий",
+     "originalname": "Blade",
+     "pir": 1,
+     "quality": 480,
+     "sid": 11,
+     "title": "Бегущий",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2018-03-01T00:00:00Z",
+     "url": "http://rutor.test/br",
+     "videotype": "sdr"
+    }
+   },
+   "безвремя:nozone": {
+    "http://rutor.test/tz0": {
+     "createTime": "2021-11-02T05:06:07",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Безвремя",
+     "originalname": "NoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 9007199254740992,
+     "title": "Безвремя",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-02T05:06:07",
+     "url": "http://rutor.test/tz0",
+     "videotype": "sdr"
+    }
+   },
+   "гибрид:nanozone": {
+    "http://rutor.test/tzn": {
+     "createTime": "2021-11-06T05:06:07.123456789+03:00",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Гибрид",
+     "originalname": "NanoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Гибрид",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-06T05:06:07.123456789+03:00",
+     "url": "http://rutor.test/tzn",
+     "videotype": "sdr"
+    }
+   },
+   "дата:dateonly": {
+    "http://rutor.test/tzd": {
+     "createTime": "2021-11-05",
+     "magnet": "magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1",
+     "name": "Дата",
+     "originalname": "DateOnly",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дата",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-05",
+     "url": "http://rutor.test/tzd",
+     "videotype": "sdr"
+    }
+   },
+   "дробь:frac": {
+    "http://rutor.test/tzf": {
+     "createTime": "2021-11-03T05:06:07.25",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Дробь",
+     "originalname": "Frac",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дробь",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-03T05:06:07.25",
+     "url": "http://rutor.test/tzf",
+     "videotype": "sdr"
+    }
+   },
+   "дюна:dune": {
+    "http://rutor.test/d1": {
+     "createTime": "2021-11-01T00:00:00+03:00",
+     "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444441",
+     "name": "Дюна",
+     "originalname": "Dune",
+     "pir": 7,
+     "quality": 480,
+     "sid": 50,
+     "title": "Дюна",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-01T00:00:00+03:00",
+     "url": "http://rutor.test/d1",
+     "videotype": "sdr"
+    }
+   },
+   "матрица:thematrix": {
+    "http://kinozal.test/1": {
+     "createTime": "2024-02-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 15,
+     "title": "Матрица (The Matrix) 1999",
+     "trackerName": "KINOZAL",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-02-01T00:00:00Z",
+     "url": "http://kinozal.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 2,
+     "quality": 480,
+     "sid": 10,
+     "title": "Матрица / The Matrix (1999)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/byurl": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица по url",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/byurl",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/nil": null,
+    "http://rutor.test/sp2": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица спорт строкой",
+     "trackerName": "rutor",
+     "types": "sport",
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/sp2",
+     "videotype": "sdr"
+    },
+    "http://x.test/notr": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица без трекера",
+     "trackerName": "",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://x.test/notr",
+     "videotype": "sdr"
+    }
+   },
+   "наруто:naruto": {
+    "http://anidub.test/n": {
+     "createTime": "2018-01-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666661",
+     "name": "Наруто",
+     "originalname": "Naruto",
+     "pir": 1,
+     "quality": 480,
+     "sid": 7,
+     "title": "Наруто",
+     "trackerName": "rutor",
+     "types": [
+      "anime"
+     ],
+     "updateTime": "2018-01-01T00:00:00Z",
+     "url": "http://anidub.test/n",
+     "videotype": "sdr"
+    }
+   },
+   "пацаны:theboys": {
+    "http://rutor.test/b1": {
+     "createTime": "2019-08-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Пацаны",
+     "originalname": "The Boys",
+     "pir": 4,
+     "quality": 480,
+     "sid": 30,
+     "title": "Пацаны / The Boys",
+     "trackerName": "rutor",
+     "types": [
+      "serial"
+     ],
+     "updateTime": "2019-08-01T00:00:00Z",
+     "url": "http://rutor.test/b1",
+     "videotype": "sdr"
+    }
+   },
+   "плохо:bad": {
+    "http://rutor.test/tzx": {
+     "createTime": "2021-13-01",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Плохо",
+     "originalname": "Bad",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Плохо",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-13-01",
+     "url": "http://rutor.test/tzx",
+     "videotype": "sdr"
+    }
+   },
+   "пробел:space": {
+    "http://rutor.test/tzs": {
+     "createTime": "2021-11-04 05:06:07",
+     "magnet": "magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1",
+     "name": "Пробел",
+     "originalname": "Space",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробел",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-04 05:06:07",
+     "url": "http://rutor.test/tzs",
+     "videotype": "sdr"
+    }
+   },
+   "пробелы:spaces": {
+    "http://rutor.test/tzw": {
+     "createTime": " 2021-11-07",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Пробелы",
+     "originalname": "Spaces",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробелы",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": " 2021-11-07",
+     "url": "http://rutor.test/tzw",
+     "videotype": "sdr"
+    }
+   },
+   "тольконазвание:тольконазвание": {
+    "http://rutor.test/t1": {
+     "createTime": "",
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": "",
+     "originalname": "",
+     "pir": 0,
+     "quality": 480,
+     "sid": 3,
+     "title": "Только название",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "",
+     "url": "http://rutor.test/t1",
+     "videotype": "sdr"
+    }
+   },
+   "числом:num": {
+    "http://rutor.test/tzi": {
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Числом",
+     "originalname": "Num",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": 5,
+     "url": "http://rutor.test/tzi",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "v2_nofilters",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"матрица:thematrix\",\"Value\":{\"fileTime\":133932528000000020,\"time\":\"2025-06-01T12:00:00Z\",\"torrents\":{\"\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица по url\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/byurl\"},\"http://kinozal.test/1\":{\"createTime\":\"2024-02-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":15,\"title\":\"Матрица (The Matrix) 1999\",\"trackerName\":\"KINOZAL\",\"types\":[\"movie\"],\"updateTime\":\"2024-02-01T00:00:00Z\",\"url\":\"http://kinozal.test/1\"},\"http://nnmclub.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица nnm\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://nnmclub.test/1\"},\"http://rutor.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":2,\"sid\":10,\"title\":\"Матрица / The Matrix (1999)\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/1\"},\"http://rutor.test/nil\":null,\"http://rutor.test/sp\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт\",\"trackerName\":\"rutor\",\"types\":[\"Sport\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp\"},\"http://rutor.test/sp2\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт строкой\",\"trackerName\":\"rutor\",\"types\":\"sport\",\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp2\"},\"http://x.test/notr\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица без трекера\",\"trackerName\":\"\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://x.test/notr\"}}}},{\"Key\":\"\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:01Z\",\"torrents\":{\"http://rutor.test/b1\":{\"createTime\":\"2019-08-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Пацаны\",\"originalname\":\"The Boys\",\"pir\":4,\"sid\":30,\"title\":\"Пацаны / The Boys\",\"trackerName\":\"rutor\",\"types\":[\"serial\"],\"updateTime\":\"2019-08-01T00:00:00Z\",\"url\":\"http://rutor.test/b1\"},\"http://rutor.test/t1\":{\"createTime\":\"\",\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":\"\",\"originalname\":\"\",\"pir\":0,\"sid\":3,\"title\":\"Только название\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"\",\"url\":\"http://rutor.test/t1\"},\"http://rutor.test/x\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"\",\"name\":\"\",\"originalname\":\"\",\"pir\":1,\"sid\":1,\"title\":\"\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"\"}}}},{\"Key\":\":\",\"Value\":{\"fileTime\":133932528000000100,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://rutor.test/d1\":{\"createTime\":\"2021-11-01T00:00:00+03:00\",\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Дюна\",\"originalname\":\"Dune\",\"pir\":7,\"sid\":50,\"title\":\"Дюна\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-01T00:00:00+03:00\",\"url\":\"http://rutor.test/d1\"},\"http://rutor.test/num\":{\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":5,\"pir\":1,\"sid\":1,\"title\":\"Имя числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-08T00:00:00Z\"},\"http://rutor.test/tz0\":{\"createTime\":\"2021-11-02T05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Безвремя\",\"originalname\":\"NoZone\",\"pir\":1,\"sid\":9007199254740993,\"title\":\"Безвремя\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-02T05:06:07\",\"url\":\"http://rutor.test/tz0\"},\"http://rutor.test/tzd\":{\"createTime\":\"2021-11-05\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Дата\",\"originalname\":\"DateOnly\",\"pir\":1,\"sid\":1,\"title\":\"Дата\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-05\",\"url\":\"http://rutor.test/tzd\"},\"http://rutor.test/tzf\":{\"createTime\":\"2021-11-03T05:06:07.25\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Дробь\",\"originalname\":\"Frac\",\"pir\":1,\"sid\":1,\"title\":\"Дробь\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-03T05:06:07.25\",\"url\":\"http://rutor.test/tzf\"},\"http://rutor.test/tzi\":{\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Числом\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":5,\"url\":\"http://rutor.test/tzi\"},\"http://rutor.test/tzn\":{\"createTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Гибрид\",\"originalname\":\"NanoZone\",\"pir\":1,\"sid\":1,\"title\":\"Гибрид\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"url\":\"http://rutor.test/tzn\"},\"http://rutor.test/tzs\":{\"createTime\":\"2021-11-04 05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Пробел\",\"originalname\":\"Space\",\"pir\":1,\"sid\":1,\"title\":\"Пробел\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-04 05:06:07\",\"url\":\"http://rutor.test/tzs\"},\"http://rutor.test/tzw\":{\"createTime\":\" 2021-11-07\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Пробелы\",\"originalname\":\"Spaces\",\"pir\":1,\"sid\":1,\"title\":\"Пробелы\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\" 2021-11-07\",\"url\":\"http://rutor.test/tzw\"},\"http://rutor.test/tzx\":{\"createTime\":\"2021-13-01\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Плохо\",\"originalname\":\"Bad\",\"pir\":1,\"sid\":1,\"title\":\"Плохо\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-13-01\",\"url\":\"http://rutor.test/tzx\"}}}},{\"Key\":\"число:num\",\"Value\":{\"fileTime\":133932528000000120,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://x.test/7\":{\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Число\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Трекер числом\",\"trackerName\":7,\"types\":[\"movie\"],\"updateTime\":\"2021-11-09T00:00:00Z\",\"url\":\"http://x.test/7\"}}}},{\"Key\":\"кошмары:kitchen\",\"Value\":{\"fileTime\":133932528000000140,\"time\":\"2025-06-01T12:00:03Z\",\"torrents\":{\"http://nnmclub.test/k\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:5555555555555555555555555555555555555551\",\"name\":\"Кошмары\",\"originalname\":\"Kitchen\",\"pir\":1,\"sid\":1,\"title\":\"Кошмары\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"http://nnmclub.test/k\"}}}},{\"Key\":\"наруто:naruto\",\"Value\":{\"fileTime\":638843760000000020,\"time\":\"2025-06-01T12:00:04Z\",\"torrents\":{\"\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто без адреса\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"\"},\"http://anidub.test/n\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:6666666666666666666666666666666666666661\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"http://anidub.test/n\"}}}}],\"countread\":6,\"nextread\":true,\"take\":2000}"
+   },
+   "/sync/fdb/torrents?time=133932528000000020&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"бегущий:blade\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:05Z\",\"torrents\":{\"http://rutor.test/br\":{\"createTime\":\"2018-03-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Бегущий\",\"originalname\":\"Blade\",\"pir\":1,\"sid\":11,\"title\":\"Бегущий\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2018-03-01T00:00:00Z\",\"url\":\"http://rutor.test/br\"}}}}],\"countread\":1,\"nextread\":false,\"take\":2000}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=133932528000000020&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "133932528000000060",
+   "starsync.txt": "133932528000000060"
+  },
+  "master": [
+   {
+    "key": "5:5",
+    "updateTime": "2021-11-08T00:00:00Z",
+    "fileTime": "132808032000000000"
+   },
+   {
+    "key": "бегущий:blade",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "безвремя:nozone",
+    "updateTime": "2021-11-02T05:06:07Z",
+    "fileTime": "132803031670000000"
+   },
+   {
+    "key": "гибрид:nanozone",
+    "updateTime": "2021-11-06T02:06:07.123456789Z",
+    "fileTime": "132806379671234567"
+   },
+   {
+    "key": "дата:dateonly",
+    "updateTime": "2021-11-05T00:00:00Z",
+    "fileTime": "132805440000000000"
+   },
+   {
+    "key": "дробь:frac",
+    "updateTime": "2021-11-03T05:06:07.25Z",
+    "fileTime": "132803895672500000"
+   },
+   {
+    "key": "дюна:dune",
+    "updateTime": "2021-10-31T21:00:00Z",
+    "fileTime": "132801876000000000"
+   },
+   {
+    "key": "кошмары:kitchen",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "матрица:thematrix",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "наруто:naruto",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пацаны:theboys",
+    "updateTime": "2019-08-01T00:00:00Z",
+    "fileTime": "132090912000000000"
+   },
+   {
+    "key": "плохо:bad",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пробел:space",
+    "updateTime": "2021-11-04T05:06:07Z",
+    "fileTime": "132804759670000000"
+   },
+   {
+    "key": "пробелы:spaces",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "тольконазвание:тольконазвание",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "число:num",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "числом:num",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "5:5": {
+    "http://rutor.test/num": {
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": 5,
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Имя числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-08T00:00:00Z",
+     "videotype": "sdr"
+    }
+   },
+   "бегущий:blade": {
+    "http://rutor.test/br": {
+     "createTime": "2018-03-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:7777777777777777777777777777777777777771",
+     "name": "Бегущий",
+     "originalname": "Blade",
+     "pir": 1,
+     "quality": 480,
+     "sid": 11,
+     "title": "Бегущий",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2018-03-01T00:00:00Z",
+     "url": "http://rutor.test/br",
+     "videotype": "sdr"
+    }
+   },
+   "безвремя:nozone": {
+    "http://rutor.test/tz0": {
+     "createTime": "2021-11-02T05:06:07",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Безвремя",
+     "originalname": "NoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 9007199254740992,
+     "title": "Безвремя",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-02T05:06:07",
+     "url": "http://rutor.test/tz0",
+     "videotype": "sdr"
+    }
+   },
+   "гибрид:nanozone": {
+    "http://rutor.test/tzn": {
+     "createTime": "2021-11-06T05:06:07.123456789+03:00",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Гибрид",
+     "originalname": "NanoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Гибрид",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-06T05:06:07.123456789+03:00",
+     "url": "http://rutor.test/tzn",
+     "videotype": "sdr"
+    }
+   },
+   "дата:dateonly": {
+    "http://rutor.test/tzd": {
+     "createTime": "2021-11-05",
+     "magnet": "magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1",
+     "name": "Дата",
+     "originalname": "DateOnly",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дата",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-05",
+     "url": "http://rutor.test/tzd",
+     "videotype": "sdr"
+    }
+   },
+   "дробь:frac": {
+    "http://rutor.test/tzf": {
+     "createTime": "2021-11-03T05:06:07.25",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Дробь",
+     "originalname": "Frac",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дробь",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-03T05:06:07.25",
+     "url": "http://rutor.test/tzf",
+     "videotype": "sdr"
+    }
+   },
+   "дюна:dune": {
+    "http://rutor.test/d1": {
+     "createTime": "2021-11-01T00:00:00+03:00",
+     "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444441",
+     "name": "Дюна",
+     "originalname": "Dune",
+     "pir": 7,
+     "quality": 480,
+     "sid": 50,
+     "title": "Дюна",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-01T00:00:00+03:00",
+     "url": "http://rutor.test/d1",
+     "videotype": "sdr"
+    }
+   },
+   "кошмары:kitchen": {
+    "http://nnmclub.test/k": {
+     "createTime": "2020-01-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:5555555555555555555555555555555555555551",
+     "name": "Кошмары",
+     "originalname": "Kitchen",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Кошмары",
+     "trackerName": "nnmclub",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2020-01-01T00:00:00Z",
+     "url": "http://nnmclub.test/k",
+     "videotype": "sdr"
+    }
+   },
+   "матрица:thematrix": {
+    "http://kinozal.test/1": {
+     "createTime": "2024-02-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 15,
+     "title": "Матрица (The Matrix) 1999",
+     "trackerName": "KINOZAL",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-02-01T00:00:00Z",
+     "url": "http://kinozal.test/1",
+     "videotype": "sdr"
+    },
+    "http://nnmclub.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица nnm",
+     "trackerName": "nnmclub",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://nnmclub.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 2,
+     "quality": 480,
+     "sid": 10,
+     "title": "Матрица / The Matrix (1999)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/byurl": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица по url",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/byurl",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/nil": null,
+    "http://rutor.test/sp": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица спорт",
+     "trackerName": "rutor",
+     "types": [
+      "Sport"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/sp",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/sp2": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица спорт строкой",
+     "trackerName": "rutor",
+     "types": "sport",
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/sp2",
+     "videotype": "sdr"
+    },
+    "http://x.test/notr": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица без трекера",
+     "trackerName": "",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://x.test/notr",
+     "videotype": "sdr"
+    }
+   },
+   "наруто:naruto": {
+    "http://anidub.test/n": {
+     "createTime": "2018-01-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666661",
+     "name": "Наруто",
+     "originalname": "Naruto",
+     "pir": 1,
+     "quality": 480,
+     "sid": 7,
+     "title": "Наруто",
+     "trackerName": "rutor",
+     "types": [
+      "anime"
+     ],
+     "updateTime": "2018-01-01T00:00:00Z",
+     "url": "http://anidub.test/n",
+     "videotype": "sdr"
+    }
+   },
+   "пацаны:theboys": {
+    "http://rutor.test/b1": {
+     "createTime": "2019-08-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Пацаны",
+     "originalname": "The Boys",
+     "pir": 4,
+     "quality": 480,
+     "sid": 30,
+     "title": "Пацаны / The Boys",
+     "trackerName": "rutor",
+     "types": [
+      "serial"
+     ],
+     "updateTime": "2019-08-01T00:00:00Z",
+     "url": "http://rutor.test/b1",
+     "videotype": "sdr"
+    }
+   },
+   "плохо:bad": {
+    "http://rutor.test/tzx": {
+     "createTime": "2021-13-01",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Плохо",
+     "originalname": "Bad",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Плохо",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-13-01",
+     "url": "http://rutor.test/tzx",
+     "videotype": "sdr"
+    }
+   },
+   "пробел:space": {
+    "http://rutor.test/tzs": {
+     "createTime": "2021-11-04 05:06:07",
+     "magnet": "magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1",
+     "name": "Пробел",
+     "originalname": "Space",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробел",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-04 05:06:07",
+     "url": "http://rutor.test/tzs",
+     "videotype": "sdr"
+    }
+   },
+   "пробелы:spaces": {
+    "http://rutor.test/tzw": {
+     "createTime": " 2021-11-07",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Пробелы",
+     "originalname": "Spaces",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробелы",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": " 2021-11-07",
+     "url": "http://rutor.test/tzw",
+     "videotype": "sdr"
+    }
+   },
+   "тольконазвание:тольконазвание": {
+    "http://rutor.test/t1": {
+     "createTime": "",
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": "",
+     "originalname": "",
+     "pir": 0,
+     "quality": 480,
+     "sid": 3,
+     "title": "Только название",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "",
+     "url": "http://rutor.test/t1",
+     "videotype": "sdr"
+    }
+   },
+   "число:num": {
+    "http://x.test/7": {
+     "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444441",
+     "name": "Число",
+     "originalname": "Num",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Трекер числом",
+     "trackerName": 7,
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-09T00:00:00Z",
+     "url": "http://x.test/7",
+     "videotype": "sdr"
+    }
+   },
+   "числом:num": {
+    "http://rutor.test/tzi": {
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Числом",
+     "originalname": "Num",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": 5,
+     "url": "http://rutor.test/tzi",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "stubs",
+  "config": "",
+  "lastsync": "777",
+  "starsync": " 555\n",
+  "seed": [
+   {
+    "name": "Матрица",
+    "orig": "The Matrix",
+    "at": "2025-01-01T00:00:00Z",
+    "rows": {
+     "http://kinozal.test/1": {
+      "createTime": "2024-02-01T00:00:00Z",
+      "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+      "name": "Матрица",
+      "originalname": "The Matrix",
+      "pir": 1,
+      "quality": 480,
+      "sid": 15,
+      "title": "Матрица (The Matrix) 1999",
+      "trackerName": "kinozal",
+      "types": [
+       "movie"
+      ],
+      "updateTime": "2024-02-01T00:00:00Z",
+      "url": "http://kinozal.test/1",
+      "videotype": "sdr"
+     },
+     "http://rutor.test/1": {
+      "createTime": "2024-01-10T10:00:00Z",
+      "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+      "name": "Матрица",
+      "originalname": "The Matrix",
+      "pir": 2,
+      "quality": 480,
+      "sid": 10,
+      "title": "Матрица / The Matrix (1999)",
+      "trackerName": "rutor",
+      "types": [
+       "movie"
+      ],
+      "updateTime": "2024-01-10T10:00:00Z",
+      "url": "http://rutor.test/1",
+      "videotype": "sdr"
+     }
+    }
+   }
+  ],
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=777&start=555": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"матрица:thematrix\",\"Value\":{\"fileTime\":133932528000000020,\"time\":\"2025-06-01T12:00:00Z\",\"torrents\":{\"http://kinozal.test/1\":{\"pir\":1,\"sid\":15,\"url\":\"http://kinozal.test/1\"},\"http://rutor.test/1\":{\"pir\":3,\"sid\":20,\"url\":\"http://rutor.test/1\"},\"http://rutor.test/m2\":{\"createTime\":\"2025-05-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:8888888888888888888888888888888888888881\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":9,\"sid\":9,\"title\":\"Матрица 2\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2025-05-01T00:00:00Z\",\"url\":\"http://rutor.test/m2\"},\"http://rutor.test/new\":{\"pir\":5,\"sid\":5,\"url\":\"http://rutor.test/new\"}}}},{\"Key\":\"нет:none\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:01Z\",\"torrents\":{\"http://rutor.test/z\":{\"pir\":1,\"sid\":1,\"url\":\"http://rutor.test/z\"}}}}],\"countread\":2,\"nextread\":false,\"take\":2000}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=777&start=555",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "133932528000000060",
+   "starsync.txt": "133932528000000060"
+  },
+  "master": [
+   {
+    "key": "матрица:thematrix",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "нет:none",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "матрица:thematrix": {
+    "http://kinozal.test/1": {
+     "pir": 1,
+     "sid": 15,
+     "url": "http://kinozal.test/1"
+    },
+    "http://rutor.test/1": {
+     "pir": 3,
+     "sid": 20,
+     "url": "http://rutor.test/1"
+    },
+    "http://rutor.test/m2": {
+     "createTime": "2025-05-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:8888888888888888888888888888888888888881",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 9,
+     "quality": 480,
+     "sid": 9,
+     "title": "Матрица 2",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2025-05-01T00:00:00Z",
+     "url": "http://rutor.test/m2",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/new": {
+     "pir": 5,
+     "sid": 5,
+     "url": "http://rutor.test/new"
+    }
+   },
+   "нет:none": {
+    "http://rutor.test/z": {
+     "pir": 1,
+     "sid": 1,
+     "url": "http://rutor.test/z"
+    }
+   }
+  }
+ },
+ {
+  "name": "empty",
+  "config": "",
+  "lastsync": "111",
+  "starsync": "5",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=111&start=5": {
+    "status": 200,
+    "body": "{\"collections\":[]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=111&start=5",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "111",
+   "starsync.txt": "111"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "conf_type",
+  "config": "",
+  "lastsync": "111",
+  "starsync": "5",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":1,\"spidr\":true}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "111",
+   "starsync.txt": "5"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "conf_case_null_collections",
+  "config": "",
+  "lastsync": "111",
+  "starsync": "5",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"FBD\":true}"
+   },
+   "/sync/fdb/torrents?time=111&start=5": {
+    "status": 200,
+    "body": "{\"collections\":null,\"nextread\":true}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=111&start=5",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "111",
+   "starsync.txt": "111"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "page_error",
+  "config": "",
+  "lastsync": "abc",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"матрица:thematrix\",\"Value\":{\"fileTime\":133932528000000020,\"time\":\"2025-06-01T12:00:00Z\",\"torrents\":{\"\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица по url\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/byurl\"},\"http://kinozal.test/1\":{\"createTime\":\"2024-02-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":15,\"title\":\"Матрица (The Matrix) 1999\",\"trackerName\":\"KINOZAL\",\"types\":[\"movie\"],\"updateTime\":\"2024-02-01T00:00:00Z\",\"url\":\"http://kinozal.test/1\"},\"http://nnmclub.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица nnm\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://nnmclub.test/1\"},\"http://rutor.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":2,\"sid\":10,\"title\":\"Матрица / The Matrix (1999)\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/1\"},\"http://rutor.test/nil\":null,\"http://rutor.test/sp\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт\",\"trackerName\":\"rutor\",\"types\":[\"Sport\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp\"},\"http://rutor.test/sp2\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт строкой\",\"trackerName\":\"rutor\",\"types\":\"sport\",\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp2\"},\"http://x.test/notr\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица без трекера\",\"trackerName\":\"\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://x.test/notr\"}}}},{\"Key\":\"\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:01Z\",\"torrents\":{\"http://rutor.test/b1\":{\"createTime\":\"2019-08-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Пацаны\",\"originalname\":\"The Boys\",\"pir\":4,\"sid\":30,\"title\":\"Пацаны / The Boys\",\"trackerName\":\"rutor\",\"types\":[\"serial\"],\"updateTime\":\"2019-08-01T00:00:00Z\",\"url\":\"http://rutor.test/b1\"},\"http://rutor.test/t1\":{\"createTime\":\"\",\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":\"\",\"originalname\":\"\",\"pir\":0,\"sid\":3,\"title\":\"Только название\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"\",\"url\":\"http://rutor.test/t1\"},\"http://rutor.test/x\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"\",\"name\":\"\",\"originalname\":\"\",\"pir\":1,\"sid\":1,\"title\":\"\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"\"}}}},{\"Key\":\":\",\"Value\":{\"fileTime\":133932528000000100,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://rutor.test/d1\":{\"createTime\":\"2021-11-01T00:00:00+03:00\",\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Дюна\",\"originalname\":\"Dune\",\"pir\":7,\"sid\":50,\"title\":\"Дюна\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-01T00:00:00+03:00\",\"url\":\"http://rutor.test/d1\"},\"http://rutor.test/num\":{\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":5,\"pir\":1,\"sid\":1,\"title\":\"Имя числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-08T00:00:00Z\"},\"http://rutor.test/tz0\":{\"createTime\":\"2021-11-02T05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Безвремя\",\"originalname\":\"NoZone\",\"pir\":1,\"sid\":9007199254740993,\"title\":\"Безвремя\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-02T05:06:07\",\"url\":\"http://rutor.test/tz0\"},\"http://rutor.test/tzd\":{\"createTime\":\"2021-11-05\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Дата\",\"originalname\":\"DateOnly\",\"pir\":1,\"sid\":1,\"title\":\"Дата\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-05\",\"url\":\"http://rutor.test/tzd\"},\"http://rutor.test/tzf\":{\"createTime\":\"2021-11-03T05:06:07.25\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Дробь\",\"originalname\":\"Frac\",\"pir\":1,\"sid\":1,\"title\":\"Дробь\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-03T05:06:07.25\",\"url\":\"http://rutor.test/tzf\"},\"http://rutor.test/tzi\":{\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Числом\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":5,\"url\":\"http://rutor.test/tzi\"},\"http://rutor.test/tzn\":{\"createTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Гибрид\",\"originalname\":\"NanoZone\",\"pir\":1,\"sid\":1,\"title\":\"Гибрид\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"url\":\"http://rutor.test/tzn\"},\"http://rutor.test/tzs\":{\"createTime\":\"2021-11-04 05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Пробел\",\"originalname\":\"Space\",\"pir\":1,\"sid\":1,\"title\":\"Пробел\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-04 05:06:07\",\"url\":\"http://rutor.test/tzs\"},\"http://rutor.test/tzw\":{\"createTime\":\" 2021-11-07\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Пробелы\",\"originalname\":\"Spaces\",\"pir\":1,\"sid\":1,\"title\":\"Пробелы\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\" 2021-11-07\",\"url\":\"http://rutor.test/tzw\"},\"http://rutor.test/tzx\":{\"createTime\":\"2021-13-01\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Плохо\",\"originalname\":\"Bad\",\"pir\":1,\"sid\":1,\"title\":\"Плохо\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-13-01\",\"url\":\"http://rutor.test/tzx\"}}}},{\"Key\":\"число:num\",\"Value\":{\"fileTime\":133932528000000120,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://x.test/7\":{\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Число\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Трекер числом\",\"trackerName\":7,\"types\":[\"movie\"],\"updateTime\":\"2021-11-09T00:00:00Z\",\"url\":\"http://x.test/7\"}}}},{\"Key\":\"кошмары:kitchen\",\"Value\":{\"fileTime\":133932528000000140,\"time\":\"2025-06-01T12:00:03Z\",\"torrents\":{\"http://nnmclub.test/k\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:5555555555555555555555555555555555555551\",\"name\":\"Кошмары\",\"originalname\":\"Kitchen\",\"pir\":1,\"sid\":1,\"title\":\"Кошмары\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"http://nnmclub.test/k\"}}}},{\"Key\":\"наруто:naruto\",\"Value\":{\"fileTime\":638843760000000020,\"time\":\"2025-06-01T12:00:04Z\",\"torrents\":{\"\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто без адреса\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"\"},\"http://anidub.test/n\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:6666666666666666666666666666666666666661\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"http://anidub.test/n\"}}}}],\"countread\":6,\"nextread\":true,\"take\":2000}"
+   },
+   "/sync/fdb/torrents?time=133932528000000020&start=-1": {
+    "status": 500,
+    "body": "{\"collections\":[],\"countread\":0,\"nextread\":false,\"take\":2000}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=133932528000000020&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "133932528000000020",
+   "starsync.txt": "<none>"
+  },
+  "master": [
+   {
+    "key": "5:5",
+    "updateTime": "2021-11-08T00:00:00Z",
+    "fileTime": "132808032000000000"
+   },
+   {
+    "key": "безвремя:nozone",
+    "updateTime": "2021-11-02T05:06:07Z",
+    "fileTime": "132803031670000000"
+   },
+   {
+    "key": "гибрид:nanozone",
+    "updateTime": "2021-11-06T02:06:07.123456789Z",
+    "fileTime": "132806379671234567"
+   },
+   {
+    "key": "дата:dateonly",
+    "updateTime": "2021-11-05T00:00:00Z",
+    "fileTime": "132805440000000000"
+   },
+   {
+    "key": "дробь:frac",
+    "updateTime": "2021-11-03T05:06:07.25Z",
+    "fileTime": "132803895672500000"
+   },
+   {
+    "key": "дюна:dune",
+    "updateTime": "2021-10-31T21:00:00Z",
+    "fileTime": "132801876000000000"
+   },
+   {
+    "key": "кошмары:kitchen",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "матрица:thematrix",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "наруто:naruto",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пацаны:theboys",
+    "updateTime": "2019-08-01T00:00:00Z",
+    "fileTime": "132090912000000000"
+   },
+   {
+    "key": "плохо:bad",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "пробел:space",
+    "updateTime": "2021-11-04T05:06:07Z",
+    "fileTime": "132804759670000000"
+   },
+   {
+    "key": "пробелы:spaces",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "тольконазвание:тольконазвание",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "число:num",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "числом:num",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "5:5": {
+    "http://rutor.test/num": {
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": 5,
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Имя числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-08T00:00:00Z",
+     "videotype": "sdr"
+    }
+   },
+   "безвремя:nozone": {
+    "http://rutor.test/tz0": {
+     "createTime": "2021-11-02T05:06:07",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Безвремя",
+     "originalname": "NoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 9007199254740992,
+     "title": "Безвремя",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-02T05:06:07",
+     "url": "http://rutor.test/tz0",
+     "videotype": "sdr"
+    }
+   },
+   "гибрид:nanozone": {
+    "http://rutor.test/tzn": {
+     "createTime": "2021-11-06T05:06:07.123456789+03:00",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Гибрид",
+     "originalname": "NanoZone",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Гибрид",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-06T05:06:07.123456789+03:00",
+     "url": "http://rutor.test/tzn",
+     "videotype": "sdr"
+    }
+   },
+   "дата:dateonly": {
+    "http://rutor.test/tzd": {
+     "createTime": "2021-11-05",
+     "magnet": "magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1",
+     "name": "Дата",
+     "originalname": "DateOnly",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дата",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-05",
+     "url": "http://rutor.test/tzd",
+     "videotype": "sdr"
+    }
+   },
+   "дробь:frac": {
+    "http://rutor.test/tzf": {
+     "createTime": "2021-11-03T05:06:07.25",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Дробь",
+     "originalname": "Frac",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Дробь",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-03T05:06:07.25",
+     "url": "http://rutor.test/tzf",
+     "videotype": "sdr"
+    }
+   },
+   "дюна:dune": {
+    "http://rutor.test/d1": {
+     "createTime": "2021-11-01T00:00:00+03:00",
+     "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444441",
+     "name": "Дюна",
+     "originalname": "Dune",
+     "pir": 7,
+     "quality": 480,
+     "sid": 50,
+     "title": "Дюна",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-01T00:00:00+03:00",
+     "url": "http://rutor.test/d1",
+     "videotype": "sdr"
+    }
+   },
+   "кошмары:kitchen": {
+    "http://nnmclub.test/k": {
+     "createTime": "2020-01-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:5555555555555555555555555555555555555551",
+     "name": "Кошмары",
+     "originalname": "Kitchen",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Кошмары",
+     "trackerName": "nnmclub",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2020-01-01T00:00:00Z",
+     "url": "http://nnmclub.test/k",
+     "videotype": "sdr"
+    }
+   },
+   "матрица:thematrix": {
+    "http://kinozal.test/1": {
+     "createTime": "2024-02-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 15,
+     "title": "Матрица (The Matrix) 1999",
+     "trackerName": "KINOZAL",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-02-01T00:00:00Z",
+     "url": "http://kinozal.test/1",
+     "videotype": "sdr"
+    },
+    "http://nnmclub.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица nnm",
+     "trackerName": "nnmclub",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://nnmclub.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 2,
+     "quality": 480,
+     "sid": 10,
+     "title": "Матрица / The Matrix (1999)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/1",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/byurl": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица по url",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/byurl",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/nil": null,
+    "http://rutor.test/sp": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица спорт",
+     "trackerName": "rutor",
+     "types": [
+      "Sport"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/sp",
+     "videotype": "sdr"
+    },
+    "http://rutor.test/sp2": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица спорт строкой",
+     "trackerName": "rutor",
+     "types": "sport",
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/sp2",
+     "videotype": "sdr"
+    },
+    "http://x.test/notr": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Матрица без трекера",
+     "trackerName": "",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://x.test/notr",
+     "videotype": "sdr"
+    }
+   },
+   "наруто:naruto": {
+    "http://anidub.test/n": {
+     "createTime": "2018-01-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666661",
+     "name": "Наруто",
+     "originalname": "Naruto",
+     "pir": 1,
+     "quality": 480,
+     "sid": 7,
+     "title": "Наруто",
+     "trackerName": "rutor",
+     "types": [
+      "anime"
+     ],
+     "updateTime": "2018-01-01T00:00:00Z",
+     "url": "http://anidub.test/n",
+     "videotype": "sdr"
+    }
+   },
+   "пацаны:theboys": {
+    "http://rutor.test/b1": {
+     "createTime": "2019-08-01T00:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Пацаны",
+     "originalname": "The Boys",
+     "pir": 4,
+     "quality": 480,
+     "sid": 30,
+     "title": "Пацаны / The Boys",
+     "trackerName": "rutor",
+     "types": [
+      "serial"
+     ],
+     "updateTime": "2019-08-01T00:00:00Z",
+     "url": "http://rutor.test/b1",
+     "videotype": "sdr"
+    }
+   },
+   "плохо:bad": {
+    "http://rutor.test/tzx": {
+     "createTime": "2021-13-01",
+     "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1",
+     "name": "Плохо",
+     "originalname": "Bad",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Плохо",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-13-01",
+     "url": "http://rutor.test/tzx",
+     "videotype": "sdr"
+    }
+   },
+   "пробел:space": {
+    "http://rutor.test/tzs": {
+     "createTime": "2021-11-04 05:06:07",
+     "magnet": "magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1",
+     "name": "Пробел",
+     "originalname": "Space",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробел",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-04 05:06:07",
+     "url": "http://rutor.test/tzs",
+     "videotype": "sdr"
+    }
+   },
+   "пробелы:spaces": {
+    "http://rutor.test/tzw": {
+     "createTime": " 2021-11-07",
+     "magnet": "magnet:?xt=urn:btih:1111111111111111111111111111111111111111",
+     "name": "Пробелы",
+     "originalname": "Spaces",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Пробелы",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": " 2021-11-07",
+     "url": "http://rutor.test/tzw",
+     "videotype": "sdr"
+    }
+   },
+   "тольконазвание:тольконазвание": {
+    "http://rutor.test/t1": {
+     "createTime": "",
+     "magnet": "magnet:?xt=urn:btih:3333333333333333333333333333333333333331",
+     "name": "",
+     "originalname": "",
+     "pir": 0,
+     "quality": 480,
+     "sid": 3,
+     "title": "Только название",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "",
+     "url": "http://rutor.test/t1",
+     "videotype": "sdr"
+    }
+   },
+   "число:num": {
+    "http://x.test/7": {
+     "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444441",
+     "name": "Число",
+     "originalname": "Num",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Трекер числом",
+     "trackerName": 7,
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2021-11-09T00:00:00Z",
+     "url": "http://x.test/7",
+     "videotype": "sdr"
+    }
+   },
+   "числом:num": {
+    "http://rutor.test/tzi": {
+     "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222221",
+     "name": "Числом",
+     "originalname": "Num",
+     "pir": 1,
+     "quality": 480,
+     "sid": 1,
+     "title": "Числом",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": 5,
+     "url": "http://rutor.test/tzi",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "bad_json",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"nextread\":\"yes\",\"collections\":[]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "-1",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "bad_time",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"a:b\",\"Value\":{\"time\":\"2025-06-01 12:00:00\",\"fileTime\":5,\"torrents\":{}}}]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "-1",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "loose_time",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"вольное:loose\",\"Value\":{\"time\":\"2025-06-01T1:00:00,5Z\",\"fileTime\":7,\"torrents\":{\"http://l/1\":{\"title\":\"Вольное\",\"trackerName\":\"rutor\",\"sid\":1}}}},{\"Key\":\"вольное2:loose2\",\"Value\":{\"time\":\"2025-06-01T12:00:00+23:59\",\"fileTime\":8,\"torrents\":{\"http://l/2\":{\"title\":\"Вольное 2\",\"trackerName\":\"rutor\",\"sid\":2}}}}]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "8",
+   "starsync.txt": "8"
+  },
+  "master": [
+   {
+    "key": "вольное2:loose2",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "вольное:loose",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "вольное2:loose2": {
+    "http://l/2": {
+     "quality": 480,
+     "sid": 2,
+     "title": "Вольное 2",
+     "trackerName": "rutor",
+     "videotype": "sdr"
+    }
+   },
+   "вольное:loose": {
+    "http://l/1": {
+     "quality": 480,
+     "sid": 1,
+     "title": "Вольное",
+     "trackerName": "rutor",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "float_filetime",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[{\"Key\":\"a:b\",\"Value\":{\"time\":\"2025-06-01T12:00:00Z\",\"fileTime\":1.5e17,\"torrents\":{}}}]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "-1",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "trailing_garbage",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2} garbage"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[]} {\"x\":"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "-1",
+   "starsync.txt": "-1"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "conf_error",
+  "config": "",
+  "lastsync": " 9\n",
+  "responses": {
+   "/sync/conf": {
+    "status": 503,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": " 9\n",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "status_201",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 201,
+    "body": "{\"collections\":[{\"Key\":\"матрица:thematrix\",\"Value\":{\"fileTime\":133932528000000020,\"time\":\"2025-06-01T12:00:00Z\",\"torrents\":{\"\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица по url\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/byurl\"},\"http://kinozal.test/1\":{\"createTime\":\"2024-02-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":15,\"title\":\"Матрица (The Matrix) 1999\",\"trackerName\":\"KINOZAL\",\"types\":[\"movie\"],\"updateTime\":\"2024-02-01T00:00:00Z\",\"url\":\"http://kinozal.test/1\"},\"http://nnmclub.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица nnm\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://nnmclub.test/1\"},\"http://rutor.test/1\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":2,\"sid\":10,\"title\":\"Матрица / The Matrix (1999)\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/1\"},\"http://rutor.test/nil\":null,\"http://rutor.test/sp\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт\",\"trackerName\":\"rutor\",\"types\":[\"Sport\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp\"},\"http://rutor.test/sp2\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица спорт строкой\",\"trackerName\":\"rutor\",\"types\":\"sport\",\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/sp2\"},\"http://x.test/notr\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":1,\"sid\":1,\"title\":\"Матрица без трекера\",\"trackerName\":\"\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://x.test/notr\"}}}},{\"Key\":\"\",\"Value\":{\"fileTime\":133932528000000060,\"time\":\"2025-06-01T12:00:01Z\",\"torrents\":{\"http://rutor.test/b1\":{\"createTime\":\"2019-08-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Пацаны\",\"originalname\":\"The Boys\",\"pir\":4,\"sid\":30,\"title\":\"Пацаны / The Boys\",\"trackerName\":\"rutor\",\"types\":[\"serial\"],\"updateTime\":\"2019-08-01T00:00:00Z\",\"url\":\"http://rutor.test/b1\"},\"http://rutor.test/t1\":{\"createTime\":\"\",\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":\"\",\"originalname\":\"\",\"pir\":0,\"sid\":3,\"title\":\"Только название\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"\",\"url\":\"http://rutor.test/t1\"},\"http://rutor.test/x\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"\",\"name\":\"\",\"originalname\":\"\",\"pir\":1,\"sid\":1,\"title\":\"\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"\"}}}},{\"Key\":\":\",\"Value\":{\"fileTime\":133932528000000100,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://rutor.test/d1\":{\"createTime\":\"2021-11-01T00:00:00+03:00\",\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Дюна\",\"originalname\":\"Dune\",\"pir\":7,\"sid\":50,\"title\":\"Дюна\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-01T00:00:00+03:00\",\"url\":\"http://rutor.test/d1\"},\"http://rutor.test/num\":{\"magnet\":\"magnet:?xt=urn:btih:3333333333333333333333333333333333333331\",\"name\":5,\"pir\":1,\"sid\":1,\"title\":\"Имя числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-08T00:00:00Z\"},\"http://rutor.test/tz0\":{\"createTime\":\"2021-11-02T05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Безвремя\",\"originalname\":\"NoZone\",\"pir\":1,\"sid\":9007199254740993,\"title\":\"Безвремя\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-02T05:06:07\",\"url\":\"http://rutor.test/tz0\"},\"http://rutor.test/tzd\":{\"createTime\":\"2021-11-05\",\"magnet\":\"magnet:?xt=urn:btih:ddddddddddddddddddddddddddddddddddddddd1\",\"name\":\"Дата\",\"originalname\":\"DateOnly\",\"pir\":1,\"sid\":1,\"title\":\"Дата\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-05\",\"url\":\"http://rutor.test/tzd\"},\"http://rutor.test/tzf\":{\"createTime\":\"2021-11-03T05:06:07.25\",\"magnet\":\"magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb1\",\"name\":\"Дробь\",\"originalname\":\"Frac\",\"pir\":1,\"sid\":1,\"title\":\"Дробь\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-03T05:06:07.25\",\"url\":\"http://rutor.test/tzf\"},\"http://rutor.test/tzi\":{\"magnet\":\"magnet:?xt=urn:btih:2222222222222222222222222222222222222221\",\"name\":\"Числом\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Числом\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":5,\"url\":\"http://rutor.test/tzi\"},\"http://rutor.test/tzn\":{\"createTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"magnet\":\"magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee1\",\"name\":\"Гибрид\",\"originalname\":\"NanoZone\",\"pir\":1,\"sid\":1,\"title\":\"Гибрид\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-06T05:06:07.123456789+03:00\",\"url\":\"http://rutor.test/tzn\"},\"http://rutor.test/tzs\":{\"createTime\":\"2021-11-04 05:06:07\",\"magnet\":\"magnet:?xt=urn:btih:ccccccccccccccccccccccccccccccccccccccc1\",\"name\":\"Пробел\",\"originalname\":\"Space\",\"pir\":1,\"sid\":1,\"title\":\"Пробел\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-11-04 05:06:07\",\"url\":\"http://rutor.test/tzs\"},\"http://rutor.test/tzw\":{\"createTime\":\" 2021-11-07\",\"magnet\":\"magnet:?xt=urn:btih:1111111111111111111111111111111111111111\",\"name\":\"Пробелы\",\"originalname\":\"Spaces\",\"pir\":1,\"sid\":1,\"title\":\"Пробелы\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\" 2021-11-07\",\"url\":\"http://rutor.test/tzw\"},\"http://rutor.test/tzx\":{\"createTime\":\"2021-13-01\",\"magnet\":\"magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\",\"name\":\"Плохо\",\"originalname\":\"Bad\",\"pir\":1,\"sid\":1,\"title\":\"Плохо\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2021-13-01\",\"url\":\"http://rutor.test/tzx\"}}}},{\"Key\":\"число:num\",\"Value\":{\"fileTime\":133932528000000120,\"time\":\"2025-06-01T12:00:02Z\",\"torrents\":{\"http://x.test/7\":{\"magnet\":\"magnet:?xt=urn:btih:4444444444444444444444444444444444444441\",\"name\":\"Число\",\"originalname\":\"Num\",\"pir\":1,\"sid\":1,\"title\":\"Трекер числом\",\"trackerName\":7,\"types\":[\"movie\"],\"updateTime\":\"2021-11-09T00:00:00Z\",\"url\":\"http://x.test/7\"}}}},{\"Key\":\"кошмары:kitchen\",\"Value\":{\"fileTime\":133932528000000140,\"time\":\"2025-06-01T12:00:03Z\",\"torrents\":{\"http://nnmclub.test/k\":{\"createTime\":\"2020-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:5555555555555555555555555555555555555551\",\"name\":\"Кошмары\",\"originalname\":\"Kitchen\",\"pir\":1,\"sid\":1,\"title\":\"Кошмары\",\"trackerName\":\"nnmclub\",\"types\":[\"movie\"],\"updateTime\":\"2020-01-01T00:00:00Z\",\"url\":\"http://nnmclub.test/k\"}}}},{\"Key\":\"наруто:naruto\",\"Value\":{\"fileTime\":638843760000000020,\"time\":\"2025-06-01T12:00:04Z\",\"torrents\":{\"\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:7777777777777777777777777777777777777771\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто без адреса\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"\"},\"http://anidub.test/n\":{\"createTime\":\"2018-01-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:6666666666666666666666666666666666666661\",\"name\":\"Наруто\",\"originalname\":\"Naruto\",\"pir\":1,\"sid\":7,\"title\":\"Наруто\",\"trackerName\":\"rutor\",\"types\":[\"anime\"],\"updateTime\":\"2018-01-01T00:00:00Z\",\"url\":\"http://anidub.test/n\"}}}}],\"countread\":6,\"nextread\":true,\"take\":2000}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "-1",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ },
+ {
+  "name": "duplicates",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":true,\"spidr\":true,\"version\":2}"
+   },
+   "/sync/fdb/torrents?time=-1&start=-1": {
+    "status": 200,
+    "body": "{\"nextread\":true,\"nextread\":null,\"countread\":3,\"collections\":[{\"Key\":\"дубль:dup\",\"Value\":{\"time\":null,\"fileTime\":10,\"torrents\":{\"http://d/1\":{\"name\":\"Дубль\",\"originalname\":\"Dup\",\"title\":\"Дубль\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"sid\":1,\"title\":\"Дубль 1\"}},\"torrents\":{\"http://d/2\":{\"name\":\"Дубль\",\"originalname\":\"Dup\",\"title\":\"Дубль 2\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"sid\":2}}}},{\"Key\":\"нуль:nil\",\"Value\":{\"time\":\"2025-06-01T12:00:00Z\",\"fileTime\":20,\"torrents\":{\"http://n/1\":{\"title\":\"x\",\"trackerName\":\"rutor\"}},\"torrents\":null}},{\"Key\":\"повтор:rep\",\"Value\":{\"time\":\"2025-06-01T12:00:00Z\",\"fileTime\":30,\"torrents\":{\"http://r/1\":{\"title\":\"первый\",\"trackerName\":\"rutor\",\"sid\":1},\"http://r/1\":{\"title\":\"второй\",\"trackerName\":\"rutor\"}}}}]}"
+   },
+   "/sync/fdb/torrents?time=30&start=-1": {
+    "status": 200,
+    "body": "{\"collections\":[]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=-1&start=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/fdb/torrents?time=30&start=-1",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "30",
+   "starsync.txt": "30"
+  },
+  "master": [
+   {
+    "key": "дубль:dup",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   },
+   {
+    "key": "повтор:rep",
+    "updateTime": "NOW",
+    "fileTime": "NOW"
+   }
+  ],
+  "buckets": {
+   "дубль:dup": {
+    "http://d/1": {
+     "name": "Дубль",
+     "originalname": "Dup",
+     "quality": 480,
+     "sid": 1,
+     "title": "Дубль 1",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "videotype": "sdr"
+    },
+    "http://d/2": {
+     "name": "Дубль",
+     "originalname": "Dup",
+     "quality": 480,
+     "sid": 2,
+     "title": "Дубль 2",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "videotype": "sdr"
+    }
+   },
+   "повтор:rep": {
+    "http://r/1": {
+     "quality": 480,
+     "title": "второй",
+     "trackerName": "rutor",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "v1_duplicates",
+  "config": "",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":false}"
+   },
+   "/sync/torrents?time=-1": {
+    "status": 200,
+    "body": "{\"take\":1,\"torrents\":[{\"key\":\"http://v/1\",\"value\":{\"name\":\"Слияние\",\"sid\":1},\"value\":{\"originalname\":\"Merge\",\"pir\":2,\"updateTime\":\"2024-05-01T00:00:00Z\"}}]}"
+   },
+   "/sync/torrents?time=0": {
+    "status": 200,
+    "body": "{\"take\":5,\"torrents\":[]}"
+   },
+   "/sync/torrents?time=133589952000000000": {
+    "status": 200,
+    "body": "{\"take\":4,\"torrents\":[{\"key\":\"\",\"value\":{\"name\":\"По адресу\",\"url\":\"http://v/3\",\"updateTime\":\"2024-06-01T00:00:00Z\"}},{\"key\":\"\",\"value\":{\"name\":\"Без адреса\"}},{\"key\":\"http://v/2\",\"value\":{\"name\":\"Ноль\"},\"value\":null},null]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=133589952000000000",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=0",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "0",
+   "starsync.txt": "<none>"
+  },
+  "master": [
+   {
+    "key": "поадресу:поадресу",
+    "updateTime": "2024-06-01T00:00:00Z",
+    "fileTime": "133616736000000000"
+   },
+   {
+    "key": "слияние:merge",
+    "updateTime": "2024-05-01T00:00:00Z",
+    "fileTime": "133589952000000000"
+   }
+  ],
+  "buckets": {
+   "поадресу:поадресу": {
+    "http://v/3": {
+     "name": "По адресу",
+     "updateTime": "2024-06-01T00:00:00Z",
+     "url": "http://v/3"
+    }
+   },
+   "слияние:merge": {
+    "http://v/1": {
+     "name": "Слияние",
+     "originalname": "Merge",
+     "pir": 2,
+     "sid": 1,
+     "updateTime": "2024-05-01T00:00:00Z"
+    }
+   }
+  }
+ },
+ {
+  "name": "v1",
+  "config": "synctrackers:\n  - rutor\n  - Kinozal\nsyncsport: false\n",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"fbd\":false}"
+   },
+   "/sync/torrents?time=-1": {
+    "status": 200,
+    "body": "{\"take\":2,\"torrents\":[{\"key\":\"http://rutor.test/1\",\"value\":{\"createTime\":\"2024-01-10T10:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1\",\"name\":\"Матрица\",\"originalname\":\"The Matrix\",\"pir\":2,\"sid\":10,\"title\":\"Матрица / The Matrix (1999)\",\"trackerName\":\"rutor\",\"types\":[\"movie\"],\"updateTime\":\"2024-01-10T10:00:00Z\",\"url\":\"http://rutor.test/1\"}},{\"key\":\"http://rutor.test/v1sp\",\"value\":{\"createTime\":\"2024-03-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:9999999999999999999999999999999999999991\",\"name\":\"Спорт\",\"originalname\":\"Sport\",\"pir\":1,\"sid\":1,\"title\":\"Спорт\",\"trackerName\":\"rutor\",\"types\":[\"sport\"],\"updateTime\":\"2024-03-01T00:00:00Z\",\"url\":\"http://rutor.test/v1sp\"}}]}"
+   },
+   "/sync/torrents?time=133537248000000000": {
+    "status": 200,
+    "body": "{\"take\":2,\"torrents\":[{\"key\":\"http://nnmclub.test/v1\",\"value\":{\"createTime\":\"2024-04-01T00:00:00Z\",\"magnet\":\"magnet:?xt=urn:btih:0000000000000000000000000000000000000001\",\"name\":\"Пацаны\",\"originalname\":\"The Boys\",\"pir\":1,\"sid\":1,\"title\":\"Пацаны\",\"trackerName\":\"nnmclub\",\"types\":[\"serial\"],\"updateTime\":\"2024-04-01T00:00:00Z\",\"url\":\"http://nnmclub.test/v1\"}}]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=-1",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=133537248000000000",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "133564032000000000",
+   "starsync.txt": "<none>"
+  },
+  "master": [
+   {
+    "key": "матрица:thematrix",
+    "updateTime": "2024-01-10T10:00:00Z",
+    "fileTime": "133493544000000000"
+   }
+  ],
+  "buckets": {
+   "матрица:thematrix": {
+    "http://rutor.test/1": {
+     "createTime": "2024-01-10T10:00:00Z",
+     "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+     "name": "Матрица",
+     "originalname": "The Matrix",
+     "pir": 2,
+     "quality": 480,
+     "sid": 10,
+     "title": "Матрица / The Matrix (1999)",
+     "trackerName": "rutor",
+     "types": [
+      "movie"
+     ],
+     "updateTime": "2024-01-10T10:00:00Z",
+     "url": "http://rutor.test/1",
+     "videotype": "sdr"
+    }
+   }
+  }
+ },
+ {
+  "name": "v1_empty",
+  "config": "",
+  "lastsync": "42",
+  "responses": {
+   "/sync/conf": {
+    "status": 200,
+    "body": "{\"spidr\":true}"
+   },
+   "/sync/torrents?time=42": {
+    "status": 200,
+    "body": "{\"take\":0,\"torrents\":[]}"
+   }
+  },
+  "requests": [
+   {
+    "uri": "/sync/conf",
+    "userAgent": "jacred-go/sync"
+   },
+   {
+    "uri": "/sync/torrents?time=42",
+    "userAgent": "jacred-go/sync"
+   }
+  ],
+  "files": {
+   "lastsync.txt": "42",
+   "starsync.txt": "<none>"
+  },
+  "master": null,
+  "buckets": {}
+ }
+]

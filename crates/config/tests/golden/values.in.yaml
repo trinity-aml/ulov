@@ -1,0 +1,47 @@
+# Значения: числа, флаги, кавычки, null, предупреждения.
+listenport: 91l7
+log: yes
+logParsers: TRUE
+logFdb: "true"
+web: off
+mergeduplicates: null
+fdbPathLevels: ~
+maxreadfile: "300"
+memlimit: -5
+gcpercent: +7
+timeSync: 1_000
+timeSyncSpidr: 99999999999999999999
+trackscategory: null
+schedulerfile: 'single'
+devkey: "dev#key"   # комментарий
+apikey: key with spaces   # хвост
+flaresolverr: http://old:8191
+syncapi: "http://sync.example/api?a=1&b=<2>"
+
+evercache:
+  validHour: two
+
+tracksinterval:
+  task0: ninety
+
+flaresolverr_go:
+  headless: 1
+
+Rutor:
+  parseDelay: 700O
+  useproxy: "yes"
+
+Kinozal:
+  reqMinute: 6
+  insecureSkipVerify: on
+
+Bitru:
+  host: "https://bitru.org"   # "комментарий в кавычках"
+  cookie: cf_clearance=x#y; z=1 # настоящий комментарий
+  login:
+    u: null
+    p: "  spaced  "
+
+Selezen:
+  host: кириллица.рф
+  useragent: "Тест\tтаб"

@@ -1,0 +1,40 @@
+[package]
+name = "ulov-tracks"
+description = "Анализ дорожек раздач через ffprobe: BitTorrent в память, загрузка ffprobe, очередь — порт пакета tracks из jacred-go"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+ulov-config = { path = "../config" }
+ulov-fetch = { path = "../fetch" }
+ulov-filedb = { path = "../filedb" }
+# Распаковка архива ffprobe: только чтение xz, без unsafe (features — без `optimization`).
+lzma-rust2 = { version = "0.27.0", default-features = false, features = ["std", "xz"] }
+md-5 = "0.11.0"
+serde.workspace = true
+serde_json.workspace = true
+sha1 = "0.10"
+tar = "0.4"
+tokio = { version = "1.54.2", features = ["rt", "sync", "time", "macros", "fs", "process", "io-util", "net"] }
+tracing = "0.1.45"
+url = "2.5.8"
+wreq = { version = "0.16.5", features = ["gzip", "stream"] }
+
+# Протоколы BitTorrent. Версия закреплена: библиотека молодая и меняется часто.
+# Под FreeBSD она не собирается.
+[target.'cfg(not(target_os = "freebsd"))'.dependencies]
+mtorrent-base = "=0.10.1"
+mtorrent-dht = "=0.10.1"
+mtorrent-utils = "=0.10.1"
+
+[dev-dependencies]
+flate2 = "1.1.11"
+libc = "0.2"
+sha2 = "0.11"
+tempfile = "3.27.0"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "test-util"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

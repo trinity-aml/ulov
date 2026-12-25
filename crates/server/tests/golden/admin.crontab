@@ -1,0 +1,12 @@
+# jacred — замеренные паузы
+# m h dom mon dow command
+
+*/15 *  * * *     curl -s "http://127.0.0.1:9117/cron/rutor/parse"
+0    3  * * 1-5   curl -fsS 'http://127.0.0.1:9117/cron/kinozal/parsealltask'
+# 30 4 * * * curl "http://127.0.0.1:9117/cron/rutracker/parse"
+#5 5 1 1 * curl -s "http://127.0.0.1:9117/cron/toloka/parse"
+0 0 1 1 * wget http://example.invalid/not-a-curl-job
+@daily curl "http://127.0.0.1:9117/cron/bitru/parse"
+	 
+5 4 1 * 0	curl	"http://127.0.0.1:9117/cron/korsars/parse?page=1&x=<y>"   
+# хвост без перевода строки

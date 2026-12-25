@@ -1,0 +1,3116 @@
+[
+  {
+    "name": "path_first",
+    "platform": "linux/amd64",
+    "path": "ROOT/empty:ROOT//bin/",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/ffprobe\n"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho bin/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "path_not_executable",
+    "platform": "linux/amd64",
+    "path": "ROOT/a:ROOT/b",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/ffprobe"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/b/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/ffprobe"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0644",
+        "body": "a/ffprobe"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dir_and_symlink",
+    "platform": "linux/amd64",
+    "path": "ROOT/a:ROOT/b",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "a/ffprobe/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/ffprobe/inner"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "symlink",
+        "link": "../real/ffprobe"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/b/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/ffprobe/inner"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../real/ffprobe"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe/inner",
+        "type": "file",
+        "mode": "0755",
+        "body": "a/ffprobe/inner"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../real/ffprobe"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho real/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dot",
+    "platform": "linux/amd64",
+    "path": ":REL/a:ROOT/b",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/ffprobe\n"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/ffprobe\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/ffprobe\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ]
+  },
+  {
+    "name": "path_dot_missing",
+    "platform": "linux/amd64",
+    "path": "REL/a:ROOT/b",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/b/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/other",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho a/other\n"
+      },
+      {
+        "path": "b",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "b/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho b/ffprobe\n"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "path_dangling",
+    "platform": "linux/amd64",
+    "path": "ROOT/a",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "a/ffprobe",
+        "type": "symlink",
+        "link": "missing"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "a",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "a/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "bin_ready",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/x/..//data/",
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0600",
+        "body": "data/bin/ffprobe"
+      }
+    ]
+  },
+  {
+    "name": "bin_symlink",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "link": "../../real/ffprobe"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "real/ffprobe"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../../real/ffprobe"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "real/ffprobe"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "../../real/ffprobe"
+      },
+      {
+        "path": "real",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "real/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "real/ffprobe"
+      }
+    ]
+  },
+  {
+    "name": "bin_relative",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "REL/data",
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "ffprobe": "REL/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "download",
+    "platform": "linux/amd64",
+    "path": "ROOT/path",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "full.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "d26fb82118b4d5640ccc62c9ca4000c2  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin/other",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/other"
+      },
+      {
+        "path": "path",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/other",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/other"
+      },
+      {
+        "path": "path",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:99168f1770523b15b9ae7bd29f07da53b54f1a64134e491d3a0c74f913672489:30007"
+      },
+      {
+        "path": "data/bin/other",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/other"
+      },
+      {
+        "path": "path",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "download_relative",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "REL/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "REL/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at REL/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "download_arm64",
+    "platform": "linux/arm64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-arm64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-arm64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-arm64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-arm64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-arm64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "download_arm",
+    "platform": "linux/arm",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-armhf-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-armhf-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-armhf-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-armhf-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-armhf-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "download_386",
+    "platform": "linux/386",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-i686-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-i686-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-i686-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-i686-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-i686-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "unsupported",
+    "platform": "linux/riscv64",
+    "path": "",
+    "data": "ROOT/data",
+    "ffprobe": "",
+    "error": "ffprobe not found and auto-download is not supported on linux/amd64 — please install ffmpeg/ffprobe manually (apt/brew/winget) and ensure ffprobe is in PATH",
+    "log": [],
+    "requests": [],
+    "before": null,
+    "after": null
+  },
+  {
+    "name": "unsupported_ready",
+    "platform": "linux/riscv64",
+    "path": "",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho data/bin/ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "bin_dangling",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "link": "missing"
+      }
+    ],
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "missing"
+      },
+      {
+        "path": "data/bin/missing",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "bin_dangling_far",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "link": "gone/ffprobe"
+      }
+    ],
+    "ffprobe": "",
+    "error": "download ffprobe: open ROOT/data/bin/ffprobe: no such file or directory",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "symlink",
+        "mode": "0777",
+        "link": "gone/ffprobe"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "bin_empty_dir",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "ffprobe": "",
+    "error": "download ffprobe: open ROOT/data/bin/ffprobe: is a directory",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "bin_full_dir",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin/ffprobe/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/ffprobe/inner"
+      }
+    ],
+    "ffprobe": "",
+    "error": "download ffprobe: open ROOT/data/bin/ffprobe: is a directory",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/ffprobe/inner"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe/inner",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin/ffprobe/inner"
+      }
+    ]
+  },
+  {
+    "name": "bin_empty_dir_404",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "setup": [
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: status 404",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "bin_is_a_file",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/x/..//data/",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data/bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin"
+      }
+    ],
+    "ffprobe": "",
+    "error": "mkdir ROOT/data/bin: mkdir ROOT/data/bin: not a directory",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "file",
+        "mode": "0644",
+        "body": "data/bin"
+      }
+    ]
+  },
+  {
+    "name": "data_is_a_file",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "setup": [
+      {
+        "path": "data",
+        "type": "file",
+        "mode": "0644",
+        "body": "data"
+      }
+    ],
+    "ffprobe": "",
+    "error": "mkdir ROOT/data/bin: mkdir ROOT/data: not a directory",
+    "log": [],
+    "requests": [],
+    "before": [
+      {
+        "path": "data",
+        "type": "file",
+        "mode": "0644",
+        "body": "data"
+      }
+    ],
+    "after": [
+      {
+        "path": "data",
+        "type": "file",
+        "mode": "0644",
+        "body": "data"
+      }
+    ]
+  },
+  {
+    "name": "md5_bare",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "md5_upper",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5BC33B6213A12B60C7A2C98F55A965B7  FILE\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "md5_spaces",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": " \t 5bc33b6213a12b60c7a2c98f55a965b7 *file.tar.xz\r\nsecond line"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "md5_crlf",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7\r\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "md5_empty",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: empty checksum file",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_blank_first_line",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": " \r\n5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: empty checksum file",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_not_hex",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "\u003c!DOCTYPE HTML PUBLIC\u003e\n5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: first token is not hex: \"\u003c!doctype\"",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_letter_g",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "0123456789abcdefg  x\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: first token is not hex: \"0123456789abcdefg\"",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_strange",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "ABЖ\"\\\u0001﻿😀\ufffd\ufffd x"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: first token is not hex: \"abж\\\"\\\\\\x01\\x7f\\ufeff😀��\"",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_too_far",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: empty checksum file",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_at_the_limit",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                5bc33b6213a12b60c7a2c98f55a965b7 x"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "md5_over_the_limit",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 5bc33b6213a12b60c7a2c98f55a965b7 x"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: md5 mismatch (got 5bc33b6213a12b60c7a2c98f55a965b7, expected 5bc33b6213a12b60c7a2c98f55a965b) — archive may be corrupted, retry; if it persists please file an issue",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_404",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 404,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: fetch checksum from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5: status 404",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "md5_203_redirected",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 302,
+        "location": "https://johnvansickle.com/ffmpeg/releases/sums/amd64.md5"
+      },
+      "johnvansickle.com/ffmpeg/releases/sums/amd64.md5": {
+        "status": 203,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/sums/amd64.md5 | accept-encoding: gzip | referer: https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "gzip_encoding",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz",
+        "gzip": true
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7",
+        "gzip": true
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive_404",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 404,
+        "body": "Not Found"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: status 404 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive_500",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 500,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: status 500 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive_300",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 300,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: status 300 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive_203",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 203,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive_redirect",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 301,
+        "location": "https://www.johnvansickle.com/ffmpeg/releases/moved.tar.xz?v=7.0.2"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      },
+      "www.johnvansickle.com/ffmpeg/releases/moved.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://www.johnvansickle.com/ffmpeg/releases/moved.tar.xz?v=7.0.2 | accept-encoding: gzip | referer: https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive_mismatch",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "crc32.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: md5 mismatch (got 341307b4171beb986a15b188d3075b7c, expected 5bc33b6213a12b60c7a2c98f55a965b7) — archive may be corrupted, retry; if it persists please file an issue",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive_mismatch_short_sum",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "ABC"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: md5 mismatch (got 5bc33b6213a12b60c7a2c98f55a965b7, expected abc) — archive may be corrupted, retry; if it persists please file an issue",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive_cut",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "small.tar.xz",
+        "cut": true
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5bc33b6213a12b60c7a2c98f55a965b7  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: read body: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive crc32.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "crc32.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "341307b4171beb986a15b188d3075b7c  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive sha256.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "sha256.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "f0bccb8544ff6f926fde3f0487d1bb87  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive nocheck.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "nocheck.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5dd53512a699bf5ae8aa77152545f6ae  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "#!/bin/sh\necho ffprobe\n"
+      }
+    ]
+  },
+  {
+    "name": "archive multistream.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "multistream.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "2f1280e65eaa274198bbeadb1ecb22d8  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "sha256:99168f1770523b15b9ae7bd29f07da53b54f1a64134e491d3a0c74f913672489:30007"
+      }
+    ]
+  },
+  {
+    "name": "archive names.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "names.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "3d782d3d00d2352ab0c5413f54e19e9a  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "long name"
+      }
+    ]
+  },
+  {
+    "name": "archive oldtype.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "oldtype.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "6ae0941aa16cdc8edfe871e411cf04c0  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "old type"
+      }
+    ]
+  },
+  {
+    "name": "archive slash.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "slash.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "e66413e13835a6b110f166efc98e419e  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "ROOT/data/bin/ffprobe",
+    "error": "",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz",
+      "tracks: ffprobe ready at ROOT/data/bin/ffprobe"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin/ffprobe",
+        "type": "file",
+        "mode": "0755",
+        "body": "with a slash"
+      }
+    ]
+  },
+  {
+    "name": "archive nobinary.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "nobinary.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "5213bcaf29a41bdc3f6c9584bded60dc  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: file \"ffprobe\" not found in archive",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive empty.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "empty.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "4d0fd28f4d21bc8498385d3e93de230e  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: file \"ffprobe\" not found in archive",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive not-xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "not-xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "367aa7a190a9179f8b54ce72f3c9abab  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: xz: xz: invalid header magic bytes",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive tiny",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "tiny"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "4dfa32a3e8f61413bf2a688e84990f54  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: xz: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive not-tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "not-tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "35ee70e89f554ebf77488b9992a5611b  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: tar: archive/tar: invalid tar header",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive short.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "short.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "12a7d7b0bf7541365607a5fa720ebae9  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: tar: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive cut-before.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "cut-before.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "ab24b4d1f9e7e27ef48b843c736c0873  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: tar: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive cut-inside.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "cut-inside.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "c2c97f990d0cb3ba72140bd54930ac7e  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: tar: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  },
+  {
+    "name": "archive cut-tar.tar.xz",
+    "platform": "linux/amd64",
+    "path": "",
+    "data": "ROOT/data",
+    "routes": {
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz": {
+        "status": 200,
+        "file": "cut-tar.tar.xz"
+      },
+      "johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5": {
+        "status": 200,
+        "body": "c79923cf7c6e5a422ec82afccbd19a63  ffmpeg-release-amd64-static.tar.xz\n"
+      }
+    },
+    "ffprobe": "",
+    "error": "download ffprobe: unexpected EOF",
+    "log": [
+      "tracks: ffprobe not found, downloading static build for linux/amd64 from https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+    ],
+    "requests": [
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz.md5 | accept-encoding: gzip | user-agent: Go-http-client/1.1",
+      "GET https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | accept-encoding: gzip | user-agent: Go-http-client/1.1"
+    ],
+    "before": null,
+    "after": [
+      {
+        "path": "data",
+        "type": "dir",
+        "mode": "0755"
+      },
+      {
+        "path": "data/bin",
+        "type": "dir",
+        "mode": "0755"
+      }
+    ]
+  }
+]

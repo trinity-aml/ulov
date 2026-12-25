@@ -1,0 +1,1386 @@
+{
+ "broken": {
+  "added": 0,
+  "code": 200,
+  "failed": 3,
+  "fetched": 6,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=6 +0 ~3 =0 failed=3",
+  "updated": 3
+ },
+ "buckets": {
+  "далекие:faraway": {
+   "http://HOST/anime/1004-404.html?q=0\u0026id=142": {
+    "_sn": "далекие",
+    "_so": "faraway",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:5555555555555555555555555555555555555555\u0026dn=x",
+    "name": "Далёкие",
+    "originalname": "Far Away",
+    "quality": 480,
+    "relased": 2010,
+    "sid": 1,
+    "size": 314572,
+    "sizeName": "0.3 mb",
+    "title": "Далёкие / Far Away [2 из 2] 2010",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1004-404.html?q=0\u0026id=142",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/1004-404.html?q=2160\u0026id=141": {
+    "_sn": "далекие",
+    "_so": "faraway",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:4444444444444444444444444444444444444444\u0026dn=x",
+    "name": "Далёкие",
+    "originalname": "Far Away",
+    "pir": 2,
+    "quality": 2160,
+    "relased": 2010,
+    "sid": 6,
+    "size": 2199023255552,
+    "sizeName": "2 Tb",
+    "title": "Далёкие / Far Away [1 из 2] 2010 [2160p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1004-404.html?q=2160\u0026id=141",
+    "videotype": "sdr"
+   }
+  },
+  "дорама:drama": {
+   "http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201": {
+    "_sn": "дорама",
+    "_so": "drama",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:2222222222222222222222222222222222222222\u0026dn=x",
+    "name": "Дорама���",
+    "originalname": "Drama",
+    "pir": 1,
+    "quality": 1080,
+    "relased": 2015,
+    "sid": 3,
+    "size": 4294967296,
+    "sizeName": "4 Gb",
+    "title": "Дорама��� / Drama 2015 [1080p]",
+    "trackerName": "leproduction",
+    "types": [
+     "serial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201",
+    "videotype": "sdr"
+   }
+  },
+  "заглавная:upper": {
+   "HTTP://HOST/anime/1015-upper.html?q=480\u0026id=1151": {
+    "_sn": "заглавная",
+    "_so": "upper",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff1\u0026dn=x",
+    "name": "Заглавная",
+    "originalname": "Upper",
+    "pir": 1,
+    "quality": 480,
+    "sid": 1,
+    "size": 1073741824,
+    "sizeName": "1 Gb",
+    "title": "Заглавная / Upper [480p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "HTTP://HOST/anime/1015-upper.html?q=480\u0026id=1151",
+    "videotype": "sdr"
+   }
+  },
+  "заголовокко:заголовокко": {
+   "http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121": {
+    "_sn": "заголовокко",
+    "_so": "заголовокко",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:1210000000000000000000000000000000000121\u0026dn=Header Name",
+    "name": "Заголовок \u0026 Ко",
+    "originalname": "Заголовок \u0026 Ко",
+    "pir": 1,
+    "quality": 480,
+    "sid": 1,
+    "title": "Заголовок \u0026 Ко [480p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121",
+    "videotype": "sdr"
+   }
+  },
+  "заголовоктри:headerthree": {
+   "http://HOST/anime/1016-h3.html?q=480\u0026id=1161": {
+    "_sn": "заголовоктри",
+    "_so": "headerthree",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:fffffffffffffffffffffffffffffffffffffff2\u0026dn=x",
+    "name": "Заголовок три",
+    "originalname": "Header Three",
+    "pir": 1,
+    "quality": 480,
+    "sid": 1,
+    "size": 1073741824,
+    "sizeName": "1 Gb",
+    "title": "Заголовок три / Header Three [480p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1016-h3.html?q=480\u0026id=1161",
+    "videotype": "sdr"
+   }
+  },
+  "кельвин:kelvin": {
+   "http://HOST/anime/1012-post.html?q=720\u0026id=1121": {
+    "_sn": "кельвин",
+    "_so": "kelvin",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:dddddddddddddddddddddddddddddddddddddddd\u0026dn=x",
+    "name": "Кельвин",
+    "originalname": "Kelvin",
+    "quality": 720,
+    "title": "Кельвин / Kelvin [720p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1012-post.html?q=720\u0026id=1121",
+    "videotype": "sdr"
+   }
+  },
+  "мульт:cartoon": {
+   "http://HOST/cartoon/6001-mult.html?q=0\u0026id=601": {
+    "_sn": "мульт",
+    "_so": "cartoon",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666661\u0026dn=x",
+    "name": "Мульт",
+    "originalname": "Cartoon",
+    "pir": 1,
+    "quality": 480,
+    "sid": 1,
+    "title": "Мульт / Cartoon [1 из 26]",
+    "trackerName": "leproduction",
+    "types": [
+     "multserial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/cartoon/6001-mult.html?q=0\u0026id=601",
+    "videotype": "sdr"
+   }
+  },
+  "мультдва:cartoontwo": {
+   "http://HOST/cartoon/6002-mult.html?q=1080\u0026id=602": {
+    "_sn": "мультдва",
+    "_so": "cartoontwo",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666662\u0026dn=x",
+    "name": "Мульт два",
+    "originalname": "Cartoon Two",
+    "pir": 1,
+    "quality": 1080,
+    "sid": 1,
+    "title": "Мульт два / Cartoon Two [1080p]",
+    "trackerName": "leproduction",
+    "types": [
+     "multserial"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/cartoon/6002-mult.html?q=1080\u0026id=602",
+    "videotype": "sdr"
+   }
+  },
+  "наруто:naruto": {
+   "http://HOST/anime/1001-naruto.html?q=1080\u0026id=11": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:2111111111111111111111111111111111111111\u0026dn=naruto",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2003,
+    "sid": 10,
+    "size": 1610612736,
+    "sizeName": "1.5 Gb",
+    "title": "Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1001-naruto.html?q=1080\u0026id=11",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/1001-naruto.html?q=1080\u0026id=12": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:2111111111111111111111111111111111111111\u0026dn=naruto",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "pir": 3,
+    "quality": 1080,
+    "relased": 2003,
+    "sid": 10,
+    "size": 1610612736,
+    "sizeName": "1.5 Gb",
+    "title": "Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1001-naruto.html?q=1080\u0026id=12",
+    "videotype": "sdr"
+   },
+   "http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501": {
+    "_sn": "наруто",
+    "_so": "naruto",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:5555555555555555555555555555555555555550\u0026dn=x",
+    "name": "Наруто",
+    "originalname": "Naruto",
+    "quality": 1080,
+    "relased": 2002,
+    "sid": 2,
+    "size": 3221225472,
+    "sizeName": "3 Gb",
+    "title": "Наруто / Naruto 2002 [1080p]",
+    "trackerName": "leproduction",
+    "types": [
+     "multfilm"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501",
+    "videotype": "sdr"
+   }
+  },
+  "нехватка:shortage": {
+   "http://HOST/anime/1011-post.html?q=0\u0026id=1111": {
+    "_sn": "нехватка",
+    "_so": "shortage",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:1111000000000000000000000000000000001111",
+    "name": "Нехватка",
+    "originalname": "Shortage",
+    "quality": 480,
+    "relased": 2020,
+    "title": "Нехватка / Shortage 2020",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1011-post.html?q=0\u0026id=1111",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/1011-post.html?q=0\u0026id=1112": {
+    "_sn": "нехватка",
+    "_so": "shortage",
+    "createTime": "\u003cnow\u003e",
+    "ffprobe_tryingdata": 0,
+    "magnet": "magnet:?xt=urn:btih:1112000000000000000000000000000000001112\u0026dn=raw",
+    "name": "Нехватка",
+    "originalname": "Shortage",
+    "quality": 480,
+    "relased": 2020,
+    "title": "Нехватка / Shortage 2020",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1011-post.html?q=0\u0026id=1112",
+    "videotype": "sdr"
+   }
+  },
+  "порядок:order": {
+   "http://HOST/anime/1010-post.html?q=720\u0026id=1101": {
+    "_sn": "порядок",
+    "_so": "order",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\u0026dn=one",
+    "name": "Порядок",
+    "originalname": "Order",
+    "quality": 720,
+    "title": "Порядок / Order [720p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1010-post.html?q=720\u0026id=1101",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/1010-post.html?q=720\u0026id=1102": {
+    "_sn": "порядок",
+    "_so": "order",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\u0026dn=two",
+    "name": "Порядок",
+    "originalname": "Order",
+    "quality": 720,
+    "title": "Порядок / Order [720p]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1010-post.html?q=720\u0026id=1102",
+    "videotype": "sdr"
+   }
+  },
+  "пятьсот:fivehundred": {
+   "http://HOST/anime/1013-500.html?q=0\u0026id=1132": {
+    "_sn": "пятьсот",
+    "_so": "fivehundred",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:1132000000000000000000000000000000001132",
+    "name": "Пятьсот",
+    "originalname": "Five Hundred",
+    "quality": 480,
+    "relased": 2019,
+    "title": "Пятьсот / Five Hundred 2019",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1013-500.html?q=0\u0026id=1132",
+    "videotype": "sdr"
+   },
+   "http://HOST/anime/1013-500.html?q=720p\u0026id=1131": {
+    "_sn": "пятьсот",
+    "_so": "fivehundred",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\u0026dn=x",
+    "name": "Пятьсот",
+    "originalname": "Five Hundred",
+    "pir": 4,
+    "quality": 480,
+    "relased": 2019,
+    "sid": 4,
+    "size": 734003200,
+    "sizeName": "700 Mb",
+    "title": "Пятьсот / Five Hundred [1-2, 5 из 12] 2019 [720P]",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1013-500.html?q=720p\u0026id=1131",
+    "videotype": "sdr"
+   }
+  },
+  "сериалтест:сериалтест": {
+   "http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161": {
+    "_sn": "сериалтест",
+    "_so": "сериалтест",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:6666666666666666666666666666666666666666\u0026dn=raw",
+    "name": "Сериал \"Тест\"",
+    "originalname": "Сериал \"Тест\"",
+    "pir": 2,
+    "quality": 480,
+    "sid": 2,
+    "size": 734003200,
+    "sizeName": "700 MB",
+    "title": "Сериал \"Тест\"",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161",
+    "videotype": "sdr"
+   }
+  },
+  "строкаlineвторая:строкаlineвторая": {
+   "http://HOST/anime/1007-post.html?q=0\u0026id=171": {
+    "_sn": "строкаlineвторая",
+    "_so": "строкаlineвторая",
+    "createTime": "\u003cnow\u003e",
+    "magnet": "magnet:?xt=urn:btih:7777777777777777777777777777777777777777\u0026dn=x",
+    "name": "Строка / Line\nвторая",
+    "originalname": "Строка / Line\nвторая",
+    "quality": 480,
+    "sid": 1,
+    "size": 1342177280,
+    "sizeName": "1.25 GB",
+    "title": "Строка / Line\nвторая",
+    "trackerName": "leproduction",
+    "types": [
+     "anime"
+    ],
+    "updateTime": "\u003cnow\u003e",
+    "url": "http://HOST/anime/1007-post.html?q=0\u0026id=171",
+    "videotype": "sdr"
+   }
+  }
+ },
+ "busy": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "work",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "changed": {
+  "added": 1,
+  "code": 200,
+  "failed": 1,
+  "fetched": 22,
+  "skipped": 2,
+  "status": "ok",
+  "text": "fetched=22 +1 ~18 =2 failed=1",
+  "updated": 18
+ },
+ "conf": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "config missing",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "first": {
+  "added": 19,
+  "code": 200,
+  "failed": 2,
+  "fetched": 22,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=22 +19 ~0 =1 failed=2",
+  "updated": 0
+ },
+ "held": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 10,
+  "skipped": 1,
+  "status": "ok",
+  "text": "fetched=10 +0 ~8 =1 failed=1",
+  "updated": 8
+ },
+ "index": {
+  "далекие:faraway": "\u003cnow\u003e",
+  "дорама:drama": "\u003cnow\u003e",
+  "заглавная:upper": "\u003cnow\u003e",
+  "заголовокко:заголовокко": "\u003cnow\u003e",
+  "заголовоктри:headerthree": "\u003cnow\u003e",
+  "кельвин:kelvin": "\u003cnow\u003e",
+  "мульт:cartoon": "\u003cnow\u003e",
+  "мультдва:cartoontwo": "\u003cnow\u003e",
+  "наруто:naruto": "\u003cnow\u003e",
+  "нехватка:shortage": "\u003cnow\u003e",
+  "порядок:order": "\u003cnow\u003e",
+  "пятьсот:fivehundred": "\u003cnow\u003e",
+  "сериалтест:сериалтест": "\u003cnow\u003e",
+  "строкаlineвторая:строкаlineвторая": "\u003cnow\u003e"
+ },
+ "log": [
+  "added   | HTTP://HOST/anime/1015-upper.html?q=480\u0026id=1151 | Заглавная / Upper [480p]",
+  "added   | http://HOST/anime/1001-naruto.html?q=1080\u0026id=11 | Наруто / Naruto [01-05 из 220] 2002 [1080p]",
+  "added   | http://HOST/anime/1001-naruto.html?q=1080\u0026id=12 | Наруто / Naruto [01-05 из 220] 2002 [1080p]",
+  "added   | http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121 | Заголовок \u0026 Ко [480p]",
+  "added   | http://HOST/anime/1004-404.html?q=0\u0026id=142 | Далёкие / Far Away [2 из 2] 2010",
+  "added   | http://HOST/anime/1004-404.html?q=2160\u0026id=141 | Далёкие / Far Away [1 из 2] 2010 [2160p]",
+  "added   | http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161 | Сериал \"Тест\"",
+  "added   | http://HOST/anime/1007-post.html?q=0\u0026id=171 | Строка / Line",
+  "added   | http://HOST/anime/1010-post.html?q=720\u0026id=1101 | Порядок / Order [720p]",
+  "added   | http://HOST/anime/1010-post.html?q=720\u0026id=1102 | Порядок / Order [720p]",
+  "added   | http://HOST/anime/1011-post.html?q=0\u0026id=1111 | Нехватка / Shortage 2020",
+  "added   | http://HOST/anime/1011-post.html?q=0\u0026id=1112 | Нехватка / Shortage",
+  "added   | http://HOST/anime/1012-post.html?q=720\u0026id=1121 | Кельвин / Kelvin [720p]",
+  "added   | http://HOST/anime/1013-500.html?q=0\u0026id=1132 | Пятьсот / Five Hundred 2019",
+  "added   | http://HOST/anime/1013-500.html?q=720p\u0026id=1131 | Пятьсот / Five Hundred [1-2, 5 из 12] 2019 [720P]",
+  "added   | http://HOST/anime/1016-h3.html?q=480\u0026id=1161 | Заголовок три / Header Three [480p]",
+  "added   | http://HOST/cartoon/6001-mult.html?q=0\u0026id=601 | Мульт / Cartoon [1 из 26]",
+  "added   | http://HOST/cartoon/6002-mult.html?q=1080\u0026id=602 | Мульт два / Cartoon Two [1080p]",
+  "added   | http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201 | Дорама��� / Drama 2015 [1080p]",
+  "added   | http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501 | Наруто / Naruto 2002 [1080p]",
+  "updated | HTTP://HOST/anime/1015-upper.html?q=480\u0026id=1151 | Заглавная / Upper [480p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=11 | Наруто / Naruto [01-05 из 220] 2002 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=11 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=11 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=11 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=12 | Наруто / Naruto [01-05 из 220] 2002 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=12 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=12 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1001-naruto.html?q=1080\u0026id=12 | Наруто / Naruto [01-05 из 220] 2003 [1080p]",
+  "updated | http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121 | Заголовок \u0026 Ко [480p]",
+  "updated | http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121 | Заголовок \u0026 Ко [480p]",
+  "updated | http://HOST/anime/1002-zagolovok.html?q=480\u0026id=121 | Заголовок \u0026 Ко [480p]",
+  "updated | http://HOST/anime/1004-404.html?q=0\u0026id=142 | Далёкие / Far Away [2 из 2] 2010",
+  "updated | http://HOST/anime/1004-404.html?q=2160\u0026id=141 | Далёкие / Far Away [1 из 2] 2010 [2160p]",
+  "updated | http://HOST/anime/1004-404.html?q=2160\u0026id=141 | Далёкие / Far Away [1 из 2] 2010 [2160p]",
+  "updated | http://HOST/anime/1004-404.html?q=2160\u0026id=141 | Далёкие / Far Away [1 из 2] 2010 [2160p]",
+  "updated | http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161 | Сериал \"Тест\"",
+  "updated | http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161 | Сериал \"Тест\"",
+  "updated | http://HOST/anime/1006-sushchnosti.html?q=0\u0026id=161 | Сериал \"Тест\"",
+  "updated | http://HOST/anime/1007-post.html?q=0\u0026id=171 | Строка / Line",
+  "updated | http://HOST/anime/1010-post.html?q=720\u0026id=1101 | Порядок / Order [720p]",
+  "updated | http://HOST/anime/1010-post.html?q=720\u0026id=1102 | Порядок / Order [720p]",
+  "updated | http://HOST/anime/1011-post.html?q=0\u0026id=1112 | Нехватка / Shortage 2020",
+  "updated | http://HOST/anime/1012-post.html?q=720\u0026id=1121 | Кельвин / Kelvin [720p]",
+  "updated | http://HOST/anime/1013-500.html?q=0\u0026id=1132 | Пятьсот / Five Hundred 2019",
+  "updated | http://HOST/anime/1013-500.html?q=720p\u0026id=1131 | Пятьсот / Five Hundred [1-2, 5 из 12] 2019 [720P]",
+  "updated | http://HOST/anime/1016-h3.html?q=480\u0026id=1161 | Заголовок три / Header Three [480p]",
+  "updated | http://HOST/cartoon/6001-mult.html?q=0\u0026id=601 | Мульт / Cartoon [1 из 26]",
+  "updated | http://HOST/cartoon/6001-mult.html?q=0\u0026id=601 | Мульт / Cartoon [1 из 26]",
+  "updated | http://HOST/cartoon/6001-mult.html?q=0\u0026id=601 | Мульт / Cartoon [1 из 26]",
+  "updated | http://HOST/cartoon/6001-mult.html?q=0\u0026id=601 | Мульт / Cartoon [1 из 26]",
+  "updated | http://HOST/cartoon/6002-mult.html?q=1080\u0026id=602 | Мульт два / Cartoon Two [1080p]",
+  "updated | http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201 | Дорама��� / Drama 2015 [1080p]",
+  "updated | http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201 | Дорама��� / Drama 2015 [1080p]",
+  "updated | http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201 | Дорама��� / Drama 2015 [1080p]",
+  "updated | http://HOST/dorama/2001-dorama.html?q=1080\u0026id=201 | Дорама��� / Drama 2015 [1080p]",
+  "updated | http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501 | Наруто / Naruto 2002 [1080p]",
+  "updated | http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501 | Наруто / Naruto 2002 [1080p]",
+  "updated | http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501 | Наруто / Naruto 2002 [1080p]",
+  "updated | http://HOST/fulcartoon/5001-naruto.html?q=1080\u0026id=501 | Наруто / Naruto 2002 [1080p]",
+  "вторая",
+  "вторая"
+ ],
+ "refused": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ },
+ "repeat": {
+  "added": 0,
+  "code": 200,
+  "failed": 1,
+  "fetched": 10,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=10 +0 ~9 =0 failed=1",
+  "updated": 9
+ },
+ "requests": {
+  "broken": {
+   "anime": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1001-naruto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1050-katalog.html"
+    }
+   ],
+   "cartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6001-mult.html"
+    }
+   ],
+   "dorama": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/2001-dorama.html"
+    }
+   ],
+   "film": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    }
+   ],
+   "fulcartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/5001-naruto.html"
+    }
+   ],
+   "serial": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    }
+   ]
+  },
+  "changed": {
+   "anime": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1001-naruto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1004-404.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1005-pusto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1006-sushchnosti.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1002-zagolovok.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=163"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=121"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/page/2/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1007-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1008-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1009-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1010-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1011-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1012-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1014-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1015-upper.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1016-h3.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=1111"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=1112"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/page/3/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1013-500.html"
+    }
+   ],
+   "cartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6001-mult.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/page/2/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6002-mult.html"
+    }
+   ],
+   "dorama": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/2001-dorama.html"
+    }
+   ],
+   "film": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    }
+   ],
+   "fulcartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/5001-naruto.html"
+    }
+   ],
+   "serial": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    }
+   ]
+  },
+  "conf": {},
+  "first": {
+   "anime": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1001-naruto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1004-404.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1005-pusto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1006-sushchnosti.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1002-zagolovok.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=163"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=121"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/page/2/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1007-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1008-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1009-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1010-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1011-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1012-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1014-post.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1015-upper.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1016-h3.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=1111"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=1112"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/page/3/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1013-500.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=1132"
+    }
+   ],
+   "cartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6001-mult.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/page/2/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6002-mult.html"
+    }
+   ],
+   "dorama": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/2001-dorama.html"
+    }
+   ],
+   "film": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    }
+   ],
+   "fulcartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/5001-naruto.html"
+    }
+   ],
+   "serial": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    }
+   ]
+  },
+  "held": {
+   "anime": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1001-naruto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1004-404.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1005-pusto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1006-sushchnosti.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1002-zagolovok.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=163"
+    }
+   ],
+   "cartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6001-mult.html"
+    }
+   ],
+   "dorama": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/2001-dorama.html"
+    }
+   ],
+   "film": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    }
+   ],
+   "fulcartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/5001-naruto.html"
+    }
+   ],
+   "serial": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    }
+   ]
+  },
+  "refused": {},
+  "repeat": {
+   "anime": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1001-naruto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1004-404.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1005-pusto.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1006-sushchnosti.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/anime/1002-zagolovok.html"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/index.php?do=download\u0026id=163"
+    }
+   ],
+   "cartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/cartoon/6001-mult.html"
+    }
+   ],
+   "dorama": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/dorama/2001-dorama.html"
+    }
+   ],
+   "film": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/film/"
+    }
+   ],
+   "fulcartoon": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/"
+    },
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/fulcartoon/5001-naruto.html"
+    }
+   ],
+   "serial": [
+    {
+     "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+     "cookie": "",
+     "referer": "",
+     "uri": "/serial/"
+    }
+   ]
+  },
+  "spaced": {}
+ },
+ "spaced": {
+  "added": 0,
+  "code": 200,
+  "failed": 0,
+  "fetched": 0,
+  "skipped": 0,
+  "status": "ok",
+  "text": "fetched=0 +0 ~0 =0 failed=0",
+  "updated": 0
+ }
+}
