@@ -36,11 +36,33 @@ export ZIG="${ZIG:-$(command -v zig || echo "$HOME/.local/opt/zig-0.17.1/zig")}"
 export CARGO_ZIGBUILD_ZIG_PATH="$ZIG"
 export MACOSX_DEPLOYMENT_TARGET=11.0
 
+# Что нужно BoringSSL под 32-битной Windows.
+windows_386() {
+    # С 80-битным long double привязки не собираются.
+    export BINDGEN_EXTRA_CLANG_ARGS=-mlong-double-64
+    # Файл cargo-zigbuild называет процессор X86, а BoringSSL ищет x86 и без него не
+    # берёт свой ассемблер. Компиляторы — те же: их cargo-zigbuild кладёт в окружение.
+    export CMAKE_TOOLCHAIN_FILE_i686_pc_windows_gnu="$PWD/$WORK/windows-386.cmake"
+    cat > "$CMAKE_TOOLCHAIN_FILE_i686_pc_windows_gnu" << 'EOF'
+set(CMAKE_SYSTEM_NAME Windows)
+set(CMAKE_SYSTEM_PROCESSOR x86)
+set(CMAKE_C_COMPILER $ENV{CC_i686_pc_windows_gnu})
+set(CMAKE_CXX_COMPILER $ENV{CXX_i686_pc_windows_gnu})
+set(CMAKE_AR $ENV{AR_i686_pc_windows_gnu})
+set(CMAKE_RANLIB $ENV{RANLIB_i686_pc_windows_gnu})
+set(CMAKE_C_LINKER_DEPFILE_SUPPORTED FALSE)
+set(CMAKE_CXX_LINKER_DEPFILE_SUPPORTED FALSE)
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+EOF
+}
+
 build() {
     local name=$1 target=$2 suffix=''
     [[ $name != windows-* ]] || suffix=.exe
-    # С 80-битным long double привязки BoringSSL под 32-битную Windows не собираются.
-    [[ $name != windows-386 ]] || export BINDGEN_EXTRA_CLANG_ARGS=-mlong-double-64
+    [[ $name != windows-386 ]] || windows_386
     # У каждой цели свой каталог, поэтому они собираются одновременно.
     local command=zigbuild
     [[ $HOST != Darwin ]] || command=build
