@@ -5,7 +5,7 @@ members = ["crates/*"]
 exclude = ["prototypes"]
 
 [workspace.package]
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 # wreq-util (TLS-имитация Chrome) требует 1.98.
 rust-version = "1.98"
