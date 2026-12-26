@@ -93,7 +93,7 @@ impl TorrentAnalyzer {
         permit: OwnedSemaphorePermit,
     ) -> Result<Vec<FfStream>, String> {
         let config = Config {
-            hash: parse_hash(infohash).ok_or("bad infohash")?,
+            hash: crate::parse_hash(infohash).ok_or("bad infohash")?,
             trackers: trackers(infohash, magnets, self.opts.local),
             peers: self.opts.peers.clone(),
             dht: self.opts.dht.clone(),
@@ -160,18 +160,6 @@ fn listen() -> std::io::Result<(tokio::net::TcpListener, SocketAddr)> {
     let listener = socket.listen(64)?;
     let addr = listener.local_addr()?;
     Ok((listener, addr))
-}
-
-fn parse_hash(infohash: &str) -> Option<[u8; 20]> {
-    let (digits, rest) = infohash.as_bytes().as_chunks::<2>();
-    let mut hash = [0; 20];
-    if digits.len() != hash.len() || !rest.is_empty() {
-        return None;
-    }
-    for (byte, pair) in hash.iter_mut().zip(digits) {
-        *byte = u8::from_str_radix(std::str::from_utf8(pair).ok()?, 16).ok()?;
-    }
-    Some(hash)
 }
 
 impl Analyzer for TorrentAnalyzer {
@@ -365,16 +353,6 @@ mod tests {
     fn found(magnets: &[&str]) -> Vec<String> {
         let magnets: Vec<String> = magnets.iter().map(|m| m.to_string()).collect();
         trackers(HASH, &magnets, false)
-    }
-
-    #[test]
-    fn infohashes() {
-        let hash = parse_hash(HASH).unwrap();
-        assert_eq!(hash[..4], [0x01, 0x23, 0x45, 0x67]);
-        assert_eq!(hash[16..], [0x01, 0x23, 0x45, 0x67]);
-        for bad in ["", &HASH[1..], &format!("{HASH}0"), &HASH.replace('0', "x")] {
-            assert_eq!(parse_hash(bad), None, "{bad}");
-        }
     }
 
     #[test]

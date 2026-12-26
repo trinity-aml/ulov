@@ -318,12 +318,17 @@ fn candidates_like_go() {
     let s = stand(config(), Fake::failing(), |data| g.collect_seed.write(data));
     let mut shared = 0;
     for c in &g.collect {
-        let found = s.manager.collect_candidates(c.task, time(&c.now), &s.stop);
-        let found: Vec<_> = found
-            .into_iter()
+        let queue = s.manager.collect_candidates(c.task, time(&c.now), &s.stop);
+        let found: Vec<_> = queue
+            .torrents()
+            .map(|t| s.manager.candidate(t).unwrap())
             .map(|c: Candidate| (c.infohash.map_err(str::to_owned), c.attempt, c.records))
             .collect();
         let want = grouped(&g, &c.urls);
+        assert_eq!(
+            (queue.len(), queue.is_empty()),
+            (want.len(), want.is_empty())
+        );
         shared += want.iter().filter(|w| w.2.len() > 1).count();
         assert_eq!(found, want, "now={} task={}", c.now, c.task);
     }
@@ -852,10 +857,84 @@ async fn a_change_during_the_analysis_is_kept() {
     }
 }
 
+/// Между отбором и анализом — до 30 дней: раздача берётся из базы такой, какая
+/// она к своей очереди. Пропавшая не считается ни обработанной, ни неудачной.
+#[tokio::test(start_paused = true)]
+async fn the_queue_reads_torrents_when_their_turn_comes() {
+    let fake = Fake::failing();
+    // У шестой раздачи две записи в одном бакете и третья — в другом.
+    let twin = |updated: &str| {
+        let mut t = torrent(6);
+        t["updateTime"] = updated.into();
+        t
+    };
+    let s = stand(config(), fake.clone(), |data| {
+        let mut all: Vec<_> = (1..=7).map(|n| (n, torrent(n))).collect();
+        all[6].1 = twin("2026-03-21T00:00:01Z");
+        seeded(&all)(data);
+        let path = ulov_filedb::bucket_path(data, 2, "b:6");
+        let two = json!({"http://6": torrent(6), "http://6b": twin("2026-03-21T00:00:02Z")});
+        write_file(&path, &gzip(&two));
+    });
+    let queue = s.manager.collect_candidates(2, time(NOW), &s.stop);
+    let sizes: Vec<_> = queue.torrents().map(<[_]>::len).collect();
+    assert_eq!((queue.len(), sizes), (6, vec![3, 1, 1, 1, 1, 1]));
+
+    let change = |n: u8, change: &dyn Fn(&mut Bucket)| {
+        let key = format!("b:{n}");
+        let mut bucket = s.db.open_read(&key).unwrap();
+        change(&mut bucket);
+        s.db.save_bucket(&key, bucket, time("2026-03-31T11:00:00Z"));
+    };
+    let set = |n: u8, field: &str, value: Value| {
+        change(n, &|b| {
+            let t = b.get_mut(&format!("http://{n}")).unwrap().as_mut().unwrap();
+            Arc::make_mut(t).insert(field.into(), value.clone());
+        });
+    };
+    let pass = {
+        let (manager, mut stop) = (s.manager.clone(), s.stop.clone());
+        tokio::spawn(async move { manager.process_once(2, time(NOW), &mut stop).await })
+    };
+    // Отбор уже кончился, идёт пауза перед первой раздачей.
+    tokio::time::sleep(Duration::from_secs(1)).await;
+    assert!(s.messages(0)[1].contains("collected 6 "));
+    let fresh = format!("{}&tr=udp://new", magnet(1));
+    set(1, "magnet", json!(fresh));
+    set(1, "ffprobe_tryingdata", json!(3));
+    set(2, "magnet", json!(magnet(9)));
+    change(3, &|b| {
+        let t = b.remove("http://3").unwrap();
+        b.insert("http://other".into(), t);
+    });
+    change(4, &|b| drop(b.insert("http://4".into(), None)));
+    std::fs::write(s.db.path_db("b:5"), b"broken").unwrap();
+    // Из трёх записей шестой одна пропала, у другой больше попыток.
+    change(6, &|b| drop(b.remove("http://6b")));
+    set(7, "ffprobe_tryingdata", json!(0));
+
+    assert_eq!(pass.await.unwrap(), 2);
+    assert_eq!(fake.hashes(), [hash(6), hash(1)]);
+    let calls = fake.calls.lock().unwrap();
+    assert_eq!(calls[0].2, [magnet(6), magnet(6)]);
+    assert_eq!(calls[1].2, [fresh]);
+    assert_eq!(s.attempt("b:1", "http://1"), 4);
+    assert_eq!(s.attempt("b:2", "http://2"), 0);
+    assert_eq!(s.attempt("b:3", "http://other"), 0);
+    assert_eq!(s.attempt("b:6", "http://6"), 1);
+    assert_eq!(s.attempt("b:7", "http://7"), 1);
+    // О пропавших журнал молчит.
+    assert_eq!(s.messages(2).len(), 2 * 3 + 1);
+}
+
 /// Бакет, который не читается к концу анализа, проходу не мешает.
 #[tokio::test(start_paused = true)]
 async fn an_attempt_that_cannot_be_written_is_skipped() {
-    let s = stand(config(), Fake::failing(), plain(1..=2));
+    let fake = Fake::new(async |_| {
+        tokio::time::sleep(Duration::from_secs(100)).await;
+        Err("no peers".to_string())
+    });
+    let s = stand(config(), fake, plain(1..=2));
     let path = s.db.path_db("b:2");
     let (tx, stop) = (s.stop_tx.clone(), s.stop.clone());
     let manager = s.manager.clone();
@@ -863,7 +942,7 @@ async fn an_attempt_that_cannot_be_written_is_skipped() {
         let mut stop = stop;
         manager.process_once(2, time(NOW), &mut stop).await
     });
-    tokio::time::sleep(Duration::from_secs(1)).await;
+    tokio::time::sleep(Duration::from_secs(50)).await;
     std::fs::write(&path, b"broken").unwrap();
     assert_eq!(pass.await.unwrap(), 2);
     assert_eq!(s.attempt("b:1", "http://1"), 1);
@@ -951,7 +1030,11 @@ async fn a_stop_is_not_an_attempt() {
     // Остановка до отбора: базу никто не обходит.
     let s = stand(config(), Fake::failing(), plain(1..=2));
     s.stop_tx.send(true).unwrap();
-    assert_eq!(s.manager.collect_candidates(2, time(NOW), &s.stop), []);
+    assert!(
+        s.manager
+            .collect_candidates(2, time(NOW), &s.stop)
+            .is_empty()
+    );
     assert_eq!(s.pass(2, time(NOW)).await, 0);
     assert_eq!(s.messages(0), ["start typetask=2"]);
 }

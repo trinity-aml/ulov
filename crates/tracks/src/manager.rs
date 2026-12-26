@@ -26,9 +26,14 @@
 //! - Попытка пишется без `updateTime` и через несохранённую версию бакета
 //!   ([`Db::set_ffprobe_attempt`]).
 //! - Порядок раздач с одним временем постоянный; в Go это обход карты.
+//! - **Очередь прохода не хранит строк базы** ([`Queued`]): magnet, адрес и число
+//!   попыток читаются из бакета, когда до раздачи дошла очередь. Проход живёт до
+//!   30 дней, а раздач в нём на большой базе больше миллиона: со строками это был
+//!   гигабайт. Заодно анализ видит нынешние magnet и попытки. Раздача, которой в
+//!   базе больше нет, пропускается.
 
 use std::collections::HashMap;
-use std::hash::{BuildHasher, RandomState};
+use std::hash::{BuildHasher, DefaultHasher, Hash, Hasher, RandomState};
 use std::io::{self, Write};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -39,13 +44,61 @@ use tokio::task::spawn_blocking;
 use tokio::time::Instant;
 use ulov_filedb::gotime::{self, GoTime};
 use ulov_filedb::tracks::{FfStream, TracksDb, parse_info_hash, the_bad};
-use ulov_filedb::{Db, Torrent, as_int, as_string, as_string_slice, go_errno_text, torrent_time};
+use ulov_filedb::{
+    Bucket, Db, Key, Torrent, as_int, as_string, as_string_slice, go_errno_text, torrent_time,
+};
 
-use crate::Analyzer;
+use crate::{Analyzer, parse_hash};
 
 /// Пауза после запуска.
 const START_DELAY: Duration = Duration::from_secs(20);
 const DAY: Duration = Duration::from_secs(24 * 60 * 60);
+
+type InfoHash = [u8; 20];
+
+/// Запись базы в очереди прохода: 48 байт, ключ — общий с индексом.
+#[derive(Debug, Clone)]
+pub struct Queued {
+    key: Key,
+    /// Хеш адреса ([`url_id`]).
+    url: u64,
+    /// `None` — в magnet нет infohash.
+    infohash: Option<InfoHash>,
+    /// С этой записи начинается следующая раздача.
+    first: bool,
+}
+
+// Их миллионы, и живут они до 30 дней.
+const _: () = assert!(size_of::<Queued>() <= 48);
+
+/// Очередь прохода: записи по раздачам, от новых к старым.
+#[derive(Debug, Default)]
+pub struct Queue(Box<[Queued]>);
+
+impl Queue {
+    /// Записи каждой раздачи.
+    pub fn torrents(&self) -> impl Iterator<Item = &[Queued]> {
+        self.0.chunk_by(|_, next| !next.first)
+    }
+
+    pub fn len(&self) -> usize {
+        self.0.iter().filter(|q| q.first).count()
+    }
+
+    pub fn is_empty(&self) -> bool {
+        self.0.is_empty()
+    }
+}
+
+fn url_id(url: &str) -> u64 {
+    let mut h = DefaultHasher::new();
+    url.hash(&mut h);
+    h.finish()
+}
+
+fn hash_text(infohash: &InfoHash) -> String {
+    infohash.iter().map(|b| format!("{b:02x}")).collect()
+}
 
 /// Раздача, у которой ещё нет дорожек.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -130,7 +183,7 @@ impl Manager {
     ) -> usize {
         self.log(typetask, &format!("start typetask={typetask}"));
         let start = Instant::now();
-        let candidates = {
+        let queue = {
             let (manager, stop) = (self.clone(), stop.clone());
             spawn_blocking(move || manager.collect_candidates(typetask, now, &stop))
                 .await
@@ -143,7 +196,7 @@ impl Manager {
             typetask,
             &format!(
                 "typetask={typetask} collected {} torrents to process",
-                candidates.len()
+                queue.len()
             ),
         );
         let limit = match typetask {
@@ -152,7 +205,7 @@ impl Manager {
             _ => 30 * DAY,
         };
         let mut processed = 0;
-        for candidate in &candidates {
+        for torrent in queue.torrents() {
             if !self.db.config().tracks {
                 self.log(
                     typetask,
@@ -166,13 +219,20 @@ impl Manager {
             if *stop.borrow() {
                 return processed;
             }
-            if self.has_tracks(candidate).await {
+            if self.has_tracks(torrent).await {
                 continue;
             }
             if stopped_during(random_delay(), stop).await {
                 return processed;
             }
-            if self.add(candidate, typetask, stop).await {
+            let candidate = {
+                let (manager, torrent) = (self.clone(), torrent.to_vec());
+                spawn_blocking(move || manager.candidate(&torrent)).await
+            };
+            let Ok(Some(candidate)) = candidate else {
+                continue;
+            };
+            if self.add(&candidate, typetask, stop).await {
                 processed += 1;
             }
         }
@@ -188,12 +248,12 @@ impl Manager {
 
     /// Дорожки уже есть: их мог записать и соседний цикл. Файл, который не
     /// разбирается, не считается.
-    async fn has_tracks(&self, candidate: &Candidate) -> bool {
-        let Ok(infohash) = candidate.infohash.clone() else {
+    async fn has_tracks(&self, torrent: &[Queued]) -> bool {
+        let Some(infohash) = torrent[0].infohash else {
             return false;
         };
         let tracks = self.tracks.clone();
-        spawn_blocking(move || tracks.get_by_info_hash(&infohash).is_some())
+        spawn_blocking(move || tracks.get_by_info_hash(&hash_text(&infohash)).is_some())
             .await
             .unwrap_or(false)
     }
@@ -320,10 +380,10 @@ impl Manager {
         typetask: u8,
         now: GoTime,
         stop: &watch::Receiver<bool>,
-    ) -> Vec<Candidate> {
+    ) -> Queue {
         let max_attempts = self.db.config().tracks_attempt;
         let ages = Ages::new(now);
-        let mut found: Vec<(GoTime, i64, Record)> = Vec::new();
+        let mut found: Vec<(GoTime, Queued)> = Vec::new();
         for key in self.db.sorted_master_keys() {
             if *stop.borrow() {
                 break;
@@ -334,45 +394,84 @@ impl Manager {
             for (url, t) in &bucket {
                 let Some(t) = t else { continue };
                 let magnet = as_string(t.get("magnet"));
-                let magnet = magnet.trim();
-                let attempt = as_int(t.get("ffprobe_tryingdata"));
-                if magnet.is_empty()
+                if magnet.trim().is_empty()
                     || !ages.include(t, typetask)
                     || the_bad(&as_string_slice(t.get("types")).unwrap_or_default())
                     || t.get("ffprobe").is_some_and(|v| !v.is_null())
-                    || attempt >= max_attempts
+                    || as_int(t.get("ffprobe_tryingdata")) >= max_attempts
                     || (typetask > 2 && as_int(t.get("sid")) <= 0)
                 {
                     continue;
                 }
-                let record = Record {
-                    key: key.to_string(),
-                    url: url.clone(),
-                    magnet: magnet.to_owned(),
+                let queued = Queued {
+                    key: key.clone(),
+                    url: url_id(url),
+                    infohash: parse_info_hash(&magnet).ok().and_then(|h| parse_hash(&h)),
+                    first: false,
                 };
-                found.push((torrent_time(t, "updateTime"), attempt, record));
+                found.push((torrent_time(t, "updateTime"), queued));
             }
         }
         // Ключи и адреса идут по порядку, а сортировка устойчива.
-        found.sort_by_key(|(updated, ..)| std::cmp::Reverse(*updated));
+        found.sort_by_key(|(updated, _)| std::cmp::Reverse(*updated));
 
-        let mut out: Vec<Candidate> = Vec::new();
-        let mut by_hash: HashMap<String, usize> = HashMap::new();
-        for (_, attempt, record) in found {
-            let infohash = parse_info_hash(&record.magnet);
-            if let Ok(hash) = &infohash {
-                if let Some(&i) = by_hash.get(hash) {
-                    out[i].attempt = out[i].attempt.max(attempt);
-                    out[i].records.push(record);
-                    continue;
-                }
-                by_hash.insert(hash.clone(), out.len());
+        // Записи одной раздачи — подряд, на месте самой новой из них.
+        let mut places: HashMap<InfoHash, usize> = HashMap::new();
+        let mut queue: Vec<(usize, Queued)> = found
+            .into_iter()
+            .enumerate()
+            .map(|(n, (_, mut queued))| {
+                let place = queued
+                    .infohash
+                    .map_or(n, |hash| *places.entry(hash).or_insert(n));
+                queued.first = place == n;
+                (place, queued)
+            })
+            .collect();
+        queue.sort_by_key(|(place, _)| *place);
+        Queue(queue.into_iter().map(|(_, queued)| queued).collect())
+    }
+
+    /// Раздача из очереди, какая она в базе сейчас. `None` — её там больше нет:
+    /// запись удалена или в ней уже другая раздача.
+    pub fn candidate(&self, torrent: &[Queued]) -> Option<Candidate> {
+        let mut out: Option<Candidate> = None;
+        // У соседних записей раздачи бакет часто один.
+        let mut open: Option<(&Key, Bucket)> = None;
+        for queued in torrent {
+            if open.as_ref().is_none_or(|(key, _)| **key != queued.key) {
+                let bucket = self.db.open_read_no_cache(&queued.key);
+                open = Some((&queued.key, bucket.unwrap_or_default()));
             }
-            out.push(Candidate {
-                infohash,
-                attempt,
-                records: vec![record],
-            });
+            let (_, bucket) = open.as_ref()?;
+            let Some((url, Some(t))) = bucket.iter().find(|(url, _)| url_id(url) == queued.url)
+            else {
+                continue;
+            };
+            let magnet = as_string(t.get("magnet")).trim().to_owned();
+            let infohash = parse_info_hash(&magnet);
+            if infohash.as_deref().ok().and_then(parse_hash) != queued.infohash {
+                continue;
+            }
+            let attempt = as_int(t.get("ffprobe_tryingdata"));
+            let record = Record {
+                key: queued.key.to_string(),
+                url: url.clone(),
+                magnet,
+            };
+            match &mut out {
+                Some(c) => {
+                    c.attempt = c.attempt.max(attempt);
+                    c.records.push(record);
+                }
+                None => {
+                    out = Some(Candidate {
+                        infohash,
+                        attempt,
+                        records: vec![record],
+                    });
+                }
+            }
         }
         out
     }
