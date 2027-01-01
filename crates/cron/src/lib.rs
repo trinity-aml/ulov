@@ -822,6 +822,8 @@ impl Cron {
                     hours: query_int(q, "hours", 0),
                     order_by: q.get("orderBy"),
                     categories: q.get("categories"),
+                    api_version: query_int(q, "api", 1),
+                    trackers: q.get("trackers"),
                 })
                 .await,
             ),

@@ -403,8 +403,10 @@ Aniliberty:
 
 # ── Knaben ────────────────────────────────────────────────────────────────────
 # Auth: not required (public JSON API)
-# API-based search — parseDelay is not used between requests.
-# parse?from=0&size=300&pages=1&query=...&hours=24&orderBy=date&categories=...
+# API v1 (default for compatibility): parseDelay, at least 500 ms between requests.
+# API v2 (opt-in): parse?api=2&from=0&size=300&pages=1&query=...&hours=24&orderBy=date&categories=...&trackers=...
+# v2 uses GET with at least 2000 ms between API requests. trackers is an optional comma-separated source list.
+# See https://knaben.org/api/v2/
 
 Knaben:
   host: "https://api.knaben.org"

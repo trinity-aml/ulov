@@ -1,4 +1,4 @@
-//! knaben: поиск-агрегатор с JSON API (`POST <хост>/v1`). Порт `cron/knaben`
+//! knaben: поиск-агрегатор с JSON API (v1 POST или v2 GET). Порт `cron/knaben`
 //! из jacred-go.
 //!
 //! Одна операция — `parse`: до 10 страниц по `size` раздач (не больше 300),
@@ -35,6 +35,7 @@ use crate::{CronError, Ctx, ParseResult, ParserLog, RunFlag, Saved};
 const TRACKER: &str = "knaben";
 /// `minAPIDelayMs`: пауза перед запросом к API и скачиванием не короче.
 const MIN_API_DELAY_MS: i64 = 500;
+const MIN_V2_DELAY_MS: i64 = 2000;
 const MAX_SIZE: i64 = 300;
 const MAX_PAGES: i64 = 10;
 const DEFAULT_CATEGORIES: [i64; 18] = [
@@ -89,7 +90,7 @@ pub struct Parser {
 }
 
 /// Параметры `/cron/knaben/parse` (`from`, `size`, `pages`, `query`,
-/// `hours`, `orderBy`, `categories`).
+/// `hours`, `orderBy`, `categories`, `api`, `trackers`).
 #[derive(Debug, Clone, Default)]
 pub struct Query {
     pub from: i64,
@@ -100,6 +101,8 @@ pub struct Query {
     pub hours: i64,
     pub order_by: String,
     pub categories: String,
+    pub api_version: i64,
+    pub trackers: String,
 }
 
 impl Parser {
@@ -117,12 +120,16 @@ impl Parser {
     /// `apiDelay`: `parseDelay`, но не меньше 500 мс. Нижняя граница — пауза,
     /// зашитая в парсере (в тестах пропускается).
     async fn api_delay(&self) {
+        self.api_delay_min(MIN_API_DELAY_MS).await;
+    }
+
+    async fn api_delay_min(&self, minimum: i64) {
         let ms = self.settings().parse_delay;
-        if ms > MIN_API_DELAY_MS {
+        if ms > minimum {
             self.ctx.delay(ms).await;
         } else {
             self.ctx
-                .fixed_pause(Duration::from_millis(MIN_API_DELAY_MS as u64))
+                .fixed_pause(Duration::from_millis(minimum as u64))
                 .await;
         }
     }
@@ -138,13 +145,6 @@ impl Parser {
         }
         let size = q.size.clamp(1, MAX_SIZE);
         let pages = q.pages.clamp(1, MAX_PAGES);
-        let categories = parse_categories(&q.categories);
-        let query = gojson::trim_space_bytes(&q.query);
-        let order_by = if q.order_by.trim().is_empty() {
-            "date"
-        } else {
-            q.order_by.as_str()
-        };
         // Go-шный int: переполнение заворачивается.
         let seconds = if q.hours > 0 {
             q.hours.wrapping_mul(3600)
@@ -156,7 +156,7 @@ impl Parser {
         for page in 0..pages {
             let from = q.from.wrapping_add(page.wrapping_mul(size));
             let batch = match self
-                .fetch_page(from, size, seconds, query, order_by, &categories)
+                .fetch_page(from, size, seconds, &q)
                 .await
             {
                 Ok(b) => b,
@@ -192,19 +192,42 @@ impl Parser {
         from: i64,
         size: i64,
         seconds: i64,
-        query: &[u8],
-        order_by: &str,
-        categories: &[i64],
+        q: &Query,
     ) -> Result<Vec<Torrent>, CronError> {
-        let body = request_body(from, size, seconds, query, order_by, categories);
-        self.api_delay().await;
+        let categories = parse_categories(&q.categories);
+        let query = gojson::trim_space_bytes(&q.query);
         let ts = self.settings();
-        let url = format!("{}/v1", ts.host.trim_end_matches('/'));
-        let options = FetchOptions {
-            method: "POST".into(),
-            body: body.into_bytes(),
-            content_type: "application/json".into(),
-            ..FetchOptions::default()
+        let host = ts.host.trim_end_matches('/');
+        let (url, options) = if q.api_version == 2 {
+            self.api_delay_min(MIN_V2_DELAY_MS).await;
+            let path = request_v2_path(
+                from,
+                size,
+                seconds,
+                query,
+                &q.order_by,
+                &categories,
+                &q.trackers,
+            );
+            (
+                format!("{host}{path}"),
+                FetchOptions {
+                    method: "GET".into(),
+                    ..FetchOptions::default()
+                },
+            )
+        } else {
+            self.api_delay().await;
+            let body = request_body(from, size, seconds, query, &q.order_by, &categories);
+            (
+                format!("{host}/v1"),
+                FetchOptions {
+                    method: "POST".into(),
+                    body: body.into_bytes(),
+                    content_type: "application/json".into(),
+                    ..FetchOptions::default()
+                },
+            )
         };
         let res = self
             .ctx
@@ -329,6 +352,58 @@ impl Parser {
         }
         Ok(res.body)
     }
+}
+
+/// GET API v2: browse для ленты, search для непустого запроса.
+/// Категории и источники передаются списками, небезопасные категории
+/// не включаются. dead сохраняет возможность индексировать раздачи без сидов.
+pub fn request_v2_path(
+    from: i64,
+    size: i64,
+    seconds: i64,
+    query: &[u8],
+    order_by: &str,
+    categories: &[i64],
+    trackers: &str,
+) -> String {
+    let order = order_by_allowed(order_by);
+    let mut params = vec![
+        format!("s={size}"),
+        format!("f={}", from.max(0)),
+        format!("o={order}"),
+        "d=desc".into(),
+        "dead".into(),
+    ];
+    let path = if query.is_empty() {
+        "/v2/browse"
+    } else {
+        let query = String::from_utf8_lossy(query);
+        params.push(format!("q={}", gourl::query_escape(query.as_bytes())));
+        params.push("sf=title".into());
+        "/v2/search"
+    };
+    if !categories.is_empty() {
+        let list: Vec<String> = categories.iter().map(i64::to_string).collect();
+        params.push(format!(
+            "c={}",
+            gourl::query_escape(list.join(",").as_bytes())
+        ));
+    }
+    let trackers: Vec<&str> = trackers
+        .split(',')
+        .map(str::trim)
+        .filter(|s| !s.is_empty())
+        .collect();
+    if !trackers.is_empty() {
+        params.push(format!(
+            "t={}",
+            gourl::query_escape(trackers.join(",").as_bytes())
+        ));
+    }
+    if seconds > 0 {
+        params.push(format!("seen={seconds}"));
+    }
+    format!("{path}?{}", params.join("&"))
 }
 
 /// Тело запроса — `json.Marshal(apiRequest)`: поля по порядку структуры,

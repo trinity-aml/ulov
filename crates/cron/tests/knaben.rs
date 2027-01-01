@@ -573,6 +573,72 @@ async fn matches_go_parser() {
     }
 }
 
+/// v2 использует GET и те же записи базы; v1 остаётся без изменений.
+#[tokio::test(flavor = "multi_thread")]
+async fn api_v2_browse_and_search() {
+    async fn site(method: Method, uri: Uri) -> Response {
+        assert_eq!(method, Method::GET);
+        let q = parse_query(uri.query().unwrap_or_default());
+        assert_eq!(q.get("s"), "20");
+        assert_eq!(q.get("c"), "3000000");
+        assert_eq!(q.get("t"), "yts,1337x");
+        assert_eq!(q.get("seen"), "3600");
+        assert_eq!(q.get("d"), "desc");
+        assert!(q.has("dead"));
+        match uri.path() {
+            "/v2/browse" => {
+                assert!(!q.has("q"));
+                assert_eq!(q.get("o"), "date");
+            }
+            "/v2/search" => {
+                assert_eq!(q.get("q"), "Example & Film");
+                assert_eq!(q.get("sf"), "title");
+                assert_eq!(q.get("o"), "seeders");
+            }
+            path => panic!("unexpected path {path}"),
+        }
+        axum::Json(json!({
+            "hits": [{
+                "title": "Example Film (2024) 1080p",
+                "details": "https://source.example/release/123",
+                "tracker": "Example",
+                "seeders": 250,
+                "peers": 12,
+                "categoryId": [3001000],
+                "magnetUrl": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+                "date": "2024-01-01T00:00:00Z"
+            }]
+        }))
+        .into_response()
+    }
+
+    let app = axum::Router::new().fallback(site);
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let host = format!("http://{}", listener.local_addr().unwrap());
+    tokio::spawn(async move { axum::serve(listener, app).await.unwrap() });
+    let root = tempfile::tempdir().unwrap();
+    let cfg = config(&host);
+    let db = Arc::new(Db::open(cfg.clone(), root.path()).unwrap());
+    let cron = setup(cfg, &db, root.path());
+    for query in [
+        "api=2&size=20&hours=1&categories=3000000&trackers=yts%2C1337x",
+        "api=2&size=20&hours=1&categories=3000000&trackers=yts%2C1337x&query=Example+%26+Film&orderBy=seeders",
+    ] {
+        let r = cron
+            .run("knaben", "parse", &parse_query(query))
+            .await
+            .unwrap();
+        assert_eq!(r.body["fetched"], 1, "{:?}", r.body);
+        assert_eq!(r.body["failed"], 0, "{:?}", r.body);
+    }
+    let key = name_to_hash("Example Film", "Example Film");
+    let rows = db.open_read(&key).unwrap();
+    assert_eq!(rows.len(), 1);
+    let row = rows["https://source.example/release/123"].as_deref().unwrap();
+    assert_eq!(row["sid"], 250);
+    assert_eq!(row["pir"], 12);
+}
+
 /// Перед каждым запросом к API и каждым скачиванием — `parseDelay`, но не
 /// меньше 500 мс.
 #[tokio::test(flavor = "multi_thread")]

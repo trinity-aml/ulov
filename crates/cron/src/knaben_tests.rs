@@ -84,3 +84,23 @@ fn dates_like_time_parse() {
     assert_eq!(f(""), "");
     assert_eq!(f("вчера"), "");
 }
+
+#[test]
+fn api_v2_paths() {
+    assert_eq!(
+        request_v2_path(0, 300, 0, b"", "date", &[3000000], ""),
+        "/v2/browse?s=300&f=0&o=date&d=desc&dead&c=3000000"
+    );
+    assert_eq!(
+        request_v2_path(
+            150,
+            150,
+            7200,
+            b"example & film",
+            "seeders",
+            &[3000000, 3001000],
+            "yts, 1337x"
+        ),
+        "/v2/search?s=150&f=150&o=seeders&d=desc&dead&q=example+%26+film&sf=title&c=3000000%2C3001000&t=yts%2C1337x&seen=7200"
+    );
+}
