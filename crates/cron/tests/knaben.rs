@@ -697,3 +697,81 @@ async fn a_record_of_the_tracker_itself_is_left_alone() {
     ];
     assert_eq!(got, want.map(|(t, s)| (json!(t), json!(s))));
 }
+
+
+/// Один URL фильма, разные infohash: старую запись не перезаписываем,
+/// повторный опрос в обратном порядке меняет статистику, но не число записей.
+#[tokio::test(flavor = "multi_thread")]
+async fn shared_details_preserve_distinct_releases() {
+    use std::sync::atomic::{AtomicUsize, Ordering};
+
+    const DETAILS: &str = "https://source.example/movie/example-film";
+    const HD: &str = "0123456789abcdef0123456789abcdef01234567";
+    const SD: &str = "89abcdef0123456789abcdef0123456789abcdef";
+
+    async fn site(State(phase): State<Arc<AtomicUsize>>, uri: Uri) -> Response {
+        assert_eq!(uri.path(), "/v1");
+        let phase = phase.fetch_add(1, Ordering::SeqCst);
+        let hit = |quality, hash, seeders, with_magnet| {
+            let magnet = if with_magnet {
+                format!("magnet:?xt=urn:btih:{hash}")
+            } else {
+                String::new()
+            };
+            json!({
+                "title": format!("Example Film (2024) {quality}p WEBRip -YTS"),
+                "details": DETAILS,
+                "tracker": "YTS",
+                "hash": hash,
+                "magnetUrl": magnet,
+                "seeders": seeders,
+                "categoryId": [3001000],
+                "date": "2024-01-01T00:00:00Z",
+            })
+        };
+        let hd = hit(1080, HD, if phase == 2 { 280 } else { 190 }, true);
+        let sd = hit(720, SD, if phase == 2 { 170 } else { 160 }, phase != 2);
+        let hits = match phase {
+            0 => vec![hd],
+            1 => vec![sd, hd],
+            _ => vec![hd, sd],
+        };
+        axum::Json(json!({"hits": hits})).into_response()
+    }
+
+    let phase = Arc::new(AtomicUsize::new(0));
+    let app = axum::Router::new().fallback(site).with_state(phase.clone());
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let host = format!("http://{}", listener.local_addr().unwrap());
+    tokio::spawn(async move { axum::serve(listener, app).await.unwrap() });
+
+    let root = tempfile::tempdir().unwrap();
+    let cfg = config(&host);
+    let db = Arc::new(Db::open(cfg.clone(), root.path()).unwrap());
+    let cron = setup(cfg, &db, root.path());
+    let key = name_to_hash("Example Film", "Example Film");
+    let variant = format!("{DETAILS}#ulov-btih={SD}");
+
+    let first = reply(&cron, Args::default()).await;
+    assert_eq!(first["added"], 1, "{first}");
+    assert_eq!(db.open_read(&key).unwrap().len(), 1);
+    let second = reply(&cron, Args::default()).await;
+    assert_eq!(second["added"], 1, "{second}");
+    assert_eq!(db.open_read(&key).unwrap().len(), 2);
+
+    let third = reply(&cron, Args::default()).await;
+    assert_eq!(third["added"], 0, "{third}");
+    assert_eq!(third["failed"], 0, "{third}");
+    let rows = db.open_read(&key).unwrap();
+    assert_eq!(rows.len(), 2);
+    for (url, hash, quality, seeds) in [(DETAILS, HD, 1080, 280), (variant.as_str(), SD, 720, 170)] {
+        let row = rows[url].as_deref().unwrap();
+        assert_eq!(row["url"], url);
+        assert_eq!(row["magnet"], format!("magnet:?xt=urn:btih:{hash}"));
+        assert_eq!(row["quality"], quality);
+        assert_eq!(row["sid"], seeds);
+        assert!(!row.contains_key("_knaben_shared_details"));
+        assert!(!row.contains_key("_knaben_hash"));
+    }
+    assert_eq!(phase.load(Ordering::SeqCst), 3);
+}

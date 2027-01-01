@@ -20,6 +20,7 @@ use serde_json::Value;
 use ulov_config::TrackerSettings;
 use ulov_fetch::FetchOptions;
 use ulov_filedb::gotime::{self, GoTime};
+use ulov_filedb::tracks::info_hash_from_magnet;
 use ulov_filedb::{
     Draft, Torrent, as_string, gostr, gourl, merge_torrent, name_to_hash, search_name,
 };
@@ -250,12 +251,41 @@ impl Parser {
                 };
                 buckets.insert(key.clone(), b);
             }
-            let url = as_string(incoming.get("url")).into_owned();
-            if url.is_empty() {
+            let details = as_string(incoming.get("url")).into_owned();
+            if details.is_empty() {
                 n.skipped += 1;
                 continue;
             }
+            let shared = incoming.remove("_knaben_shared_details").is_some();
+            let api_hash = incoming.remove("_knaben_hash");
+            let field = |t: Option<&Torrent>, k: &str| {
+                t.map(|t| as_string(t.get(k)).trim().to_string())
+                    .unwrap_or_default()
+            };
+            let mut hash = if shared {
+                info_hash_from_magnet(&field(Some(&incoming), "magnet"))
+                    .or_else(|| api_hash.as_ref().and_then(Value::as_str).map(str::to_owned))
+            } else {
+                None
+            };
+            // Для общей страницы сначала узнаём хеш: иначе при одинаковых
+            // названиях можно принять старый magnet за новый.
+            if shared && hash.is_none() && field(Some(&incoming), "magnet").is_empty() {
+                let magnet = self.download_magnet(&field(Some(&incoming), "_sn")).await;
+                if magnet.is_empty() {
+                    n.failed += 1;
+                    continue;
+                }
+                hash = info_hash_from_magnet(&magnet);
+                incoming.insert("magnet".into(), Value::from(magnet));
+            }
             let bucket = &buckets[&key];
+            let url = if shared {
+                release_url(bucket, &details, hash.as_deref())
+            } else {
+                details
+            };
+            incoming.insert("url".into(), Value::from(url.clone()));
             let exists = bucket.contains_key(&url);
             let existing = bucket.get(&url).cloned().flatten();
             // Адреса у поисковика чужие. Раздачу, которую записал парсер самого
@@ -265,24 +295,18 @@ impl Parser {
                 n.skipped += 1;
                 continue;
             }
-            let field = |t: Option<&Torrent>, k: &str| {
-                t.map(|t| as_string(t.get(k)).trim().to_string())
-                    .unwrap_or_default()
-            };
             let need_magnet = field(Some(&incoming), "magnet").is_empty()
                 && (!exists
                     || field(existing.as_deref(), "title") != field(Some(&incoming), "title")
                     || field(existing.as_deref(), "magnet").is_empty());
             if need_magnet {
-                let download_url = field(Some(&incoming), "_sn");
-                let mut magnet = String::new();
-                if gostr::to_lower(&download_url).starts_with("http") {
-                    self.api_delay().await;
-                    if let Ok(data) = self.download(&download_url).await {
-                        magnet = torrent_to_magnet(&data).unwrap_or_default();
-                    }
-                }
-                if magnet.is_empty() {
+                let magnet = self.download_magnet(&field(Some(&incoming), "_sn")).await;
+                if magnet.is_empty()
+                    || (shared
+                        && hash.as_ref().is_some_and(|expected| {
+                            info_hash_from_magnet(&magnet).as_ref() != Some(expected)
+                        }))
+                {
                     n.failed += 1;
                     continue;
                 }
@@ -314,6 +338,16 @@ impl Parser {
         // Ошибка — в журнале: в ответ её, как и в Go, не пишем.
         let _ = self.ctx.save_drafts(buckets, changed).await;
         n
+    }
+
+    async fn download_magnet(&self, url: &str) -> String {
+        if gostr::to_lower(url).starts_with("http") {
+            self.api_delay().await;
+            if let Ok(data) = self.download(url).await {
+                return torrent_to_magnet(&data).unwrap_or_default();
+            }
+        }
+        String::new()
     }
 
     /// `download`: `.torrent` обычным запросом; ответ не 2xx — ошибка.
@@ -362,6 +396,30 @@ pub fn request_body(
     }
     out.push('}');
     out
+}
+
+/// У источников с общей страницей релизов сохраняем прежний URL для первой
+/// раздачи, а при коллизии используем стабильный фрагмент с infohash.
+/// HTTP-адрес страницы остаётся прежним; миграция старых бакетов не нужна.
+fn release_url(bucket: &Draft, details: &str, hash: Option<&str>) -> String {
+    let Some(hash) = hash else {
+        return details.to_owned();
+    };
+    let separator = if details.contains('#') { "&" } else { "#" };
+    let variant = format!("{details}{separator}ulov-btih={hash}");
+    if let Some(record) = bucket.get(details).and_then(Option::as_deref)
+        && let Some(old_hash) = info_hash_from_magnet(&as_string(record.get("magnet")))
+    {
+        if old_hash == hash {
+            return details.to_owned();
+        }
+        return variant;
+    }
+    if bucket.contains_key(&variant) {
+        variant
+    } else {
+        details.to_owned()
+    }
 }
 
 /// `mapHit`: раздача API — запись базы. Без названия или адреса — `None`.
@@ -421,6 +479,19 @@ pub fn map_hit(h: &Hit, now: GoTime) -> Option<Torrent> {
         ..TorrentRecord::default()
     }
     .to_map();
+    // YTS возвращает один details URL для разных вариантов одного фильма.
+    // Служебные поля используются только при сохранении, не попадают в базу.
+    if !h.details.trim().is_empty()
+        && (h.tracker.trim().eq_ignore_ascii_case("YTS")
+            || h.tracker_id.trim().eq_ignore_ascii_case("yts"))
+    {
+        res.insert("_knaben_shared_details".into(), Value::Bool(true));
+        if let Some(hash) =
+            info_hash_from_magnet(&format!("magnet:?xt=urn:btih:{}", h.hash.trim()))
+        {
+            res.insert("_knaben_hash".into(), Value::from(hash));
+        }
+    }
     if h.magnet_url.trim().is_empty() && !h.link.trim().is_empty() {
         res.insert("_sn".into(), Value::from(h.link.trim()));
     }
